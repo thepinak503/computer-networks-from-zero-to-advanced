@@ -1,0 +1,273 @@
+# Computer Networks: Zero to Advanced — Git Ignore Rules
+# Documentation-focused repository with Markdown, Mermaid, and packet captures
+
+# =============================================================================
+# OS & Editor Files
+# =============================================================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.code-workspace
+
+# =============================================================================
+# Build & Output Artifacts
+# =============================================================================
+# PDF/HTML exports (generated, not source)
+*.pdf
+*.epub
+*.mobi
+site/
+build/
+dist/
+out/
+docs/.vuepress/dist/
+docs/.vitepress/dist/
+public/
+_site/
+
+# Pandoc/LaTeX intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.toc
+*.out
+*.lof
+*.lot
+*.run.xml
+*.bcf
+
+# =============================================================================
+# Package Managers & Dependencies
+# =============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# =============================================================================
+# Language-Specific
+# =============================================================================
+# Rust
+target/
+Cargo.lock
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+go.work
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# =============================================================================
+# Documentation Tooling
+# =============================================================================
+# Markdown linting
+.markdownlint.jsonc
+.markdownignore
+
+# Mermaid CLI
+.mmdrc.yaml
+.mmdrc.yml
+
+# Spell checking
+.cspell.json
+cspell.json
+dictionary.txt
+*.dic
+
+# Link checking
+.markdown-link-check.json
+
+# Diagram generation
+diagrams/*.png
+diagrams/*.svg
+diagrams/*.pdf
+!diagrams/*.mmd
+!diagrams/*.mermaid
+!diagrams/README.md
+
+# =============================================================================
+# Packet Captures (Large Binary Files)
+# =============================================================================
+# Store large captures in Git LFS instead
+# *.pcap
+# *.pcapng
+# *.cap
+# packet-examples/**/*.pcap
+# packet-examples/**/*.pcapng
+# packet-examples/**/*.cap
+
+# Keep small sample captures (< 100KB) in repo
+# Large captures: use Git LFS or external storage
+# See packet-examples/README.md for guidelines
+
+# =============================================================================
+# Logs & Temporary Files
+# =============================================================================
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# =============================================================================
+# Testing & Coverage
+# =============================================================================
+coverage/
+.nyc_output/
+.tap/
+test-results/
+playwright-report/
+test-results/
+
+# =============================================================================
+# Environment & Secrets
+# =============================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+*.cert
+secrets/
+credentials/
+
+# =============================================================================
+# CI/CD
+# =============================================================================
+.github/workflows/dependabot.yml
+.github/dependabot.yml
+
+# =============================================================================
+# Miscellaneous
+# =============================================================================
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# OS generated
+.spotlight-V100
+.VolumeIcon.icns
+Icon?
+.Trashes
+
+# =============================================================================
+# Explicitly Tracked (Do Not Ignore)
+# =============================================================================
+# Core documentation
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+!ROADMAP.md
+!REFERENCES.md
+!GLOSSARY.md
+!CHANGELOG.md
+
+# Module READMEs
+!*/README.md
+
+# Mermaid diagrams (source)
+!diagrams/*.mmd
+!diagrams/*.mermaid
+!diagrams/README.md
+
+# Packet example metadata
+!packet-examples/**/README.md
+
+# Lab exercises
+!labs/**/README.md
+!labs/**/*.md
+
+# Resources
+!resources/**/README.md
+!resources/**/*.md
+!resources/**/*.csv
+!resources/**/*.json
+
+# GitHub workflows (CI/CD)
+!.github/workflows/*.yml
+!.github/workflows/*.yaml
+!.github/ISSUE_TEMPLATE/
+!.github/PULL_REQUEST_TEMPLATE/
+!.github/dependabot.yml
+
+# Configuration files (commit these)
+!.markdownlint.json
+!.markdownlint.jsonc
+!.markdownlintignore
+.cspell.json
+cspell.json
+dictionary.txt
+
+# =============================================================================
+# Git LFS (for large packet captures)
+# =============================================================================
+# Track large binary files with Git LFS
+# Run: git lfs track "packet-examples/**/*.pcap"
+#      git lfs track "packet-examples/**/*.pcapng"
+#      git add .gitattributes
+
+# =============================================================================
+# Notes
+# =============================================================================
+# This .gitignore is designed for a documentation-first repository.
+# 
+# Packet captures:
+#   - Small samples (< 100KB) committed directly
+#   - Large captures tracked via Git LFS (.gitattributes)
+#   - See packet-examples/README.md for capture guidelines
+#
+# Diagrams:
+#   - Source: .mmd/.mermaid files committed
+#   - Rendered: .png/.svg/.pdf in .gitignore (generated on demand)
+#
+# Build outputs:
+#   - All generated sites/PDFs ignored
+#   - Source Markdown committed
