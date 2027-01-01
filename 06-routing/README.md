@@ -137,6 +137,22 @@ By the end of this module, you will be able to:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Static vs Dynamic Routing | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 11](../11-network-devices-and-infrastructure/README.md#112-router-architecture) | IP forwarding → Router control/data plane |
+| Distance Vector (RIP, EIGRP) | [Module 07](../07-transport-layer/README.md#0714-timers), [Module 15](../15-modern-internet-architecture/README.md#153-bgp-in-the-global-internet) | Timer-based updates → BGP path vector |
+| Link State (OSPF, IS-IS) | [Module 11](../11-network-devices-and-infrastructure/README.md#112-router-architecture), [Module 14](../14-virtualization-and-cloud-networking/README.md#142-vxlan-data-plane--control-plane) | SPF on routers → SPF in EVPN control plane |
+| Path Vector (BGP) | [Module 15](../15-modern-internet-architecture/README.md#153-bgp-in-the-global-internet), [Module 16](../16-advanced-networking/README.md#02-segment-routing) | Internet BGP → Segment Routing BGP |
+| Route Redistribution & Policy | [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking), [Module 15](../15-modern-internet-architecture/README.md#156-peering-strategy--economics) | Cloud route leaking → Peering policy communities |
+| Convergence & Fast Reroute | [Module 12](../12-network-performance/README.md#126-data-center-network-performance), [Module 16](../16-advanced-networking/README.md#01-mpls--mpls-te) | Data center performance → MPLS FRR/TI-LFA |
+| Segment Routing (SR-MPLS, SRv6) | [Module 16](../16-advanced-networking/README.md#02-segment-routing), [Module 14](../14-virtualization-and-cloud-networking/README.md#142-vxlan-data-plane--control-plane) | Core SR → SRv6 in EVPN services |
+
+---
+
+
+
 <div align="center">
 
 **[⬆ Back to Top](#module-06-routing)** | **[📖 Previous Module](../05-network-layer/README.md)** | **[📖 Next Module →](../07-transport-layer/README.md)** | **[🏠 Repository Root](../README.md)**

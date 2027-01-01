@@ -1,6 +1,15 @@
-# 10.7 Satellite Networks: GEO / MEO / LEO
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Satellite Networks: GEO / MEO / LEO
 
-> **"Space is the ultimate high ground. Whoever controls the orbit controls the connectivity."**
+[← Previous Topic](../06-mobile-ip-roaming/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-iot-wireless/README.md)
+
+---
+
+# 10.7 Satellite Networks: GEO / MEO / LEO
+**
 
 ---
 
@@ -324,17 +333,6 @@ sequenceDiagram
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | Link budget, FSPL, atmospheric loss, Doppler |
-| **Cellular Architecture** | [10.4](../04-cellular-architecture/README.md) | 5G NTN integration, feeder links, core network |
-| **5G Deep Dive** | [10.5](../05-5g-deep-dive/README.md) | NTN Rel-17/18, regenerative payload, direct-to-cell |
-| **Mobile IP & Roaming** | [10.6](../06-mobile-ip-roaming/README.md) | Handover between satellite/terrestrial, GTP |
-| **Internet Architecture** | [Module 15](../15-modern-internet-architecture/README.md) | Inter-satellite routing, laser mesh, global backbone |
-| **Interplanetary** | [Module 17](../17-emerging-networking/README.md) | DTN, Bundle Protocol, deep space comms |
-
 ---
 
 ## 🧪 Hands-On: Satellite Link Budget Calculator
@@ -426,5 +424,16 @@ for k, v in result.items():
 | [Starlink FCC Filings](https://fcc.report/IBFS/SpaceX) | Regulatory | Technical parameters |
 
 ---
+** — *Next: [IoT Wireless](../08-iot-wireless/README.md)*
 
-> **"LEO constellations don't just reduce latency — they invert the economics of global connectivity. The ground segment becomes the bottleneck."** — *Next: [IoT Wireless](../08-iot-wireless/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Interplanetary | DTN for space |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Resilience | Satellite backup |
+
+
+<div align="center">
+**[⬆ Back to Top](#satellite-networks-geo-meo-leo)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-mobile-ip-roaming/README.md)** | **[Next →](../08-iot-wireless/README.md)**
+</div>

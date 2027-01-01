@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Data Center Interconnect (DCI)
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Data Center Interconnect (DCI)
 
-# Data Center Interconnect (DCI)
-
-**DCI** connects two or more data centers for **disaster recovery**, **workload mobility**, **active-active applications**, and **capacity expansion**. It spans **Layer 1 (optical)**, **Layer 2 (Ethernet/OTN)**, and **Layer 3 (IP/MPLS/SR)**.
+[← Previous Topic](../09-serverless-edge-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../15-modern-internet-architecture/README.md)
 
 ---
 
@@ -235,17 +237,6 @@ graph TB
 
 ---
 
-## Related Topics
-
-- [Module 03: Fiber Optics](../03-physical-layer/11-fiber-optics-deep-dive/README.md) — SMF, DWDM, coherent optics
-- [Module 11: Data Center Topologies](../11-network-devices-and-infrastructure/07-data-center-topologies/README.md) — Leaf-spine, Clos, DCI integration
-- [Module 16: OTN](../16-advanced-networking/README.md) — OTN, FlexE, deterministic networking
-- [Module 16: DetNet](../16-advanced-networking/12-deterministic-networking-detnet/README.md) — Bounded latency for DCI
-- [VXLAN & EVPN](02-vxlan-evpn/README.md) — EVPN for DCI (Type 5, multihoming)
-- [Cloud Networking](07-cloud-networking/README.md) — Cloud interconnect (DX, Interconnect, ExpressRoute)
-
----
-
 ## Quick Reference: DCI Technology Selection
 
 | Distance | Capacity | Latency Sensitivity | Recommended |
@@ -269,4 +260,6 @@ graph TB
 
 ---
 
-**Previous:** [Serverless & Edge Networking](09-serverless-edge-networking/README.md) | **Module Index:** [Module 14](../README.md) | **Next Module:** [Module 15: Modern Internet Architecture](../15-modern-internet-architecture/README.md)
+<div align="center">
+**[⬆ Back to Top](#data-center-interconnect-dci)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-serverless-edge-networking/README.md)** | **[Next →](../15-modern-internet-architecture/README.md)**
+</div>

@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > Anycast & Load Balancing
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> Anycast & Load Balancing at Network Layer
 
-# Anycast & Load Balancing at Network Layer
-
-**Anycast**: Same IP address assigned to **multiple nodes**. Routing delivers to **nearest** (topologically closest). **One-to-one-of-many**.
+[← Previous Topic](../16-multicast/README.md)
+[Module Index](../README.md)
+[Next Topic →](../18-network-layer-security/README.md)
 
 ---
 
@@ -245,15 +247,15 @@ Backend Pool        Backend Pool        Backend Pool
 
 ---
 
-## Related Topics
+## 🔗 Related Concepts
 
-- [IP Forwarding & LPM](05-ip-forwarding-longest-prefix-match/README.md) — ECMP, FIB
-- [Module 06: Routing](../06-routing-protocols/README.md) — BGP anycast, OSPF anycast
-- [IPv6 Addressing](09-ipv6-addressing/README.md) — Anycast from unicast space
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — Cloud LB (AWS ALB/NLB, GCP Cloud Load Balancing, Azure Front Door)
-- [Module 15: Internet Architecture](../15-modern-internet-architecture/README.md) — DNS anycast, root servers
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `traceroute`, `bgpq`, `mtr`, anycast debugging
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Dns | DNS anycast |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdn | CDN anycast |
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | Anycast routing |
 
----
 
-**Previous:** [Multicast](16-multicast/README.md) | **Next:** [Network Layer Security](18-network-layer-security/README.md)
+<div align="center">
+**[⬆ Back to Top](#anycast-load-balancing-at-network-layer)** | **[📖 Module Index](../README.md)** | **[← Previous](../16-multicast/README.md)** | **[Next →](../18-network-layer-security/README.md)**
+</div>

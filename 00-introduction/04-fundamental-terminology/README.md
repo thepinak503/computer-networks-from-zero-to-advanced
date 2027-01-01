@@ -174,14 +174,6 @@ graph TD
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Why Do Networks Exist? ←](../03-why-do-networks-exist/README.md) | [Module Index](../README.md) | [Packet-Level Thinking →](../05-packet-level-thinking/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [RFC 1983](https://www.rfc-editor.org/rfc/rfc1983) — Glossary of Networking Terms
@@ -191,7 +183,5 @@ graph TD
 ---
 
 <div align="center">
-
-**[⬆ Back to Top](#fundamental-terminology)** | **[📖 Next Topic: Packet-Level Thinking →](../05-packet-level-thinking/README.md)**
-
+**[⬆ Back to Top](#fundamental-terminology)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-why-do-networks-exist/README.md)** | **[Next →](../05-packet-level-thinking/README.md)**
 </div>

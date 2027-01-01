@@ -1,6 +1,6 @@
 [Home](../../README.md)
 > [Module 00: Introduction to Computer Networks](../README.md)
-> What Is a Computer Network?
+> What Is A Computer Network
 
 [← Previous Topic](../01-what-is-communication/README.md)
 [Module Index](../README.md)
@@ -134,14 +134,6 @@ Networks exist to share **four categories of resources**:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [What Is Communication? ←](../01-what-is-communication/README.md) | [Module Index](../README.md) | [Why Do Networks Exist? →](../03-why-do-networks-exist/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122) — Host requirements in networks
@@ -150,8 +142,14 @@ Networks exist to share **four categories of resources**:
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Types (Module 01)](../01-network-types-and-architectures/README.md) | Network Types | PAN/LAN/MAN/WAN classification |
+| [Network Models (Module 02)](../02-network-models/README.md) | Models | OSI/TCP/IP reference models |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#what-is-a-computer-network)** | **[📖 Next Topic: Why Do Networks Exist? →](../03-why-do-networks-exist/README.md)**
-
+**[⬆ Back to Top](#what-is-a-computer-network)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-what-is-communication/README.md)** | **[Next →](../03-why-do-networks-exist/README.md)**
 </div>

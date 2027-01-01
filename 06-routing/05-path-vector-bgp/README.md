@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Path Vector (BGP)
+
+[← Previous Topic](../04-link-state-protocols/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-interior-vs-exterior-gateway-protocols/README.md)
+
+---
+
 # 06.5 Path Vector (BGP)
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 05 of 14 | **Estimated Time**: 90-120 min
@@ -16,32 +26,10 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [04 Link State Protocols](../04-link-state-protocols/README.md) | [Module 06: Routing](../README.md) | [06 Interior vs Exterior Gateway Protocols](../06-interior-vs-exterior-gateway-protocols/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.5 Path Vector (BGP)**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Autonomous Systems](../06-interior-vs-exterior-gateway-protocols/README.md#autonomous-systems) | 06.6 | AS numbers, IGP vs EGP |
-| [BGP in Practice](../11-bgp-in-practice/README.md) | 06.11 | Peering, IXP, RPKI, route servers |
-| [Modern Internet Architecture](../../15-modern-internet-architecture/02-autonomous-systems-peering/README.md) | 15.2 | Tier 1/2/3, settlement-free peering |
-| [Advanced BGP](../../16-advanced-networking/02-advanced-bgp/README.md) | 16 | BGPsec, BMP, FlowSpec, EVPN |
-
----
-
 ## 🔑 Key Concepts
 
 ### Path Vector Principle
-
-> **"Path vector = Distance vector + full AS path"** — Each router:
+** — Each router:
 > - Receives **AS_PATH** (sequence of ASes) from neighbor
 > - **Loop detection**: If my AS in AS_PATH → reject
 > - **Path selection**: Policy-based (not just shortest)
@@ -334,8 +322,17 @@ MED (Multi-Exit Discriminator). Lower preferred. Non-transitive (not passed beyo
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Link State | Comparison |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Bgp | Path vector |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Peering | AS peering |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Security | RPKI |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | BGP on routers |
+
+
 <div align="center">
-
-**[⬆ Top](#065-path-vector-bgp)** | **[⬅ Prev: Link State Protocols](../04-link-state-protocols/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Interior vs Exterior Gateway Protocols →](../06-interior-vs-exterior-gateway-protocols/README.md)**
-
+**[⬆ Back to Top](#path-vector-bgp)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-link-state-protocols/README.md)** | **[Next →](../06-interior-vs-exterior-gateway-protocols/README.md)**
 </div>

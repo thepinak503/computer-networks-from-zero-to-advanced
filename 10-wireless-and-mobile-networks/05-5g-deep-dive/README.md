@@ -1,6 +1,15 @@
-# 10.5 5G Deep Dive: NR, mmWave, Slicing, MEC, URLLC, mMTC
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> 5G Deep Dive: NR, mmWave, Slicing, MEC, URLLC, mMTC
 
-> **"5G isn't a faster 4G. It's a platform for *programmable networks* where every vertical gets its own slice."**
+[← Previous Topic](../04-cellular-architecture/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-mobile-ip-roaming/README.md)
+
+---
+
+# 10.5 5G Deep Dive: NR, mmWave, Slicing, MEC, URLLC, mMTC
+**
 
 ---
 
@@ -366,17 +375,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Cellular Architecture** | [10.4](../04-cellular-architecture/README.md) | RAN/Core evolution, interfaces |
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | mmWave propagation, beamforming, MIMO |
-| **Virtualization & Cloud** | [Module 14](../14-virtualization-and-cloud-networking/README.md) | NFV, CNF, UPF on K8s, MEC on edge |
-| **Network Slicing** | [Module 16](../16-advanced-networking/README.md) | Advanced slicing, intent-based, assurance |
-| **Mobile IP & Roaming** | [10.6](../06-mobile-ip-roaming/README.md) | GTP-U, PDU sessions, inter-PLMN |
-| **Performance** | [Module 12](../12-network-performance/README.md) | QoS, AQM, URLLC latency budgets |
-
 ---
 
 ## 🧪 Hands-On: 5G NR Simulation (ns-3 / OpenAirInterface)
@@ -473,5 +471,17 @@ for k, v in result.items():
 | [ETSI MEC Specs](https://www.etsi.org/technologies/multi-access-edge-computing) | Spec | MEC architecture, APIs |
 
 ---
+** — *Next: [Mobile IP & Roaming](../06-mobile-ip-roaming/README.md)*
 
-> **"5G NR's flexible numerology means the waveform *adapts to the service*, not the other way around. That's the paradigm shift."** — *Next: [Mobile IP & Roaming](../06-mobile-ip-roaming/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | 5G core in cloud |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | 5G TSN |
+| [Performance (Module 12)](../12-network-performance/README.md) | Performance | 5G performance |
+
+
+<div align="center">
+**[⬆ Back to Top](#5g-deep-dive-nr-mmwave-slicing-mec-urllc-mmtc)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-cellular-architecture/README.md)** | **[Next →](../06-mobile-ip-roaming/README.md)**
+</div>

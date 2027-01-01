@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 09. Secure Routing — RPKI, BGPsec, ROA, ROV
+
+[← Previous Topic](../08-ddos-mitigation/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-network-segmentation/README.md)
+
+---
+
 # 09. Secure Routing — RPKI, BGPsec, ROA, ROV
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Secure Routing**
@@ -253,20 +263,6 @@ graph LR
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [DDoS Mitigation](../08-ddos-mitigation/README.md) | 09 | **Previous topic** — BGP FlowSpec for DDoS |
-| [Routing (BGP)](../../06-routing/05-bgp/README.md) | 06 | **Module 06** — BGP fundamentals, attributes, policy |
-| [BGP Security](../../06-routing/13-routing-security/README.md) | 06 | TTL security, GTSM, session protection |
-| [RPKI in Modern Internet](../../15-modern-internet-architecture/05-internet-routing-security/README.md) | 15 | **Module 15** — RPKI deployment, ROV, ASPA, ROA |
-| [Network Security Monitoring](../12-security-monitoring-siem/README.md) | 09 | BGP anomaly detection (hijack, leak alerts) |
-| [Threat Intelligence](../11-threat-intelligence/README.md) | 09 | BGP threat feeds (BGPStream, RIPE RIS) |
-| [Cryptography Foundations](../02-cryptography-foundations/README.md) | 09 | PKI, certificates, signatures for RPKI/BGPsec |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -280,10 +276,14 @@ graph LR
 | NIST SP 800-189 | [RPKI Deployment Guide](https://csrc.nist.gov/publications/detail/sp/800-189/final) |
 | RIPE NCC | [RPKI Training](https://www.ripe.net/support/training/material) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | BGP security |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Security | Internet routing security |
 
-| Previous | Next |
-|----------|------|
-| [08. DDoS Mitigation](../08-ddos-mitigation/README.md) | [10. Network Segmentation](../10-network-segmentation/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#09-secure-routing-rpki-bgpsec-roa-rov)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-ddos-mitigation/README.md)** | **[Next →](../10-network-segmentation/README.md)**
+</div>

@@ -1,6 +1,15 @@
-# 03.1 Signals: Analog vs Digital
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Signals: Analog vs Digital
 
-> **"Everything is analog at the physics layer. Digital is just an abstraction we impose."**
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-transmission-media/README.md)
+
+---
+
+# 03.1 Signals: Analog vs Digital
+**
 
 ---
 
@@ -211,16 +220,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Network Models** | [Module 02](../02-network-models/README.md) | Physical layer = Layer 1 in OSI/TCP/IP |
-| **Transmission Media** | [03.2](../02-transmission-media/README.md) | Media constrains signal types (copper/fiber/wireless) |
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | How digital bits map to analog waveforms |
-| **Wireless Fundamentals** | [Module 10](../10-wireless-and-mobile-networks/README.md) | RF signals, modulation, spectrum |
-| **Signal Integrity** | [Module 11](../11-network-devices-and-infrastructure/README.md) | PCB design, high-speed signaling |
-
 ---
 
 ## 🧪 Hands-On: Signal Analysis
@@ -293,5 +292,16 @@ plt.show()
 | [IEEE 802.3 Clause 1](https://standards.ieee.org/ieee/802.3/) | Standard | Physical layer specifications |
 
 ---
+** — *Next: [Transmission Media](../02-transmission-media/README.md)*
 
-> **"The physical layer doesn't transmit bits — it transmits symbols. The mapping between bits and symbols is the encoding scheme."** — *Next: [Transmission Media](../02-transmission-media/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Encoding | Line coding schemes |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wireless Fundamentals | RF signals |
+
+
+<div align="center">
+**[⬆ Back to Top](#signals-analog-vs-digital)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-transmission-media/README.md)**
+</div>

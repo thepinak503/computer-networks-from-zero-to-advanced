@@ -1,6 +1,15 @@
-# 03.8 Error Detection at Physical Layer
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Error Detection at Physical Layer
 
-> **"The physical layer detects errors it cannot correct — it passes suspects up."**
+[← Previous Topic](../07-modulation/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-synchronization-clock-recovery/README.md)
+
+---
+
+# 03.8 Error Detection at Physical Layer
+**
 
 ---
 
@@ -227,17 +236,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | Line codes define violation rules |
-| **Modulation** | [03.7](../07-modulation/README.md) | Symbol errors from modulation impairments |
-| **Synchronization** | [03.9](../09-synchronization-clock-recovery/README.md) | Sync loss = burst errors |
-| **Data Link Layer** | [Module 04](../04-data-link-layer/README.md) | CRC, ARQ handle what PHY misses |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | Each speed has specific error detection |
-| **Fiber/Coherent** | [03.11](../11-fiber-optics-deep-dive/README.md) | High overhead FEC, BER monitoring |
-
 ---
 
 ## 🧪 Hands-On: 8b/10b Running Disparity Check
@@ -328,5 +326,16 @@ print(f"Final running disparity: {rd}")
 | OIF-400ZR | Standard | Coherent FEC, BER monitoring |
 
 ---
+** — *Next: [Synchronization & Clock Recovery](../09-synchronization-clock-recovery/README.md)*
 
-> **"Physical layer errors are the canary in the coal mine — they reveal channel health before frames start dying."** — *Next: [Synchronization & Clock Recovery](../09-synchronization-clock-recovery/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Crc | CRC error detection |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Checksum | Transport checksums |
+
+
+<div align="center">
+**[⬆ Back to Top](#error-detection-at-physical-layer)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-modulation/README.md)** | **[Next →](../09-synchronization-clock-recovery/README.md)**
+</div>

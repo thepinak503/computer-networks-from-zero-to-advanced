@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Modern Management: NETCONF/RESTCONF/gNMI
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Modern Management: NETCONF, RESTCONF, gNMI
+
+[← Previous Topic](../02-snmp-deep-dive/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-configuration-management-iac/README.md)
 
 ---
 
@@ -526,23 +532,17 @@ flowchart TD
     Preference --> gNMI
 ```
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Devices | Device management |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud management |
+| [Network Security (Module 09)](../09-network-security/README.md) | Monitoring | Security management |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | P4Runtime |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Gnmi | gNMI |
 
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Management Protocols](../08-network-management-protocols/03-netconf-restconf/README.md) | 08 | Protocol fundamentals |
-| [Kubernetes/CNI Integration](../14-cloud-networking/03-kubernetes-cni/README.md) | 14 | gNMI in cloud-native networking |
-| [Intent-Based Networking](../16-advanced-topics/03-intent-based-networking/README.md) | 16 | gNMI/P4Runtime for IBN |
-| [Configuration Management IaC](../04-configuration-management-iac/README.md) | 13 | Using these protocols for IaC |
 
----
-
-## Navigation
-
-👈 **Previous:** [SNMP Deep Dive](../02-snmp-deep-dive/README.md)
-
-👉 **Next:** [Configuration Management & IaC](../04-configuration-management-iac/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+<div align="center">
+**[⬆ Back to Top](#modern-management-netconf-restconf-gnmi)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-snmp-deep-dive/README.md)** | **[Next →](../04-configuration-management-iac/README.md)**
+</div>

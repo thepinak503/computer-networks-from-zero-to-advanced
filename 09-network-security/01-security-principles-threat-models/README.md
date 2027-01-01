@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 01. Security Principles & Threat Models
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-cryptography-foundations/README.md)
+
+---
+
 # 01. Security Principles & Threat Models
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Security Principles & Threat Models**
@@ -230,21 +240,6 @@ quadrantChart
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Cryptography Foundations](../02-cryptography-foundations/README.md) | 09 | **Next topic** — Crypto implements CIA |
-| [Network Access Control](../03-network-access-control/README.md) | 09 | Implements least privilege at network edge |
-| [Zero Trust Architecture](../07-zero-trust-architecture/README.md) | 09 | Modern defense-in-depth implementation |
-| [TLS/SSL](../../08-application-layer/04-tls-ssl/README.md) | 08 | Confidentiality & integrity for app layer |
-| [IPsec](../../05-network-layer/15-ipsec/README.md) | 05 | Network-layer CIA (AH/ESP) |
-| [BGP Security](../../06-routing/13-routing-security/README.md) | 06 | Routing integrity (RPKI, BGPsec) |
-| [Wi-Fi Security](../../10-wireless-and-mobile-networks/03-wi-fi-security/README.md) | 10 | Wireless NAC & encryption |
-| [Cloud IAM](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Identity-based access in cloud |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -256,10 +251,16 @@ quadrantChart
 | Saltzer & Schroeder (1975) | [Protection Principles](https://web.mit.edu/Saltzer/www/publications/protection/) |
 | RFC 4949 | [Internet Security Glossary](https://www.rfc-editor.org/rfc/rfc4949) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Introduction (Module 00)](../00-introduction/README.md) | Security Preview | Security mindset |
+| [Network Models (Module 02)](../02-network-models/README.md) | Cross Layer | Security at each layer |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | SIEM integration |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ai/Ml | AI for threat detection |
 
-| Previous | Next |
-|----------|------|
-| [Module 09 Overview](../README.md) | [02. Cryptography Foundations](../02-cryptography-foundations/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#01-security-principles-threat-models)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-cryptography-foundations/README.md)**
+</div>

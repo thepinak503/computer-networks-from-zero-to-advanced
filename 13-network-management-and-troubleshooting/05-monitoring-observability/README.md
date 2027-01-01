@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Monitoring & Observability
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Monitoring & Observability
+
+[← Previous Topic](../04-configuration-management-iac/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-troubleshooting-methodologies/README.md)
 
 ---
 
@@ -678,23 +684,15 @@ scrape_configs:
 {job="network-syslog"} |~ "(?i)authentication failed|login invalid"
 ```
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Metrics | Prometheus metrics |
+| [Network Security (Module 09)](../09-network-security/README.md) | Monitoring | Security monitoring |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Int | Telemetry |
 
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Performance Metrics](../12-network-performance/02-performance-metrics/README.md) | 12 | Deep dive on performance metrics |
-| [TCP Metrics](../07-transport-layer/04-tcp-metrics/README.md) | 07 | Transport-layer observability |
-| [Device Telemetry](../11-network-operations/05-device-telemetry/README.md) | 11 | Vendor-specific telemetry |
-| [Packet Analysis](../07-packet-analysis-wireshark/README.md) | 13 | Deep packet inspection for troubleshooting |
 
----
-
-## Navigation
-
-👈 **Previous:** [Configuration Management & IaC](../04-configuration-management-iac/README.md)
-
-👉 **Next:** [Troubleshooting Methodologies](../06-troubleshooting-methodologies/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+<div align="center">
+**[⬆ Back to Top](#monitoring-observability)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-configuration-management-iac/README.md)** | **[Next →](../06-troubleshooting-methodologies/README.md)**
+</div>

@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **MPLS & MPLS-TE**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> MPLS & MPLS Traffic Engineering
 
-[<< Module 16 Index](../README.md) | [Next: Segment Routing >>](../02-segment-routing/README.md)
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-segment-routing/README.md)
 
 ---
 
@@ -150,3 +154,16 @@ rsvp-te --cspf --te-db ospf-te
 ---
 
 [<< Module 16 Index](../README.md) | [Next: Segment Routing >>](../02-segment-routing/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Label switching |
+| [Routing (Module 06)](../06-routing/README.md) | Te | MPLS-TE |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Vxlan | MPLS vs VXLAN |
+
+
+<div align="center">
+**[⬆ Back to Top](#mpls-mpls-traffic-engineering)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-segment-routing/README.md)**
+</div>

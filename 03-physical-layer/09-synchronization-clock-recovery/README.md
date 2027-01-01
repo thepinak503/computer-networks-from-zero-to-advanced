@@ -1,6 +1,15 @@
-# 03.9 Synchronization & Clock Recovery
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Synchronization & Clock Recovery
 
-> **"The transmitter and receiver must dance to the same beat — without a shared conductor."**
+[← Previous Topic](../08-error-detection-physical/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-ethernet-physical-evolution/README.md)
+
+---
+
+# 03.9 Synchronization & Clock Recovery
+**
 
 ---
 
@@ -283,17 +292,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | Manchester, 8b/10b, 64b/66b provide sync |
-| **Error Detection** | [03.8](../08-error-detection-physical/README.md) | Sync loss = burst errors |
-| **Modulation** | [03.7](../07-modulation/README.md) | Constellation rotation = phase error |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | Each speed has CDR spec |
-| **SerDes** | [Module 11](../11-network-devices-and-infrastructure/README.md) | CDR is core SerDes block |
-| **Coherent Optical** | [03.11](../11-fiber-optics-deep-dive/README.md) | DSP-based carrier + timing recovery |
-
 ---
 
 ## 🧪 Hands-On: Mueller-Muller TED Simulation
@@ -406,5 +404,8 @@ print(f"Expected: negative (sampling early)")
 | *High-Speed Serial I/O Made Simple* (Xilinx/AMD) | App Note | FPGA CDR implementation |
 
 ---
+** — *Next: [Ethernet Physical Layer Evolution](../10-ethernet-physical-evolution/README.md)*
 
-> **"Synchronization is the invisible handshake that makes every bit count."** — *Next: [Ethernet Physical Layer Evolution](../10-ethernet-physical-evolution/README.md)*
+<div align="center">
+**[⬆ Back to Top](#synchronization-clock-recovery)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-error-detection-physical/README.md)** | **[Next →](../10-ethernet-physical-evolution/README.md)**
+</div>

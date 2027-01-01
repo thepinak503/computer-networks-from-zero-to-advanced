@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 04. Flow Control
+
+[← Previous Topic](../03-error-correction/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-mac-random-access/README.md)
+
+---
+
 # 04. Flow Control
 
 > **How does a fast sender avoid overwhelming a slow receiver?**
@@ -329,16 +339,6 @@ print("After ACK 1:", sw.send_window())  # [4]
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| *Computer Networks* (Tanenbaum) §3.4 | Textbook |
-| [IEEE 802.3x - PAUSE Frames](https://standards.ieee.org/ieee/802.3/) | Standard |
-| [IEEE 802.1Qbb - PFC](https://standards.ieee.org/ieee/802.1/) | Standard |
-| [IEEE 802.1Qau - Credit-Based](https://standards.ieee.org/ieee/802.1/) | Standard |
-| [RFC 3449 - TCP Performance (BDP)](https://www.rfc-editor.org/rfc/rfc3449) | Related (TCP) |
-
 ---
 
 ## ✅ Self-Check
@@ -355,3 +355,15 @@ print("After ACK 1:", sw.send_window())  # [4]
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [03. Error Correction](../03-error-correction/README.md) | [Module 04: Data Link Layer](../README.md) | [05. MAC Random Access](../05-mac-random-access/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Flow Control | TCP sliding window |
+| [Performance (Module 12)](../12-network-performance/README.md) | Aqm | Active queue management |
+
+
+<div align="center">
+**[⬆ Back to Top](#04-flow-control)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-error-correction/README.md)** | **[Next →](../05-mac-random-access/README.md)**
+</div>

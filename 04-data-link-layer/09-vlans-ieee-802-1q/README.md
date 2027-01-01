@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 09. VLANs (IEEE 802.1Q)
+
+[← Previous Topic](../08-ethernet-ieee-802-3/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-spanning-tree-protocol/README.md)
+
+---
+
 # 09. VLANs (IEEE 802.1Q)
 
 > **Virtual LANs — Segmenting broadcast domains at Layer 2**
@@ -319,15 +329,6 @@ ip link add link eth0.100 name eth0.100.200 type vlan id 200 protocol 802.1ad
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.1Q Standard](https://standards.ieee.org/ieee/802.1/) | Official |
-| [IEEE 802.1ad (QinQ)](https://standards.ieee.org/ieee/802.1/) | Provider bridging |
-| *Network Warrior* (O'Reilly) Ch. 6 | Practical |
-| [Cisco VLAN Design Guide](https://www.cisco.com/c/en/us/support/docs/lan-switching/vlan/) | Vendor |
-
 ---
 
 ## ✅ Self-Check
@@ -344,3 +345,15 @@ ip link add link eth0.100 name eth0.100.200 type vlan id 200 protocol 802.1ad
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [08. Ethernet IEEE 802.3](../08-ethernet-ieee-802-3/README.md) | [Module 04: Data Link Layer](../README.md) | [10. Spanning Tree Protocol](../10-spanning-tree-protocol/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Subnetting | L2 vs L3 segmentation |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Vxlan | Overlay VLANs |
+
+
+<div align="center">
+**[⬆ Back to Top](#09-vlans-ieee-8021q)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-ethernet-ieee-802-3/README.md)** | **[Next →](../10-spanning-tree-protocol/README.md)**
+</div>

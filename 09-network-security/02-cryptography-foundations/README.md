@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 02. Cryptography Foundations
+
+[← Previous Topic](../01-security-principles-threat-models/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-network-access-control/README.md)
+
+---
+
 # 02. Cryptography Foundations
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Cryptography Foundations**
@@ -270,21 +280,6 @@ graph LR
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Security Principles](../01-security-principles-threat-models/README.md) | 09 | **Previous topic** — Crypto implements CIA |
-| [TLS/SSL](../../08-application-layer/04-tls-ssl/README.md) | 08 | Applied crypto: handshake, record layer, certificates |
-| [HTTPS/DNSSEC](../../08-application-layer/02-dns/README.md) | 08 | TLS for HTTPS, DNSSEC for DNS integrity |
-| [IPsec (AH/ESP/IKE)](../../05-network-layer/15-ipsec/README.md) | 05 | Network-layer crypto |
-| [WireGuard / VPNs](../06-vpns/README.md) | 09 | Modern VPN crypto (Noise protocol, ChaCha20-Poly1305) |
-| [BGPsec](../../06-routing/13-routing-security/README.md) | 06 | Cryptographic route validation |
-| [SSH / Remote Access](../../08-application-layer/07-remote-access/README.md) | 08 | Key-based auth, host keys |
-| [Post-Quantum Crypto](../../17-emerging-networking/01-quantum-networking/README.md) | 17 | Kyber, Dilithium, hybrid KEM |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -298,10 +293,6 @@ graph LR
 | FIPS 203/204/205 | [Post-Quantum Standards](https://csrc.nist.gov/projects/post-quantum-cryptography) |
 | Bernstein et al. | [NaCl/libsodium](https://nacl.cr.yp.to/) |
 
----
-
-## 🧭 Navigation
-
-| Previous | Next |
-|----------|------|
-| [01. Security Principles & Threat Models](../01-security-principles-threat-models/README.md) | [03. Network Access Control](../03-network-access-control/README.md) |
+<div align="center">
+**[⬆ Back to Top](#02-cryptography-foundations)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-security-principles-threat-models/README.md)** | **[Next →](../03-network-access-control/README.md)**
+</div>

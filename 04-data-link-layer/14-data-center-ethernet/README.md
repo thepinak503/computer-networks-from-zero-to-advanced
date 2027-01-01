@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 14. Data Center Ethernet
+
+[← Previous Topic](../13-wifi-data-link/README.md)
+[Module Index](../README.md)
+[Next Topic →](../15-link-layer-discovery-protocol/README.md)
+
+---
+
 # 14. Data Center Ethernet
 
 > **High-speed, low-latency, lossless Ethernet for modern data centers — 25G/50G/100G/400G, FEC, DCB, RDMA**
@@ -290,16 +300,6 @@ Underlay (IP Fabric):        Overlay (VXLAN):
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.3cd/bs/ck/df](https://standards.ieee.org/ieee/802.3/) | 25G-800G standards |
-| [IBTA RoCEv2 Spec](https://www.infinibandta.org/) | RDMA transport |
-| [DCQCN (IEEE 802.1Qau)](https://standards.ieee.org/ieee/802.1/) | Congestion control |
-| *Data Center Networking* (Dutt/Victor) | Book |
-| [OpenCompute Network Specs](https://www.opencompute.org/wiki/Network) | Hyperscale designs |
-
 ---
 
 ## ✅ Self-Check
@@ -317,3 +317,17 @@ Underlay (IP Fabric):        Overlay (VXLAN):
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [13. Wi-Fi Data Link](../13-wifi-data-link/README.md) | [Module 04: Data Link Layer](../README.md) | [15. Link Layer Discovery Protocol](../15-link-layer-discovery-protocol/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Ethernet Physical | PHY evolution |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Switch | Switch forwarding |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Vxlan | VXLAN/EVPN |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+
+
+<div align="center">
+**[⬆ Back to Top](#14-data-center-ethernet)** | **[📖 Module Index](../README.md)** | **[← Previous](../13-wifi-data-link/README.md)** | **[Next →](../15-link-layer-discovery-protocol/README.md)**
+</div>

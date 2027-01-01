@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Directory Services — LDAP, Active Directory
+
+[← Previous Topic](../09-network-management/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-streaming-realtime/README.md)
+
+---
+
 # Directory Services — LDAP, Active Directory
 
 > **Module 08** | **Topic 10** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Directory Services**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Network Management](../09-network-management/README.md) | [Module 08: Application Layer](../README.md) | [Streaming & Real-Time →](../11-streaming-realtime/README.md) |
-
----
-
-## Related Topics
-
-- [Network Management](../09-network-management/README.md) — LDAP for device auth
-- [Module 09: Network Security](../../09-network-security/README.md) — Authentication, Kerberos
-- [Remote Access](../07-remote-access/README.md) — SSH/LDAP integration
-- [Module 11: Network Devices](../../11-network-devices-and-infrastructure/README.md) — Device authentication
 
 ---
 
@@ -426,10 +417,14 @@ New-GPLink -Name "Workstation Policy" -Target "OU=Workstations,DC=corp,DC=exampl
 - [Active Directory Documentation](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/)
 - [SCIM 2.0](https://tools.ietf.org/html/rfc7644)
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Access Control | 802.1X/RADIUS |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud identity |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Network Management](../09-network-management/README.md) | [Module 08: Application Layer](../README.md) | [Streaming & Real-Time →](../11-streaming-realtime/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#directory-services-ldap-active-directory)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-network-management/README.md)** | **[Next →](../11-streaming-realtime/README.md)**
+</div>

@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **Segment Routing**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> Segment Routing (SR)
 
-[<< Previous: MPLS & MPLS-TE](../01-mpls-mpls-te/README.md) | [Module 16 Index](../README.md) | [Next: P4 Data Plane Programming >>](../03-data-plane-programming-p4/README.md)
+[← Previous Topic](../01-mpls-mpls-te/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-data-plane-programming-p4/README.md)
 
 ---
 
@@ -174,3 +178,16 @@ gobgp global rib add -afi ipv6 -safi sr-policy \
 ---
 
 [<< Previous: MPLS & MPLS-TE](../01-mpls-mpls-te/README.md) | [Module 16 Index](../README.md) | [Next: P4 Data Plane Programming >>](../03-data-plane-programming-p4/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Sr | SR-MPLS/SRv6 |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Evpn | SR-EVPN |
+| [Performance (Module 12)](../12-network-performance/README.md) | Te | SR-TE |
+
+
+<div align="center">
+**[⬆ Back to Top](#segment-routing-sr)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-mpls-mpls-te/README.md)** | **[Next →](../03-data-plane-programming-p4/README.md)**
+</div>

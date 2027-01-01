@@ -1,26 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Application Layer Paradigms
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-dns/README.md)
+
+---
+
 # Application Layer Paradigms
 
 > **Module 08** | **Topic 01** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Application Layer Paradigms**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| — | [Module 08: Application Layer](../README.md) | [DNS →](../02-dns/README.md) |
-
----
-
-## Related Topics
-
-- [DNS](../02-dns/README.md) — Name resolution for service discovery
-- [HTTP Versions](../03-http-versions/README.md) — Web application protocol
-- [Module 01: Network Types & Architectures](../../01-network-types-and-architectures/README.md) — Client-server vs P2P
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — TCP/UDP foundations
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — CDNs, edge computing
 
 ---
 
@@ -319,10 +309,14 @@ How clients find service instances:
 - [Building Microservices](https://www.oreilly.com/library/view/building-microservices/9781492034025/) — Sam Newman
 - [Serverless Architectures](https://martinfowler.com/articles/serverless.html) — Martin Fowler
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Services | Transport services |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdns | CDN architecture |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| — | [Module 08: Application Layer](../README.md) | [DNS →](../02-dns/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#application-layer-paradigms)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-dns/README.md)**
+</div>

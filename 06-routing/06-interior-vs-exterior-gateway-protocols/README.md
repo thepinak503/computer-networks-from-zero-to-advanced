@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Interior vs Exterior Gateway Protocols
+
+[← Previous Topic](../05-path-vector-bgp/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-routing-metrics-path-selection/README.md)
+
+---
+
 # 06.6 Interior vs Exterior Gateway Protocols
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 06 of 14 | **Estimated Time**: 45-60 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Explain Administrative Distance and route preference
 - [ ] Describe when to use IGP vs EGP
 - [ ] Configure basic IGP/EGP interaction
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [05 Path Vector (BGP)](../05-path-vector-bgp/README.md) | [Module 06: Routing](../README.md) | [07 Routing Metrics & Path Selection](../07-routing-metrics-path-selection/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.6 Interior vs Exterior Gateway Protocols**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Distance Vector Protocols](../03-distance-vector-protocols/README.md) | 06.3 | RIP, EIGRP as IGPs |
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | OSPF, IS-IS as IGPs |
-| [Path Vector (BGP)](../05-path-vector-bgp/README.md) | 06.5 | BGP as EGP |
-| [Modern Internet Architecture](../../15-modern-internet-architecture/02-autonomous-systems-peering/README.md) | 15.2 | AS relationships, peering |
-| [Routing Security](../13-routing-security/README.md) | 06.13 | RPKI, BGPsec, MANRS |
 
 ---
 
@@ -322,8 +310,15 @@ Disaster: OSPF LSDB explodes (900k+ LSAs), SPF thrashes, memory/CPU exhaustion, 
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Data plane |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router architecture |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+
+
 <div align="center">
-
-**[⬆ Top](#066-interior-vs-exterior-gateway-protocols)** | **[⬅ Prev: Path Vector (BGP)](../05-path-vector-bgp/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Routing Metrics & Path Selection →](../07-routing-metrics-path-selection/README.md)**
-
+**[⬆ Back to Top](#interior-vs-exterior-gateway-protocols)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-path-vector-bgp/README.md)** | **[Next →](../07-routing-metrics-path-selection/README.md)**
 </div>

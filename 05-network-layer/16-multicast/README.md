@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > Multicast
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> IP Multicast
 
-# IP Multicast
-
-**Multicast** delivers packets from **one source to multiple receivers** (one-to-many) using group addresses. Receivers **join groups** dynamically.
+[← Previous Topic](../15-ipsec/README.md)
+[Module Index](../README.md)
+[Next Topic →](../17-anycast-load-balancing/README.md)
 
 ---
 
@@ -213,15 +215,15 @@ Else → DROP (prevent loops)
 
 ---
 
-## Related Topics
+## 🔗 Related Concepts
 
-- [IPv4 Addressing](02-ipv4-addressing/README.md) — Class D addresses
-- [IPv6 Addressing](09-ipv6-addressing/README.md) — ff00::/8 structure
-- [Module 06: Routing](../06-routing-protocols/README.md) — PIM, MSDP, BGP MVPN
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — EVPN BUM, VXLAN multicast
-- [Module 16: Advanced](../16-advanced-topics/README.md) — BIER, P2MP, multicast VPN
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `igmp`, `mld`, `pim`, `mrinfo`, `mtrace`
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Pim | Multicast routing |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Streaming | Live streaming |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdn | CDN distribution |
 
----
 
-**Previous:** [IPsec](15-ipsec/README.md) | **Next:** [Anycast & Load Balancing](17-anycast-load-balancing/README.md)
+<div align="center">
+**[⬆ Back to Top](#ip-multicast)** | **[📖 Module Index](../README.md)** | **[← Previous](../15-ipsec/README.md)** | **[Next →](../17-anycast-load-balancing/README.md)**
+</div>

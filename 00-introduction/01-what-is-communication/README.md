@@ -2,6 +2,7 @@
 > [Module 00: Introduction to Computer Networks](../README.md)
 > What Is Communication?
 
+[← Previous Topic](../README.md)
 [Module Index](../README.md)
 [Next Topic →](../02-what-is-a-computer-network/README.md)
 
@@ -144,14 +145,6 @@ graph TD
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Module 00 README](../README.md) | [Module Index](../README.md) | [What Is a Computer Network? →](../02-what-is-a-computer-network/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [Shannon, C. (1948). *A Mathematical Theory of Communication*](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf) — Foundational paper
@@ -160,8 +153,14 @@ graph TD
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Models (Module 02)](../02-network-models/README.md) | Layer Responsibilities | OSI/TCP/IP layer mapping |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Transport Services | End-to-end communication |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#what-is-communication)** | **[📖 Next Topic: What Is a Computer Network? →](../02-what-is-a-computer-network/README.md)**
-
+**[⬆ Back to Top](#what-is-communication)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-what-is-a-computer-network/README.md)**
 </div>

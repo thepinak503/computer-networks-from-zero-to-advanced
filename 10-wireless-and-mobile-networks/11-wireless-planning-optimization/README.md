@@ -1,6 +1,15 @@
-# 10.11 Wireless Network Planning & Optimization
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Wireless Network Planning & Optimization
 
-> **"A wireless network is only as good as its weakest link. Planning turns hope into engineering."**
+[← Previous Topic](../10-vehicular-networks/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-emerging-wireless/README.md)
+
+---
+
+# 10.11 Wireless Network Planning & Optimization
+**
 
 ---
 
@@ -333,18 +342,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | Propagation models, link budget, interference |
-| **Wi-Fi Evolution** | [10.2](../02-wifi-evolution/README.md) | 802.11r/k/v/ai, BSS Coloring, OFDMA, MLO |
-| **Wi-Fi Security** | [10.3](../03-wifi-security/README.md) | WPA3, SAE, OWE, PMF in roaming |
-| **Cellular Architecture** | [10.4](../04-cellular-architecture/README.md) | RAN planning, PCI, SON, neighbor lists |
-| **5G Deep Dive** | [10.5](../05-5g-deep-dive/README.md) | NR beam management, BWP, CORESET, SSB |
-| **Mobile IP & Roaming** | [10.6](../06-mobile-ip-roaming/README.md) | Handover optimization, conditional HO, DAPS |
-| **Performance** | [Module 12](../12-network-performance/README.md) | QoS, AQM, capacity planning, benchmarking |
-
 ---
 
 ## 🧪 Hands-On: Wi-Fi Survey with Ekahau / NetSpot
@@ -397,5 +394,16 @@ sudo iwlist wlan0 scan | grep -E "Cell|Channel|Signal|ESSID"
 | *802.11 Wireless Networks: The Definitive Guide* (Gast) | Book | Deep 802.11 analysis |
 
 ---
+** — *Next: [Emerging Wireless](../12-emerging-wireless/README.md)*
 
-> **"Planning without measurement is guessing. Measurement without planning is wandering. Together, they're engineering."** — *Next: [Emerging Wireless](../12-emerging-wireless/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Cabling | Wireless cabling |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | Wireless monitoring |
+
+
+<div align="center">
+**[⬆ Back to Top](#wireless-network-planning-optimization)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-vehicular-networks/README.md)** | **[Next →](../12-emerging-wireless/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 07. MAC Channelization (FDMA, TDMA, CDMA, OFDMA)
+
+[← Previous Topic](../06-mac-controlled-access/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-ethernet-ieee-802-3/README.md)
+
+---
+
 # 07. MAC Channelization (FDMA, TDMA, CDMA, OFDMA)
 
 > **How do we divide a shared medium into multiple logical channels?**
@@ -334,16 +344,6 @@ ofdma.print_allocation(0)
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [OFDMA Tutorial (Keysight)](https://www.keysight.com/us/en/assets/7018-06243/white-papers/5989-6507.pdf) | Technical |
-| [3GPP TS 36.211 - LTE Physical Channels](https://www.3gpp.org/ftp/Specs/archive/36_series/36.211/) | Standard |
-| [3GPP TS 38.211 - 5G NR Physical Channels](https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/) | Standard |
-| [IEEE 802.11ax - OFDMA](https://standards.ieee.org/ieee/802.11/) | Standard |
-| *Wireless Communications* (Goldsmith) Ch. 6 | Textbook |
-
 ---
 
 ## ✅ Self-Check
@@ -359,3 +359,18 @@ ofdma.print_allocation(0)
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [06. MAC Controlled Access](../06-mac-controlled-access/README.md) | [Module 04: Data Link Layer](../README.md) | [08. Ethernet IEEE 802.3](../08-ethernet-ieee-802-3/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Csma/Ca | Wi-Fi CSMA/CA |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Bluetooth | Bluetooth MAC |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Tdma | Cellular TDMA |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | Time-sensitive networking |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Ofdma | OFDMA in Wi-Fi 6/5G |
+
+
+<div align="center">
+**[⬆ Back to Top](#07-mac-channelization-fdma-tdma-cdma-ofdma)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-mac-controlled-access/README.md)** | **[Next →](../08-ethernet-ieee-802-3/README.md)**
+</div>

@@ -1,20 +1,16 @@
-# 12. Future Internet Architectures
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 12. Future Internet Architectures
 
-[Home](../../README.md) > [Module 15](../README.md) > Future Internet Architectures
+[← Previous Topic](../11-internet-resilience/README.md)
+[Module Index](../README.md)
+[Next Topic →](../16-advanced-networking/README.md)
 
 ---
 
-## Navigation
+# 12. Future Internet Architectures
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [11. Internet Resilience](../11-internet-resilience/README.md) | [Module 15: Modern Internet Architecture](../README.md) | — |
-
-## Related Topics
-
-- [Module 16: Advanced BGP & Routing Security — P4, SRv6](../../16-advanced-bgp-routing-security/02-p4-srv6/README.md) — Programmable data planes, segment routing
-- [Module 16: In-band Network Telemetry (INT)](../../16-advanced-bgp-routing-security/05-int-telemetry/README.md) — Per-packet telemetry
-- [Module 17: Future Internet Architectures](../../17-future-internet-architectures/README.md) — SCION, NDN, Quantum, DTN, 6G integration
+[Home](../../README.md) > [Module 15](../README.md) > Future Internet Architectures
 
 ---
 
@@ -465,3 +461,16 @@ graph TB
 | 10 | [Censorship & Circumvention](../10-censorship-circumvention/README.md) | GFW techniques, OONI, obfuscation, pluggable transports |
 | 11 | [Internet Resilience](../11-internet-resilience/README.md) | Fast failover, diversity, observability, chaos engineering |
 | 12 | [Future Internet Architectures](../12-future-internet-architectures/README.md) | P4, SRv6, NDN, SCION, PQC, DTN, AI-native, 6G |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Quantum | Quantum internet |
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Icn | Information-centric networking |
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Scion | SCION architecture |
+
+
+<div align="center">
+**[⬆ Back to Top](#12-future-internet-architectures)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-internet-resilience/README.md)** | **[Next →](../16-advanced-networking/README.md)**
+</div>

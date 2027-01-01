@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 02: UDP (User Datagram Protocol)
+
+[← Previous Topic](../01-transport-layer-services/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-tcp-connection-management/README.md)
+
+---
+
 # Topic 02: UDP (User Datagram Protocol)
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 01: Transport Layer Services](01-transport-layer-services/README.md)
@@ -18,27 +28,6 @@ UDP is a minimal, connectionless transport protocol that provides **datagram** d
 - [ ] Explain UDP-Lite and its use cases
 - [ ] Compare UDP vs TCP trade-offs
 - [ ] Understand how applications implement reliability on top of UDP
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [01: Transport Layer Services](01-transport-layer-services/README.md) | [Module 07](../README.md) | [03: TCP Connection Management](03-tcp-connection-management/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > UDP
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [DNS](../08-application-layer/08.2-dns/README.md) | 08 | Primary UDP application |
-| [QUIC & HTTP/3](11-quic-http3/README.md) | 07 | UDP-based modern transport |
-| [Load Balancers](../11-network-devices-and-infrastructure/11.3-load-balancers/README.md) | 11 | UDP load balancing (L4) |
-| [Streaming & Real-Time](../08-application-layer/08.11-streaming-realtime/README.md) | 08 | RTP/RTCP over UDP |
 
 ---
 
@@ -243,3 +232,16 @@ udp.length > 100       # Large datagrams
 ---
 
 > **Previous**: [01: Transport Layer Services](01-transport-layer-services/README.md) | **Next**: [03: TCP Connection Management](03-tcp-connection-management/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Dns | DNS over UDP |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Streaming | RTP over UDP |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Quic | QUIC over UDP |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-02-udp-user-datagram-protocol)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-transport-layer-services/README.md)** | **[Next →](../03-tcp-connection-management/README.md)**
+</div>

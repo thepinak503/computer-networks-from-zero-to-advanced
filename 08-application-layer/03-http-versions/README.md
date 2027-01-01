@@ -1,26 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> HTTP Versions — HTTP/1.1, HTTP/2, HTTP/3
+
+[← Previous Topic](../02-dns/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-tls-ssl/README.md)
+
+---
+
 # HTTP Versions — HTTP/1.1, HTTP/2, HTTP/3
 
 > **Module 08** | **Topic 03** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **HTTP Versions**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← DNS](../02-dns/README.md) | [Module 08: Application Layer](../README.md) | [TLS/SSL →](../04-tls-ssl/README.md) |
-
----
-
-## Related Topics
-
-- [DNS](../02-dns/README.md) — Host resolution for HTTP
-- [TLS/SSL](../04-tls-ssl/README.md) — HTTPS = HTTP over TLS
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — TCP, QUIC foundations
-- [Module 09: Network Security](../../09-network-security/README.md) — TLS details
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — Web Performance, CDNs
 
 ---
 
@@ -336,10 +326,15 @@ h2load -n 1000 -c 100 -m 10 https://example.com
 - [High Performance Browser Networking](https://hpbn.co/) — Ilya Grigorik
 - [HTTP/3 Explained](https://http3-explained.haxx.se/) — Daniel Stenberg
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | HTTP over TCP |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | HTTP/3 over QUIC |
+| [Network Security (Module 09)](../09-network-security/README.md) | Waf | Web application firewall |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← DNS](../02-dns/README.md) | [Module 08: Application Layer](../README.md) | [TLS/SSL →](../04-tls-ssl/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#http-versions-http11-http2-http3)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-dns/README.md)** | **[Next →](../04-tls-ssl/README.md)**
+</div>

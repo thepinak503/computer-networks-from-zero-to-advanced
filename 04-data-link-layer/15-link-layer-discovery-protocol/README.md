@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 15. Link Layer Discovery Protocol (LLDP, 802.1AB)
+
+[← Previous Topic](../14-data-center-ethernet/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-network-layer/README.md)
+
+---
+
 # 15. Link Layer Discovery Protocol (LLDP, 802.1AB)
 
 > **Neighbor discovery at Layer 2 — The standard for "who's connected to my port"**
@@ -333,15 +343,6 @@ show lldp med-config
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.1AB](https://standards.ieee.org/ieee/802.1/) | LLDP Standard |
-| [ANSI/TIA-1057](https://www.tiaonline.org/) | LLDP-MED |
-| [IEEE 802.1Qaz](https://standards.ieee.org/ieee/802.1/) | DCBX |
-| [LLDP-MED Application Notes](https://www.tiaonline.org/wp-content/uploads/2018/03/TIA-1057.pdf) | Voice VLAN/PoE |
-
 ---
 
 ## ✅ Self-Check
@@ -359,3 +360,7 @@ show lldp med-config
 | Previous | Module Index | Next Module |
 |----------|--------------|-------------|
 | [14. Data Center Ethernet](../14-data-center-ethernet/README.md) | [Module 04: Data Link Layer](../README.md) | [Module 05: Network Layer](../../05-network-layer/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#15-link-layer-discovery-protocol-lldp-8021ab)** | **[📖 Module Index](../README.md)** | **[← Previous](../14-data-center-ethernet/README.md)** | **[Next →](../05-network-layer/README.md)**
+</div>

@@ -1,27 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> 6G & Beyond
+
+[← Previous Topic](../05-neuromorphic-brain-computer-interfaces/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-network-coding-information-centric/README.md)
+
+---
+
 # 6G & Beyond
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 6 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [05 Neuromorphic & BCI](../05-neuromorphic-brain-computer-interfaces/README.md) | [Module 17 Overview](../README.md) | [07 Network Coding & ICN](../07-network-coding-information-centric/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > 6G & Beyond
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 10](../../10-wireless-and-mobile-networks/README.md) | 5G/NR | 6G evolution from 5G NR, same framework |
-| [Module 16](../../16-deterministic-networking/README.md) | AI/ML for Networking | 6G = AI-native air interface, network AI |
-| [Module 17](../05-neuromorphic-brain-computer-interfaces/README.md) | Neuromorphic | Neuromorphic receivers, event-driven processing |
-| [Module 15](../../15-advanced-topics/README.md) | Future Internet | 6G as enabler for holographic, digital twin |
 
 ---
 
@@ -437,3 +426,16 @@ for f in np.arange(110, 175, 10):
 ---
 
 *Next: [Network Coding & Information-Centric Networking](../07-network-coding-information-centric/README.md) — Coding for reliability and named-data networking.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | 5G | 5G to 6G |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | 6G TSN |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ai/Ml | AI-native 6G |
+
+
+<div align="center">
+**[⬆ Back to Top](#6g-beyond)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-neuromorphic-brain-computer-interfaces/README.md)** | **[Next →](../07-network-coding-information-centric/README.md)**
+</div>

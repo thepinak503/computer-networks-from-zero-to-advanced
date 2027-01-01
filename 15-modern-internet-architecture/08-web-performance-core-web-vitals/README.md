@@ -1,21 +1,16 @@
-# 08. Web Performance & Core Web Vitals
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 08. Web Performance & Core Web Vitals
 
-[Home](../../README.md) > [Module 15](../README.md) > Web Performance & Core Web Vitals
+[← Previous Topic](../07-internet-governance/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-privacy-on-internet/README.md)
 
 ---
 
-## Navigation
+# 08. Web Performance & Core Web Vitals
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [07. Internet Governance](../07-internet-governance/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [09. Privacy on the Internet](../09-privacy-on-internet/README.md) |
-
-## Related Topics
-
-- [Module 07: QUIC & HTTP/3](../../07-quic-http3/README.md) — Transport protocols, 0-RTT, connection migration
-- [Module 08: HTTP & Web Protocols — HTTP Caching](../../08-http-web-protocols/04-http-caching/README.md) — Cache-Control, stale-while-revalidate
-- [Module 11: Data Center & IXP Infrastructure — Load Balancers](../../11-data-center-ixp-infrastructure/03-load-balancers/README.md) — L7 optimization, TLS termination
-- [Module 12: Network Performance & Optimization](../../12-network-performance-optimization/README.md) — Latency, throughput, benchmarking methodology
+[Home](../../README.md) > [Module 15](../README.md) > Web Performance & Core Web Vitals
 
 ---
 
@@ -332,3 +327,16 @@ Link: </api/data>; rel=prefetch
 ---
 
 *Previous: [07. Internet Governance](../07-internet-governance/README.md) | Next: [09. Privacy on the Internet](../09-privacy-on-internet/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http | HTTP/2, HTTP/3 |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | QUIC performance |
+| [Performance (Module 12)](../12-network-performance/README.md) | Metrics | Core Web Vitals |
+
+
+<div align="center">
+**[⬆ Back to Top](#08-web-performance-core-web-vitals)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-internet-governance/README.md)** | **[Next →](../09-privacy-on-internet/README.md)**
+</div>

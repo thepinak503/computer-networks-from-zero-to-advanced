@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Network Management Architectures
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Network Management Architectures
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-snmp-deep-dive/README.md)
 
 ---
 
@@ -261,18 +267,21 @@ graph TB
 
 ---
 
-## Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Out-of-Band Management](../11-network-operations/03-out-of-band-management/README.md) | 11 | Deep dive on OOB implementation |
-| [Cloud Network Management](../14-cloud-networking/02-cloud-network-management/README.md) | 14 | Cloud-native management architectures |
-| [Intent-Based Networking](../16-advanced-topics/03-intent-based-networking/README.md) | 16 | IBN as management architecture evolution |
-
----
-
 ## Next Steps
 
 👉 **Next Topic:** [SNMP Deep Dive](../02-snmp-deep-dive/README.md) — Master the most widely deployed network management protocol
 
 📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Devices | Device management |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud management |
+| [Network Security (Module 09)](../09-network-security/README.md) | Monitoring | Security management |
+
+
+<div align="center">
+**[⬆ Back to Top](#network-management-architectures)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-snmp-deep-dive/README.md)**
+</div>

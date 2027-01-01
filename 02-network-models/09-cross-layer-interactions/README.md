@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 09. Cross-Layer Interactions (When Layering Breaks)
+
+[← Previous Topic](../08-protocol-data-units/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-model-critiques-modern-relevance/README.md)
+
+---
+
 # 09. Cross-Layer Interactions (When Layering Breaks)
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Cross-Layer Interactions**  
@@ -284,20 +294,6 @@ flowchart TB
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) | 02 | Normal layer boundaries |
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | Normal header stacking |
-| [TCP/IP Model](../02-tcp-ip-model/README.md) | 02 | Hourglass model context |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **ECN, MSS, CC algorithms detail** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **ECN bits, ICMP, PMTUD, AQM detail** |
-| [Application Layer Protocols](../../08-application-layer/README.md) | 08 | **QUIC, HTTP/3, TLS, DTLS, WebRTC detail** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **MTU, 802.1p QoS, Wi-Fi rate adaptation** |
-
----
-
 ## 📖 Key References
 
 | Reference | Relevance |
@@ -312,10 +308,14 @@ flowchart TB
 | Clark 1988 | [Design Philosophy of DARPA Internet](https://www.cs.princeton.edu/courses/archive/spr05/cos561/papers/clark88design.pdf) |
 | Saltzer, Reed, Clark 1984 | [End-to-End Arguments](https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Ecn | Explicit congestion notification |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Pmtud | Path MTU discovery |
 
-| Previous | Next |
-|----------|------|
-| [08. Protocol Data Units](../08-protocol-data-units/README.md) | [10. Model Critiques & Modern Relevance](../10-model-critiques-modern-relevance/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#09-cross-layer-interactions-when-layering-breaks)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-protocol-data-units/README.md)** | **[Next →](../10-model-critiques-modern-relevance/README.md)**
+</div>

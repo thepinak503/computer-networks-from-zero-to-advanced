@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **P4 Data Plane Programming**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> P4 Data Plane Programming
 
-[<< Previous: Segment Routing](../02-segment-routing/README.md) | [Module 16 Index](../README.md) | [Next: eBPF/XDP Networking >>](../04-ebpf-xdp-networking/README.md)
+[← Previous Topic](../02-segment-routing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-ebpf-xdp-networking/README.md)
 
 ---
 
@@ -285,3 +289,16 @@ p4runtime-sh --grpc-addr localhost:9559 --device-id 1 --election-id 0,1
 ---
 
 [<< Previous: Segment Routing](../02-segment-routing/README.md) | [Module 16 Index](../README.md) | [Next: eBPF/XDP Networking >>](../04-ebpf-xdp-networking/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Switch | Programmable switch |
+| [Routing (Module 06)](../06-routing/README.md) | Data Plane | Data plane programming |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Modern Mgmt | P4Runtime |
+
+
+<div align="center">
+**[⬆ Back to Top](#p4-data-plane-programming)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-segment-routing/README.md)** | **[Next →](../04-ebpf-xdp-networking/README.md)**
+</div>

@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Router Architecture
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Router Architecture
+
+[← Previous Topic](../01-switch-architecture/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-load-balancers/README.md)
 
 ---
 
@@ -361,17 +367,6 @@ Packet Out
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **IP Forwarding / LPM** | [Module 05](../05-network-layer/05-ip-forwarding-longest-prefix-match/README.md) | Core data plane function |
-| **Routing Protocols** | [Module 06](../06-routing/README.md) | Control plane route computation |
-| **BGP / Policy** | [Module 06](../06-routing/11-bgp-in-practice/README.md) | Internet routing control plane |
-| **Segment Routing** | [Module 06](../06-routing/12-segment-routing/README.md) | Modern forwarding paradigm |
-| **Linux Kernel Forwarding** | [Module 16](../16-advanced-networking/06-linux-kernel-networking/README.md) | Software router implementation |
-| **Cloud Router** | [Module 14](../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | Virtualized router in cloud |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -415,25 +410,6 @@ show bfd neighbors detail
 
 ---
 
-## 📖 Further Reading
-
-### Vendor Architecture Guides
-- [Cisco IOS-XR Architecture](https://www.cisco.com/c/en/us/td/docs/iosxr/architecture/ios-xr-architecture.html)
-- [Juniper PTX Series Architecture](https://www.juniper.net/documentation/us/en/software/ptx/ptx-architecture/topics/concept/ptx-architecture-overview.html)
-- [Arista EOS Architecture](https://www.arista.com/assets/data/pdf/Whitepapers/Arista-EOS-Architecture.pdf)
-- [Nokia 7750 SR Architecture](https://www.nokia.com/networks/routers/7750-service-router/)
-
-### Academic Papers
-- "Router Architecture for the Next Generation Internet" (Partridge et al.)
-- "High Performance Router Architecture" (McKeown)
-- "The Case for Programmable Routers" (Bosshart et al., P4)
-
-### Standards & RFCs
-- RFC 3684 - "Router Requirements"
-- RFC 4724 - "Graceful Restart Mechanism for BGP"
-- RFC 5880 - "Bidirectional Forwarding Detection (BFD)"
-- RFC 8342 - "Network Management Datastore Architecture (NMDA)"
-
 ---
 
 ## 🔄 Navigation
@@ -445,3 +421,16 @@ show bfd neighbors detail
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | IP forwarding |
+| [Routing (Module 06)](../06-routing/README.md) | Routing | Control plane |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Linux Kernel | Linux routing |
+
+
+<div align="center">
+**[⬆ Back to Top](#router-architecture)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-switch-architecture/README.md)** | **[Next →](../03-load-balancers/README.md)**
+</div>

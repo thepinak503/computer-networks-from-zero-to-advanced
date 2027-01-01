@@ -1,62 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > ICMPv6 & NDP
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> ICMPv6 & Neighbor Discovery Protocol (NDP)
 
-# ICMPv6 & Neighbor Discovery Protocol (NDP)
-
-ICMPv6 (Protocol 58) is **mandatory** for IPv6 operation. It subsumes IPv4's ICMP, ARP, IGMP, and Router Discovery. **NDP** (RFC 4861) is the core suite.
-
-## ICMPv6 Message Structure
-
-```
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|     Type      |     Code      |          Checksum             |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                         Message Body                          |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-```
-
-**Checksum**: Covers ICMPv6 header + body + **pseudo-header** (src/dst IP, length, next header=58).
-
-## ICMPv6 Message Types
-
-### Error Messages (Types 0–127)
-
-| Type | Code | Description | IPv4 Equivalent |
-|------|------|-------------|-----------------|
-| **1** | 0 | **Destination Unreachable** | ICMPv4 Type 3 |
-|  | 1 | No route to destination | Net Unreachable |
-|  | 2 | Communication administratively prohibited | Admin Prohibited |
-|  | 3 | Beyond scope of source address | — |
-|  | 4 | Address unreachable | Host Unreachable |
-|  | 5 | Port unreachable | Port Unreachable |
-|  | 6 | Source address failed ingress/egress policy | — |
-|  | 7 | Reject route to destination | — |
-| **2** | 0 | **Packet Too Big** | ICMPv4 Type 3 Code 4 |
-|  | — | MTU field included | — |
-| **3** | 0 | **Time Exceeded** — Hop limit exceeded | ICMPv4 Type 11 Code 0 |
-|  | 1 | Fragment reassembly time exceeded | ICMPv4 Type 11 Code 1 |
-| **4** | 0 | **Parameter Problem** — Erroneous header field | ICMPv4 Type 12 |
-|  | 1 | Unrecognized Next Header type | — |
-|  | 2 | Unrecognized IPv6 option | — |
-
-### Informational Messages (Types 128–255)
-
-| Type | Code | Description | IPv4 Equivalent |
-|------|------|-------------|-----------------|
-| **128** | 0 | **Echo Request** | ICMPv4 Type 8 |
-| **129** | 0 | **Echo Reply** | ICMPv4 Type 0 |
-| **130** | 0 | **Multicast Listener Query** (MLD) | IGMP Query |
-| **131** | 0 | **Multicast Listener Report** (MLD) | IGMP Report |
-| **132** | 0 | **Multicast Listener Done** (MLD) | IGMP Leave |
-| **133** | 0 | **Router Solicitation (RS)** | — |
-| **134** | 0 | **Router Advertisement (RA)** | ICMPv4 Type 9 |
-| **135** | 0 | **Neighbor Solicitation (NS)** | ARP Request |
-| **136** | 0 | **Neighbor Advertisement (NA)** | ARP Reply |
-| **137** | 0 | **Redirect** | ICMPv4 Type 5 |
-| **141** | 0 | **Inverse Neighbor Discovery Solicitation** | — |
-| **142** | 0 | **Inverse Neighbor Discovery Advertisement** | — |
-| **143** | 0 | **Multicast Listener Discovery v2 (MLDv2)** | IGMPv3 |
+[← Previous Topic](../10-ipv6-header-extension-headers/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-dhcpv4-dhcpv6/README.md)
 
 ---
 
@@ -315,16 +263,14 @@ Solicited-Node: ff02::1:ffdd:eeff
 
 ---
 
-## Related Topics
+## 🔗 Related Concepts
 
-- [IPv6 Addressing](09-ipv6-addressing/README.md) — Link-local, SLAAC, IID
-- [IPv6 Header](10-ipv6-header-extension-headers/README.md) — Next Header = 58
-- [ICMPv4](07-icmpv4/README.md) — IPv4 equivalent functions
-- [ARP](08-arp-rarp/README.md) — Replaced by NS/NA
-- [DHCPv6](12-dhcpv4-dhcpv6/README.md) — Stateful alternative to SLAAC
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `ping6`, `traceroute6`, `ndisc6`, `radvd`
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — VPC IPv6, RA configuration
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Ndp | Neighbor discovery |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Arp | ARP replacement |
 
----
 
-**Previous:** [IPv6 Header & Extension Headers](10-ipv6-header-extension-headers/README.md) | **Next:** [DHCPv4 & DHCPv6](12-dhcpv4-dhcpv6/README.md)
+<div align="center">
+**[⬆ Back to Top](#icmpv6-neighbor-discovery-protocol-ndp)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-ipv6-header-extension-headers/README.md)** | **[Next →](../12-dhcpv4-dhcpv6/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 11: QUIC & HTTP/3 — UDP-Based Transport, TLS 1.3, Streams
+
+[← Previous Topic](../10-tcp-security/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-sctp/README.md)
+
+---
+
 # Topic 11: QUIC & HTTP/3 — UDP-Based Transport, TLS 1.3, Streams
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 10: TCP Security](10-tcp-security/README.md)
@@ -18,27 +28,6 @@ QUIC (RFC 9000) is a modern transport protocol built on UDP, integrating TLS 1.3
 - [ ] Explain stream multiplexing: bidirectional, unidirectional, priorities
 - [ ] Describe connection migration: connection IDs, path validation
 - [ ] Compare QUIC vs TCP+TLS: head-of-line blocking, middlebox interaction
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [10: TCP Security](10-tcp-security/README.md) | [Module 07](../README.md) | [12: SCTP](12-sctp/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > QUIC & HTTP/3
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | QUIC uses similar algorithms |
-| [TLS 1.3](../08-application-layer/08-tls-ssl/README.md) | 08 | QUIC integrates TLS 1.3 |
-| [HTTP/2](../08-application-layer/07-http2/README.md) | 08 | HTTP/3 replaces HTTP/2 |
-| [Application Layer Protocols](../08-application-layer/README.md) | 08 | QUIC as transport for HTTP/3 |
 
 ---
 
@@ -484,3 +473,16 @@ nghttp3 https://example.com
 ---
 
 > **Previous**: [10: TCP Security](10-tcp-security/README.md) | **Next**: [12: SCTP](12-sctp/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http3 | HTTP/3 |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Mobile | Connection migration |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Udp | UDP-based transport |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-11-quic-http3-udp-based-transport-tls-13-streams)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-tcp-security/README.md)** | **[Next →](../12-sctp/README.md)**
+</div>

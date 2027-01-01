@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Service Models
+
+[← Previous Topic](../05-connection-oriented-vs-connectionless/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-protocol-layering/README.md)
+
+---
+
 # 01.6 Service Models
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 6 of 8 | **Estimated Time:** 45 min
@@ -12,27 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Compare service models: reliable stream, unreliable datagram, sequenced packets, QoS-guaranteed
 - [ ] Map transport protocols (TCP, UDP, SCTP, QUIC, DCCP) to service models
 - [ ] Understand the end-to-end argument: where should functionality live?
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [05. Connection-Oriented vs Connectionless](../05-connection-oriented-vs-connectionless/README.md) | [Module 01: Network Types & Architectures](../README.md) | [07. Protocol Layering](../07-protocol-layering/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.6 Service Models**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [05 Connection-Oriented vs Connectionless](../05-connection-oriented-vs-connectionless/README.md) | Service Orientation | Connection-oriented → reliable stream; connectionless → datagram |
-| [07 Transport Layer](../07-transport-layer/README.md) | TCP/UDP/SCTP/QUIC | Protocols implementing service models |
-| [09 Network Security](../09-network-security/README.md) | TLS/DTLS | Security as service model enhancement |
-| [12 Network Performance](../12-network-performance/README.md) | QoS / DiffServ / IntServ | Network-layer service models |
 
 ---
 
@@ -120,8 +109,7 @@ graph TB
 ---
 
 ## 🔧 Building Service Models: The End-to-End Argument
-
-> **"Functions placed at low levels may be redundant or of little value when compared with the cost of providing them at that low level."** — Saltzer, Reed, Clark (1984)
+** — Saltzer, Reed, Clark (1984)
 
 ### Principle
 - **Lower layers** (link, network) provide **minimal, general service** (best-effort)
@@ -238,8 +226,13 @@ graph LR
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Services | Transport service models |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#016-service-models)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: Connection-Oriented vs Connectionless](../05-connection-oriented-vs-connectionless/README.md)** | **[➡ Next: Protocol Layering →](../07-protocol-layering/README.md)**
-
+**[⬆ Back to Top](#service-models)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-connection-oriented-vs-connectionless/README.md)** | **[Next →](../07-protocol-layering/README.md)**
 </div>

@@ -253,14 +253,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [End-to-End Principle ←](../08-end-to-end-principle/README.md) | [Module Index](../README.md) | [Security-First Preview →](../10-security-first-preview/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [RFC 1925](https://www.rfc-editor.org/rfc/rfc1925) — The Twelve Networking Truths (humorous but accurate)
@@ -270,8 +262,14 @@ By the end of this topic, you will be able to:
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Security | Network security myths |
+| [Network Security (Module 09)](../09-network-security/README.md) | Principles | Security principles |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#common-misconceptions)** | **[📖 Next Topic: Security-First Preview →](../10-security-first-preview/README.md)**
-
+**[⬆ Back to Top](#common-misconceptions)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-end-to-end-principle/README.md)** | **[Next →](../10-security-first-preview/README.md)**
 </div>

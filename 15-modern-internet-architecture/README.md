@@ -459,6 +459,22 @@ bgpq4 -l my-peer -A -R vrps.csv
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| CDN Architecture (Edge, Shield, Origin, Video) | [Module 08](../08-application-layer/README.md#106-http-evolution), [Module 12](../12-network-performance/README.md#125-application-layer-performance), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | HTTP/2/3 → HTTP performance → Cloud CDN |
+| DNS at Scale (Anycast, ECS, DNSSEC) | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 08](../08-application-layer/README.md#081-dns-domain-name-system), [Module 12](../12-network-performance/README.md#127-measurement-methodologies) | IP anycast → DNS deep dive → DNS measurement |
+| BGP in the Global Internet (Peering, Communities, RPKI) | [Module 06](../06-routing/README.md#0620-bgp), [Module 09](../09-network-security/README.md#099-secure-routing), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | BGP deep dive → Secure routing → Cloud BGP |
+| Internet Exchange Points (IXPs, MANRS) | [Module 06](../06-routing/README.md#0621-autonomous-systems), [Module 09](../09-network-security/README.md#099-secure-routing), [Module 11](../11-network-devices-and-infrastructure/README.md#119-data-center-fabric-design) | AS concepts → RPKI → DC fabric |
+| Internet Resilience & Measurement (RIPE Atlas, BGPStream) | [Module 12](../12-network-performance/README.md#127-measurement-methodologies), [Module 13](../13-network-management-and-troubleshooting/README.md#132-monitoring-stack-architecture), [Module 16](../16-advanced-networking/README.md#10-in-band-network-telemetry) | Performance measurement → Monitoring → INT |
+| Peering Strategy & Economics (PeeringDB, Transit) | [Module 06](../06-routing/README.md#0622-interior-gateway-protocols-igp), [Module 11](../11-network-devices-and-infrastructure/README.md#119-data-center-fabric-design), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | IGP/EGP → DC fabric → Cloud transit |
+| Modern Internet Challenges (BGP Security, IPv6, Concentration) | [Module 09](../09-network-security/README.md#0915-emerging-threats), [Module 05](../05-network-layer/README.md#0530-ipv4-vs-ipv6), [Module 17](../17-emerging-networking/README.md#176-6g--beyond) | Emerging threats → IPv6 → 6G |
+
+---
+
+
+
 > **"The Internet works because networks agree to connect. The protocols are just the language of that agreement."**
 
 *Next: We explore Advanced Networking — MPLS, Segment Routing, P4, eBPF, DPDK, Linux kernel networking, and the cutting edge of packet processing.*

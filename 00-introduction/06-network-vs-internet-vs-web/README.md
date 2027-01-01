@@ -1,6 +1,6 @@
 [Home](../../README.md)
 > [Module 00: Introduction to Computer Networks](../README.md)
-> Network vs. Internet vs. Web
+> Network Vs Internet Vs Web
 
 [← Previous Topic](../05-packet-level-thinking/README.md)
 [Module Index](../README.md)
@@ -175,14 +175,6 @@ The **Web** (WWW, W3) is an **information system** where documents and resources
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Packet-Level Thinking ←](../05-packet-level-thinking/README.md) | [Module Index](../README.md) | [Measuring Network Performance →](../07-measuring-network-performance/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [Berners-Lee, T. (1989). *Information Management: A Proposal*](https://www.w3.org/History/1989/proposal.html) — Web origin
@@ -192,8 +184,14 @@ The **Web** (WWW, W3) is an **information system** where documents and resources
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Types (Module 01)](../01-network-types-and-architectures/README.md) | Network Types | PAN/LAN/MAN/WAN classification |
+| [Network Models (Module 02)](../02-network-models/README.md) | Models | OSI/TCP/IP reference models |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#network-vs-internet-vs-web)** | **[📖 Next Topic: Measuring Network Performance →](../07-measuring-network-performance/README.md)**
-
+**[⬆ Back to Top](#network-vs-internet-vs-web)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-packet-level-thinking/README.md)** | **[Next →](../07-measuring-network-performance/README.md)**
 </div>

@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Power & Cooling
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Power & Cooling
+
+[← Previous Topic](../07-data-center-topologies/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-out-of-band-management/README.md)
 
 ---
 
@@ -469,15 +475,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Network Devices (switches, routers)** | [Module 11](../01-switch-architecture/README.md) | Power consumption, cooling needs |
-| **Data Center Topologies** | [Module 11](../07-data-center-topologies/README.md) | Rack density drives power/cooling |
-| **Cabling** | [Module 11](../06-cabling-structured-wiring/README.md) | Cable management affects airflow |
-| **Out-of-Band Management** | [Module 11](../09-out-of-band-management/README.md) | Monitor power/cooling via OOB |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -590,29 +587,6 @@ rack_power_watts / (circuit_rating_amps * 208 * 1.732 * 0.8 * 0.95) * 100 > 80
 
 ---
 
-## 📖 Further Reading
-
-### Standards & Guidelines
-- **ASHRAE TC 9.9** - Thermal Guidelines for Data Processing Environments
-- **ISO/IEC 30134** - KPIs for Data Centre Energy Efficiency (PUE, WUE, CUE)
-- **EU Code of Conduct for Data Centres** - Best practices
-- **The Green Grid** - PUE, DCiE, water usage effectiveness
-
-### Vendor Resources
-- [Vertiv (formerly Emerson Network Power)](https://www.vertiv.com/) - UPS, thermal, rPDU
-- [Schneider Electric APC](https://www.apc.com/) - UPS, cooling, PDU, DCIM
-- [Eaton](https://www.eaton.com/) - UPS, PDU, power management
-- [Raritan/Legrand](https://www.raritan.com/) - Intelligent PDU, KVM
-- [Geist](https://www.geistglobal.com/) - PDU, environmental monitoring
-- [CoolIT Systems](https://coolitsystems.com/) - Direct liquid cooling
-- [Submer](https://submer.com/) - Immersion cooling
-
-### Tools
-- [NetBox](https://netbox.dev/) - DCIM with power/cooling modeling
-- [OpenDCIM](https://www.opendcim.org/) - Open source DCIM
-- [Prometheus + Grafana](https://prometheus.io/) - Monitoring stack
-- [DCIM Power Calculator](https://www.vertiv.com/en-us/support/tools/) - Vendor calculators
-
 ---
 
 ## 🔄 Navigation
@@ -624,3 +598,15 @@ rack_power_watts / (circuit_rating_amps * 208 * 1.732 * 0.8 * 0.95) * 100 > 80
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Management | Power monitoring |
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Energy | Energy-efficient networking |
+
+
+<div align="center">
+**[⬆ Back to Top](#power-cooling)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-data-center-topologies/README.md)** | **[Next →](../09-out-of-band-management/README.md)**
+</div>

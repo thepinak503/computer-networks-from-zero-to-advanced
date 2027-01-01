@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 04. Firewall Technologies
+
+[← Previous Topic](../03-network-access-control/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-intrusion-detection-prevention/README.md)
+
+---
+
 # 04. Firewall Technologies
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Firewall Technologies**
@@ -242,20 +252,6 @@ graph LR
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Access Control](../03-network-access-control/README.md) | 09 | **Previous topic** — NAC enforces at port, firewall at perimeter |
-| [IDS/IPS](../05-intrusion-detection-prevention/README.md) | 09 | Deep inspection complement to firewall |
-| [Security Appliances](../../11-network-devices-and-infrastructure/04-firewalls-security-appliances/README.md) | 11 | Hardware/virtual appliance architectures |
-| [Cloud Security Groups](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Cloud-native firewall equivalents |
-| [Zero Trust](../07-zero-trust-architecture/README.md) | 09 | Micro-segmentation replaces traditional perimeter |
-| [Load Balancers](../../11-network-devices-and-infrastructure/03-load-balancers/README.md) | 11 | Often paired with firewall (WAF, DDoS) |
-| [eBPF/XDP](../../16-advanced-networking/04-ebpf-xdp/README.md) | 16 | Kernel-level programmable filtering |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -267,10 +263,15 @@ graph LR
 | Cilium | [eBPF Datapath](https://docs.cilium.io/en/stable/architecture/datapath/) |
 | AWS | [Network Firewall Developer Guide](https://docs.aws.amazon.com/network-firewall/latest/developerguide/) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Nat | Firewall + NAT |
+| [Routing (Module 06)](../06-routing/README.md) | Routing | Route filtering |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Firewall | Appliance |
 
-| Previous | Next |
-|----------|------|
-| [03. Network Access Control](../03-network-access-control/README.md) | [05. Intrusion Detection/Prevention](../05-intrusion-detection-prevention/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#04-firewall-technologies)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-network-access-control/README.md)** | **[Next →](../05-intrusion-detection-prevention/README.md)**
+</div>

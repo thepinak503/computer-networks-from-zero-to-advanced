@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 14: Transport Layer Multiplexing — Ports, Sockets, 5-Tuple, Demultiplexing
+
+[← Previous Topic](../13-dccp/README.md)
+[Module Index](../README.md)
+[Next Topic →](../15-middlebox-interactions/README.md)
+
+---
+
 # Topic 14: Transport Layer Multiplexing — Ports, Sockets, 5-Tuple, Demultiplexing
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 13: DCCP](13-dccp/README.md)
@@ -18,27 +28,6 @@ Multiplexing allows multiple applications to share a single network interface. T
 - [ ] Explain demultiplexing: packet → socket lookup
 - [ ] Compare multiplexing in TCP, UDP, SCTP, QUIC
 - [ ] Analyze port exhaustion and mitigation (SO_REUSEPORT, port ranges)
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [13: DCCP](13-dccp/README.md) | [Module 07](../README.md) | [15: Middlebox Interactions](15-middlebox-interactions/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > Transport Layer Multiplexing
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Transport Layer Services](01-transport-layer-services/README.md) | 07 | Process-to-process communication |
-| [TCP State Machine](28-tcp-state-machine/README.md) | 07 | Connection states |
-| [QUIC](11-quic-http3/README.md) | 07 | Connection ID vs 5-tuple |
-| [Load Balancers](../11-network-devices-and-infrastructure/03-load-balancers/README.md) | 11 | Multiplexing at L4/L7 |
 
 ---
 
@@ -439,3 +428,17 @@ cat /proc/net/udp | wc -l  # UDP sockets
 ---
 
 > **Previous**: [13: DCCP](13-dccp/README.md) | **Next**: [15: Middlebox Interactions](15-middlebox-interactions/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Models (Module 02)](../02-network-models/README.md) | Multiplexing | Multiplexing & demultiplexing |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Paradigms | Application paradigms |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Functions | Network layer functions |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http2 | HTTP/2 streams |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-14-transport-layer-multiplexing-ports-sockets-5-tuple-demultiplexing)** | **[📖 Module Index](../README.md)** | **[← Previous](../13-dccp/README.md)** | **[Next →](../15-middlebox-interactions/README.md)**
+</div>

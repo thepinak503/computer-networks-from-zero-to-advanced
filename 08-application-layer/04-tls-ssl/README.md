@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> TLS/SSL — Transport Layer Security
+
+[← Previous Topic](../03-http-versions/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-email-protocols/README.md)
+
+---
+
 # TLS/SSL — Transport Layer Security
 
 > **Module 08** | **Topic 04** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **TLS/SSL**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← HTTP Versions](../03-http-versions/README.md) | [Module 08: Application Layer](../README.md) | [Email Protocols →](../05-email-protocols/README.md) |
-
----
-
-## Related Topics
-
-- [HTTP Versions](../03-http-versions/README.md) — HTTPS = HTTP over TLS
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — QUIC integrates TLS 1.3
-- [Module 09: Network Security](../../09-network-security/README.md) — Cryptography foundations, PKI
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — Certificate transparency, privacy
 
 ---
 
@@ -398,10 +389,15 @@ openssl ocsp -issuer chain.pem -cert cert.pem -url http://ocsp.example.com -resp
 - [SSL/TLS Deployment Best Practices](https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices) — SSL Labs
 - [Bulletproof SSL and TLS](https://www.feistyduck.com/books/bulletproof-ssl-and-tls/) — Ivan Ristić
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Crypto | Cryptography |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TLS over TCP |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ipsec | TLS vs IPsec |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← HTTP Versions](../03-http-versions/README.md) | [Module 08: Application Layer](../README.md) | [Email Protocols →](../05-email-protocols/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#tlsssl-transport-layer-security)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-http-versions/README.md)** | **[Next →](../05-email-protocols/README.md)**
+</div>

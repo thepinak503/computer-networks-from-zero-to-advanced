@@ -1,6 +1,15 @@
-# 03.12 Wireless Physical Layer
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Wireless Physical Layer
 
-> **"Wireless: the only medium where the channel fights back — fading, interference, mobility."**
+[← Previous Topic](../11-fiber-optics-deep-dive/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-data-link-layer/README.md)
+
+---
+
+# 03.12 Wireless Physical Layer
+**
 
 ---
 
@@ -281,19 +290,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Signals** | [03.1](../01-signals-analog-vs-digital/README.md) | Wireless signals, spectrum |
-| **Transmission Media** | [03.2](../02-transmission-media/README.md) | Spectrum allocation, antennas |
-| **Encoding** | [03.3](../03-encoding-schemes/README.md) | FEC, scrambling in wireless |
-| **Multiplexing** | [03.5](../05-multiplexing/README.md) | OFDM, OFDMA, SDM/MIMO |
-| **Modulation** | [03.7](../07-modulation/README.md) | QAM up to 4096, adaptive |
-| **Spread Spectrum** | [03.6](../06-spread-spectrum/README.md) | FHSS (Bluetooth), DSSS (legacy Wi-Fi) |
-| **Wireless & Mobile** | [Module 10](../10-wireless-and-mobile-networks/README.md) | Full MAC, security, cellular architecture |
-| **Error Detection** | [03.8](../08-error-detection-physical/README.md) | CRC, HARQ, FEC in wireless |
-
 ---
 
 ## 🧪 Hands-On: Wi-Fi Link Budget
@@ -406,5 +402,15 @@ for env in ['indoor', 'outdoor', 'free_space']:
 | *OFDM for Wireless Communications* (Neekzad) | Book | OFDM implementation |
 
 ---
+** — *Module 03 Complete. Next: [Module 04: Data Link Layer](../04-data-link-layer/README.md)*
 
-> **"Wireless is not 'Ethernet without wires' — it's a fundamentally different, hostile, shared, time-varying channel."** — *Module 03 Complete. Next: [Module 04: Data Link Layer](../04-data-link-layer/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Fundamentals | Wireless PHY deep dive |
+
+
+<div align="center">
+**[⬆ Back to Top](#wireless-physical-layer)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-fiber-optics-deep-dive/README.md)** | **[Next →](../04-data-link-layer/README.md)**
+</div>

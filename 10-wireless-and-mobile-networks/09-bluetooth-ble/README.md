@@ -1,6 +1,15 @@
-# 10.9 Bluetooth & BLE
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Bluetooth & BLE
 
-> **"Bluetooth was invented to replace RS-232 cables. It ended up connecting the world."** — *Jaap Haartsen, Bluetooth inventor*
+[← Previous Topic](../08-iot-wireless/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-vehicular-networks/README.md)
+
+---
+
+# 10.9 Bluetooth & BLE
+** — *Jaap Haartsen, Bluetooth inventor*
 
 ---
 
@@ -407,16 +416,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | FHSS, GFSK, 2.4 GHz coexistence, link budget |
-| **IoT Wireless** | [10.8](../08-iot-wireless/README.md) | BLE for Matter commissioning, beacons, mesh |
-| **Wi-Fi Evolution** | [10.2](../02-wifi-evolution/README.md) | 2.4 GHz coexistence, AFH, channel selection |
-| **Vehicular Networks** | [10.10](../10-vehicular-networks/README.md) | Bluetooth in vehicle (phone key, hands-free) |
-| **Security** | [Module 09](../09-network-security/README.md) | LE Secure Connections, ECDH, privacy (RPA) |
-
 ---
 
 ## 🧪 Hands-On: BLE Python (Bleak)
@@ -505,5 +504,16 @@ if __name__ == "__main__":
 | [Bluetooth SIG - Developer Resources](https://www.bluetooth.com/develop/) | Portal | Tools, testing, qualification |
 
 ---
+** — *Next: [Vehicular Networks](../10-vehicular-networks/README.md)*
 
-> **"BLE didn't just make Bluetooth low power — it made it *programmable*. GATT turned every device into a web server."** — *Next: [Vehicular Networks](../10-vehicular-networks/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Wireless Physical | Bluetooth PHY |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Mac Random | Bluetooth MAC |
+
+
+<div align="center">
+**[⬆ Back to Top](#bluetooth-ble)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-iot-wireless/README.md)** | **[Next →](../10-vehicular-networks/README.md)**
+</div>

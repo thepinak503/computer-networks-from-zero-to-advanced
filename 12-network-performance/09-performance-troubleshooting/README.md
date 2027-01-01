@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **09. Performance Troubleshooting**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Performance Troubleshooting
+
+[← Previous Topic](../08-network-benchmarking-tools/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-capacity-planning/README.md)
 
 ---
 
@@ -262,19 +268,17 @@ graph TD
 - [ ] Add monitoring/alerting
 - [ ] Share learnings
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Te | RSVP-TE/SR-TE |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Te | SR-TE |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Dci | DCI performance |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Troubleshooting | Methodologies |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Timers | TCP timer analysis |
 
-- [Module 07: TCP Analysis Deep Dive](../../07-tcp-timers-retransmission/README.md) — TCP internals
-- [Module 11: Device-Level Troubleshooting](../../11-network-devices-architecture/README.md) — ASIC, FPGA diagnostics
-- [Module 13: Monitoring & Alerting](../../13-network-monitoring/README.md) — Proactive detection
-- [08. Benchmarking Tools](./08-network-benchmarking-tools/README.md) — Validation tools
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [08. Benchmarking Tools →](./08-network-benchmarking-tools/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [10. Capacity Planning →](./10-capacity-planning/README.md) |
+<div align="center">
+**[⬆ Back to Top](#performance-troubleshooting)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-network-benchmarking-tools/README.md)** | **[Next →](../10-capacity-planning/README.md)**
+</div>

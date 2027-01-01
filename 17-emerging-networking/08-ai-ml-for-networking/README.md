@@ -1,28 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> AI/ML for Networking
+
+[← Previous Topic](../07-network-coding-information-centric/README.md)
+[Module Index](../README.md)
+[Next Topic →](../README.md)
+
+---
+
 # AI/ML for Networking
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 8 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [07 Network Coding & ICN](../07-network-coding-information-centric/README.md) | [Module 17 Overview](../README.md) | — |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > AI/ML for Networking
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 12](../../12-network-performance/README.md) | Performance | ML for traffic prediction, congestion control, QoE |
-| [Module 13](../../13-network-security/README.md) | Anomaly Detection | ML for intrusion detection, DDoS, botnet detection |
-| [Module 16](../../16-deterministic-networking/README.md) | Intent-Based Networking | ML for intent translation, assurance, closed-loop |
-| [Module 15](../../15-advanced-topics/README.md) | Traffic Engineering | ML for TE optimization, path computation |
-| [Module 17](../06-6g-beyond/README.md) | 6G | AI-native air interface, network AI |
 
 ---
 
@@ -437,3 +425,7 @@ print("GNN traffic prediction demo complete")
 | **08 AI/ML for Networking** | Full-stack ML: GNNs for routing, RL for control, LLM for intent, digital twins |
 
 **Next Module**: [Module 18: Capstone & Future Directions](../../18-capstone-future/README.md) (if exists) or review [Module 15: Advanced Topics](../../15-advanced-topics/README.md) for synthesis.
+
+<div align="center">
+**[⬆ Back to Top](#aiml-for-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-network-coding-information-centric/README.md)** | **[Next →](../README.md)**
+</div>

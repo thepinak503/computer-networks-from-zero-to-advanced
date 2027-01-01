@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **Deterministic Networking (DetNet)**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> Deterministic Networking (DetNet)
 
-[<< Previous: Time-Sensitive Networking](../11-time-sensitive-networking/README.md) | [Module 16 Index](../README.md)
+[← Previous Topic](../11-time-sensitive-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../17-emerging-networking/README.md)
 
 ---
 
@@ -452,3 +456,7 @@ segment-routing
 ---
 
 [<< Previous: Time-Sensitive Networking](../11-time-sensitive-networking/README.md) | [Module 16 Index](../README.md)
+
+<div align="center">
+**[⬆ Back to Top](#deterministic-networking-detnet)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-time-sensitive-networking/README.md)** | **[Next →](../17-emerging-networking/README.md)**
+</div>

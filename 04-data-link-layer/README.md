@@ -138,6 +138,21 @@ By the end of this module, you will be able to:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Framing & Error Detection | [Module 03](../03-physical-layer/README.md#0311-signal-encoding), [Module 05](../05-network-layer/README.md#0520-ipv4-fragmentation) | Physical bit errors → frame errors → IP fragmentation |
+| MAC Addressing & ARP | [Module 05](../05-network-layer/README.md#0537-arp), [Module 11](../11-network-devices-and-infrastructure/README.md#111-switch-architecture) | MAC → ARP/NDP → Switch MAC learning |
+| Flow Control (Stop-and-Wait, Sliding Window) | [Module 07](../07-transport-layer/README.md#0715-flow-control), [Module 12](../12-network-performance/README.md#122-queueing-theory) | Link-layer flow control → TCP flow control → Queueing theory |
+| MAC Protocols (CSMA/CD, CSMA/CA) | [Module 10](../10-wireless-and-mobile-networks/README.md#102-wi-fi-evolution-80211-abgnacaxbe) | Wired MAC → Wireless MAC (802.11 DCF/PCF) |
+| Ethernet, VLANs, STP, LACP | [Module 11](../11-network-devices-and-infrastructure/README.md#111-switch-architecture), [Module 14](../14-virtualization-and-cloud-networking/README.md#141-network-virtualization-fundamentals) | Switch features → Cloud overlay networking |
+| PPP, HDLC, Wi-Fi MAC | [Module 06](../06-routing/README.md#0617-ospf), [Module 10](../10-wireless-and-mobile-networks/README.md#103-wi-fi-security-wepwpawpa2wpa3) | Point-to-point links → Routing over links → Wi-Fi security |
+
+---
+
+
+
 <div align="center">
 
 **[⬆ Back to Top](#module-04-data-link-layer)** | **[📖 Previous Module](../03-physical-layer/README.md)** | **[📖 Next Module →](../05-network-layer/README.md)** | **[🏠 Repository Root](../README.md)**

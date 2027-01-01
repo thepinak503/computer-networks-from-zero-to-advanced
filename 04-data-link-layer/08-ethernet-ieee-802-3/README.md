@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 08. Ethernet (IEEE 802.3)
+
+[← Previous Topic](../07-mac-channelization/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-vlans-ieee-802-1q/README.md)
+
+---
+
 # 08. Ethernet (IEEE 802.3)
 
 > **The dominant LAN technology — from 10 Mbps coax to 400 Gbps fiber**
@@ -325,15 +335,6 @@ print(parsed)
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.3 Standard](https://standards.ieee.org/ieee/802.3/) | Official |
-| *Ethernet: The Definitive Guide* (Spurgeon) | Book |
-| [802.3 Clause 74 (LDPC), 91 (RS-FEC)](https://standards.ieee.org/ieee/802.3/) | FEC specs |
-| [Ethernet Alliance Roadmap](https://ethernetalliance.org/) | Industry |
-
 ---
 
 ## ✅ Self-Check
@@ -350,3 +351,15 @@ print(parsed)
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [07. MAC Channelization](../07-mac-channelization/README.md) | [Module 04: Data Link Layer](../README.md) | [09. VLANs IEEE 802.1Q](../09-vlans-ieee-802-1q/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Ethernet Physical | PHY evolution |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Switch | Switch forwarding |
+
+
+<div align="center">
+**[⬆ Back to Top](#08-ethernet-ieee-8023)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-mac-channelization/README.md)** | **[Next →](../09-vlans-ieee-802-1q/README.md)**
+</div>

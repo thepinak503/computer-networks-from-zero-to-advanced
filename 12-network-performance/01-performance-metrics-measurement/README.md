@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **01. Performance Metrics & Measurement**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Performance Metrics Measurement
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-queueing-theory/README.md)
 
 ---
 
@@ -113,19 +119,17 @@ Error Budget = (1 - SLO) × Time Period
 - [ ] Store raw data for retrospective analysis
 - [ ] Define SLIs before building dashboards
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP metrics |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | Observability metrics |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Benchmarking | Device benchmarking |
+| [Routing (Module 06)](../06-routing/README.md) | Te | RSVP-TE/SR-TE |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Te | SR-TE |
 
-- [Module 00: Measuring Performance](../../00-measuring-performance/README.md) — Foundational measurement concepts
-- [Module 07: TCP Timers & Retransmission](../../07-tcp-timers-retransmission/README.md) — RTO calculation, RTT estimation
-- [Module 13: Network Monitoring & Observability](../../13-network-monitoring/README.md) — Continuous measurement infrastructure
-- [Module 16: Advanced Topics - BBR, DCTCP](../../16-advanced-topics/README.md) — Modern congestion control metrics
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Module 11: Network Devices](../README.md) | [Module 12: Network Performance & Congestion](../README.md) | [02. Queueing Theory →](./02-queueing-theory/README.md) |
+<div align="center">
+**[⬆ Back to Top](#performance-metrics-measurement)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-queueing-theory/README.md)**
+</div>

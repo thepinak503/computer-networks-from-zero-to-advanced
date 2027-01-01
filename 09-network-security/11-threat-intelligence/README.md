@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 11. Threat Intelligence & Hunting
+
+[← Previous Topic](../10-network-segmentation/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-security-monitoring-siem/README.md)
+
+---
+
 # 11. Threat Intelligence & Hunting
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Threat Intelligence & Hunting**
@@ -211,20 +221,6 @@ graph LR
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Segmentation](../10-network-segmentation/README.md) | 09 | **Previous topic** — Segmentation limits blast radius |
-| [IDS/IPS](../05-intrusion-detection-prevention/README.md) | 09 | Consumes threat intel for signatures |
-| [SIEM & Security Monitoring](../12-security-monitoring-siem/README.md) | 09 | Central correlation platform |
-| [Security Appliances](../../11-network-devices-and-infrastructure/04-firewalls-security-appliances/README.md) | 11 | Firewall dynamic block lists |
-| [Incident Response](../13-incident-response/README.md) | 09 | Intel drives IR scope and attribution |
-| [Compliance](../14-compliance-standards/README.md) | 09 | Intel for risk assessment, due diligence |
-| [Emerging Threats](../15-emerging-threats/README.md) | 09 | Future threat landscape |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -238,10 +234,14 @@ graph LR
 | SANS Threat Hunting | [sans.org/posters](https://www.sans.org/posters/) |
 | Diamond Model | [alturl.com/diamond](http://www.alturl.com/diamond) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | SIEM integration |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ai/Ml | AI for threat detection |
 
-| Previous | Next |
-|----------|------|
-| [10. Network Segmentation](../10-network-segmentation/README.md) | [12. Security Monitoring & SIEM](../12-security-monitoring-siem/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#11-threat-intelligence-hunting)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-network-segmentation/README.md)** | **[Next →](../12-security-monitoring-siem/README.md)**
+</div>

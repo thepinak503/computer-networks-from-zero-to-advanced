@@ -1,6 +1,15 @@
-# 10.10 Vehicular Networks (V2X)
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Vehicular Networks (V2X)
 
-> **"Cars are becoming data centers on wheels. V2X is the nervous system connecting them to everything."**
+[← Previous Topic](../09-bluetooth-ble/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-wireless-planning-optimization/README.md)
+
+---
+
+# 10.10 Vehicular Networks (V2X)
+**
 
 ---
 
@@ -306,19 +315,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | 5.9 GHz propagation, Doppler, link budget |
-| **Wi-Fi Evolution** | [10.2](../02-wifi-evolution/README.md) | 802.11p derived from 802.11a, OFDM, CSMA/CA |
-| **Cellular Architecture** | [10.4](../04-cellular-architecture/README.md) | C-V2X PC5/Uu, Mode 3/4, NR sidelink |
-| **5G Deep Dive** | [10.5](../05-5g-deep-dive/README.md) | NR-V2X, URLLC slicing, MEC for perception |
-| **Mobile IP & Roaming** | [10.6](../06-mobile-ip-roaming/README.md) | V2N handover, session continuity |
-| **Security** | [Module 09](../09-network-security/README.md) | PKI, ECDSA, pseudonyms, misbehavior detection |
-| **Performance** | [Module 12](../12-network-performance/README.md) | Latency, reliability, congestion in V2X |
-| **6G** | [Module 17](../17-emerging-networking/README.md) | Integrated sensing & communication (ISAC) |
-
 ---
 
 ## 🧪 Hands-On: C-V2X Simulation (ns-3 / veins)
@@ -399,5 +395,16 @@ for p in pkts:
 | [SCMS Design](https://www.campaignforv2x.com/scms/) | Spec | US Security Credential Management |
 
 ---
+** — *Next: [Wireless Planning & Optimization](../11-wireless-planning-optimization/README.md)*
 
-> **"V2X is the only wireless technology where a dropped packet can mean a lost life. Reliability isn't a metric — it's a moral obligation."** — *Next: [Wireless Planning & Optimization](../11-wireless-planning-optimization/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | V2X TSN |
+| [Performance (Module 12)](../12-network-performance/README.md) | Performance | Low latency |
+
+
+<div align="center">
+**[⬆ Back to Top](#vehicular-networks-v2x)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-bluetooth-ble/README.md)** | **[Next →](../11-wireless-planning-optimization/README.md)**
+</div>

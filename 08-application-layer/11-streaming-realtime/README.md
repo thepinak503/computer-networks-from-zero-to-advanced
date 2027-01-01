@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Streaming & Real-Time — RTP/RTCP, RTSP, WebRTC
+
+[← Previous Topic](../10-directory-services/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-emerging-protocols/README.md)
+
+---
+
 # Streaming & Real-Time — RTP/RTCP, RTSP, WebRTC
 
 > **Module 08** | **Topic 11** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Streaming & Real-Time**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Directory Services](../10-directory-services/README.md) | [Module 08: Application Layer](../README.md) | [Emerging Protocols →](../12-emerging-protocols/README.md) |
-
----
-
-## Related Topics
-
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — UDP, QUIC foundations
-- [Module 10: Wireless & Mobile Networks](../../10-wireless-and-mobile-networks/README.md) — Wireless streaming challenges
-- [Module 12: Network Performance](../../12-network-performance/README.md) — QoS, congestion control
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — CDNs, edge streaming
 
 ---
 
@@ -474,10 +465,15 @@ graph TB
 - [SRT Protocol](https://github.com/Haivision/srt)
 - [RIST Specification](https://www.ristforum.org/specification/)
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Udp | RTP over UDP |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Mobile | Mobile streaming |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdn | CDN delivery |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Directory Services](../10-directory-services/README.md) | [Module 08: Application Layer](../README.md) | [Emerging Protocols →](../12-emerging-protocols/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#streaming-real-time-rtprtcp-rtsp-webrtc)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-directory-services/README.md)** | **[Next →](../12-emerging-protocols/README.md)**
+</div>

@@ -516,6 +516,23 @@ spec:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Network Virtualization Fundamentals (Overlay vs Underlay) | [Module 04](../04-data-link-layer/README.md#0435-vlan-fundamentals), [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 11](../11-network-devices-and-infrastructure/README.md#119-data-center-fabric-design) | VLANs → IP forwarding → DC fabric design |
+| VXLAN Data Plane & Control Plane (Flood & Learn, BGP EVPN) | [Module 04](../04-data-link-layer/README.md#0436-spanning-tree-protocol), [Module 06](../06-routing/README.md#0620-bgp), [Module 15](../15-modern-internet-architecture/README.md#153-bgp-in-the-global-internet) | STP loop prevention → BGP EVPN → Internet BGP |
+| Kubernetes Networking (CNI, Services, Ingress, Gateway API) | [Module 05](../05-network-layer/README.md#0539-nat), [Module 07](../07-transport-layer/README.md#0731-udp-datagram-structure), [Module 13](../13-network-management-and-troubleshooting/README.md#135-network-automation) | NAT → UDP services → Network automation |
+| Cloud Provider Networking (AWS VPC, Azure VNet, GCP VPC) | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 06](../06-routing/README.md#0620-bgp), [Module 11](../11-network-devices-and-infrastructure/README.md#114-load-balancers) | IP forwarding → BGP → Cloud load balancers |
+| Service Mesh (Istio, Linkerd, Cilium, mTLS, Traffic Management) | [Module 07](../07-transport-layer/README.md#0735-quic), [Module 08](../08-application-layer/README.md#084-modern-api-patterns), [Module 09](../09-network-security/README.md#097-zero-trust-architecture) | QUIC transport → API patterns → Zero Trust |
+| NFV & CNF (ETSI NFV, VNF Manager, Cloud-Native Network Functions) | [Module 11](../11-network-devices-and-infrastructure/README.md#115-network-interface-cards-smartnics-dpus), [Module 13](../13-network-management-and-troubleshooting/README.md#135-network-automation), [Module 16](../16-advanced-networking/README.md#07-network-function-virtualization) | SmartNICs/DPUs → Network automation → NFV in advanced networking |
+| Emerging Standards (Gateway API, SMI, Multi-Cluster Networking) | [Module 08](../08-application-layer/README.md#084-modern-api-patterns), [Module 13](../13-network-management-and-troubleshooting/README.md#135-network-automation), [Module 16](../16-advanced-networking/README.md#08-software-defined-networking) | API patterns → Automation → SDN |
+| Cloud Network Design Patterns (Hub-Spoke, Landing Zone, ZTNA) | [Module 06](../06-routing/README.md#0625-route-redistribution), [Module 09](../09-network-security/README.md#097-zero-trust-architecture), [Module 15](../15-modern-internet-architecture/README.md#158-designing-for-the-global-internet) | Route redistribution → Zero Trust → Global Internet design |
+
+---
+
+
+
 > **"Virtualization made the network software. Cloud made it a service. The next evolution makes it intent-driven."**
 
 *Next: We explore Modern Internet Architecture — CDNs, DNS anycast, BGP communities, IXPs, RPKI, and the systems that make the global Internet work.*

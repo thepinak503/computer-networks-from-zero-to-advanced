@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 08. DDoS Mitigation
+
+[← Previous Topic](../07-zero-trust-architecture/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-secure-routing/README.md)
+
+---
+
 # 08. DDoS Mitigation
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **DDoS Mitigation**
@@ -213,20 +223,6 @@ graph TD
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Zero Trust Architecture](../07-zero-trust-architecture/README.md) | 09 | **Previous topic** — ZT reduces attack surface |
-| [Secure Routing](../09-secure-routing/README.md) | 09 | BGP FlowSpec for DDoS mitigation |
-| [Network Performance](../../12-network-performance/README.md) | 12 | **Module 12** — Congestion control, AQM, queue management |
-| [CDN](../../15-modern-internet-architecture/03-cdns/README.md) | 15 | **Module 15** — CDN absorbs volumetric attacks |
-| [Load Balancers](../../11-network-devices-and-infrastructure/03-load-balancers/README.md) | 11 | L4/L7 DDoS features (SYN cookies, rate limit) |
-| [Threat Intelligence](../11-threat-intelligence/README.md) | 09 | Reputation feeds for automated blocking |
-| [Security Monitoring](../12-security-monitoring-siem/README.md) | 09 | DDoS detection via telemetry |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -240,10 +236,15 @@ graph TD
 | Cloudflare Learning | [DDoS Protection](https://www.cloudflare.com/learning/ddos/) |
 | US-CERT | [DDoS Quick Guide](https://www.cisa.gov/uscert/ncas/alerts/aa20-085a) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Performance | DDoS impact |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Resilience | Internet resilience |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Scrubbing | DDoS scrubbing |
 
-| Previous | Next |
-|----------|------|
-| [07. Zero Trust Architecture](../07-zero-trust-architecture/README.md) | [09. Secure Routing](../09-secure-routing/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#08-ddos-mitigation)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-zero-trust-architecture/README.md)** | **[Next →](../09-secure-routing/README.md)**
+</div>

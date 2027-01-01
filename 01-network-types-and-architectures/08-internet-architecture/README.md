@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Internet Architecture
+
+[← Previous Topic](../07-protocol-layering/README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-network-models/README.md)
+
+---
+
 # 01.8 Internet Architecture
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 8 of 8 | **Estimated Time:** 60 min
@@ -12,28 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Explain the hourglass model: IP as the waist, diversity above and below
 - [ ] Identify key components: hosts, routers, links, IXPs, ASes, DNS, routing
 - [ ] Understand how the architecture enables innovation at edges without core changes
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next Module |
-|----------|--------------|-------------|
-| [07. Protocol Layering](../07-protocol-layering/README.md) | [Module 01: Network Types & Architectures](../README.md) | [02. Network Models →](../02-network-models/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.8 Internet Architecture**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [02 Network Models](../02-network-models/README.md) | TCP/IP Model | Internet architecture = TCP/IP model instantiated globally |
-| [05 Network Layer](../05-network-layer/README.md) | IP, Routing | Core Internet layer protocols |
-| [06 Routing](../06-routing/README.md) | BGP, IGP | Inter-AS and intra-AS routing |
-| [15 Modern Internet Architecture](../15-modern-internet-architecture/README.md) | CDNs, ASes, Governance | **Deep dive** — evolution, peering, CDNs, governance, future |
-| [16 Advanced Networking](../16-advanced-networking/README.md) | SR, SDN, P4 | Programmable Internet architecture |
 
 ---
 
@@ -306,8 +294,13 @@ timeline
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Evolution | Internet architecture |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#018-internet-architecture)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: Protocol Layering](../07-protocol-layering/README.md)** | **[➡ Next Module: Network Models (OSI, TCP/IP) →](../02-network-models/README.md)** | **[🔗 Advanced: Modern Internet Architecture (Module 15) →](../15-modern-internet-architecture/README.md)**
-
+**[⬆ Back to Top](#internet-architecture)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-protocol-layering/README.md)** | **[Next →](../02-network-models/README.md)**
 </div>

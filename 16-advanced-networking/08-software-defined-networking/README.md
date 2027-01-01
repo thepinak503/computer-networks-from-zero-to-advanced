@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **Software-Defined Networking (SDN)**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> Software-Defined Networking (SDN)
 
-[<< Previous: Network Function Virtualization](../07-network-function-virtualization/README.md) | [Module 16 Index](../README.md) | [Next: Intent-Based Networking >>](../09-intent-based-networking/README.md)
+[← Previous Topic](../07-network-function-virtualization/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-intent-based-networking/README.md)
 
 ---
 
@@ -357,3 +361,7 @@ git clone https://github.com/openconfig/public.git
 ---
 
 [<< Previous: Network Function Virtualization](../07-network-function-virtualization/README.md) | [Module 16 Index](../README.md) | [Next: Intent-Based Networking >>](../09-intent-based-networking/README.md)
+
+<div align="center">
+**[⬆ Back to Top](#software-defined-networking-sdn)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-network-function-virtualization/README.md)** | **[Next →](../09-intent-based-networking/README.md)**
+</div>

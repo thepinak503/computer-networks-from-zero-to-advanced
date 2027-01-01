@@ -1,20 +1,16 @@
-# 01. Internet Architecture Evolution
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 01. Internet Architecture Evolution
 
-[Home](../../README.md) > [Module 15](../README.md) > Internet Architecture Evolution
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-autonomous-systems-peering/README.md)
 
 ---
 
-## Navigation
+# 01. Internet Architecture Evolution
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| — | [Module 15: Modern Internet Architecture](../README.md) | [02. Autonomous Systems & Peering](../02-autonomous-systems-peering/README.md) |
-
-## Related Topics
-
-- [Module 00: History of Networking](../../00-history-of-networking/README.md) — Origins of packet switching and ARPANET
-- [Module 01: Internet Architecture](../../01-internet-architecture/README.md) — Core architectural principles (layering, end-to-end, hourglass)
-- [Module 06: BGP & Interdomain Routing — BGP History](../../06-bgp-interdomain-routing/01-bgp-history-fundamentals/README.md) — Evolution of interdomain routing
+[Home](../../README.md) > [Module 15](../README.md) > Internet Architecture Evolution
 
 ---
 
@@ -218,3 +214,16 @@ timeline
 ---
 
 *Next: [02. Autonomous Systems & Peering](../02-autonomous-systems-peering/README.md) — How networks interconnect economically and technically*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Introduction (Module 00)](../00-introduction/README.md) | History | Internet history |
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | BGP evolution |
+| [Network Security (Module 09)](../09-network-security/README.md) | Security | Security evolution |
+
+
+<div align="center">
+**[⬆ Back to Top](#01-internet-architecture-evolution)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-autonomous-systems-peering/README.md)**
+</div>

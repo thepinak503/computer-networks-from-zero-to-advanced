@@ -1,6 +1,15 @@
-# 10.4 Cellular Architecture: 2G → 3G → 4G → 5G
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Cellular Architecture: 2G → 3G → 4G → 5G
 
-> **"Cellular is the only network that was designed for mobility from day one. Everything else added it later."**
+[← Previous Topic](../03-wifi-security/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-5g-deep-dive/README.md)
+
+---
+
+# 10.4 Cellular Architecture: 2G → 3G → 4G → 5G
+**
 
 ---
 
@@ -301,18 +310,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | Propagation, link budget, MIMO, beamforming |
-| **Physical Layer** | [Module 03](../03-physical-layer/README.md) | Modulation, OFDM, channel coding |
-| **Network Layer/IP** | [Module 05](../05-network-layer/README.md) | IP allocation, GTP tunneling, QoS |
-| **Mobile IP & Roaming** | [10.6](../06-mobile-ip-roaming/README.md) | Home/foreign agent, GTP, PMIPv6 |
-| **5G Deep Dive** | [10.5](../05-5g-deep-dive/README.md) | NR, network slicing, MEC, URLLC |
-| **Internet Architecture** | [Module 15](../15-modern-internet-architecture/README.md) | Interconnect, peering, UPF ↔ DN |
-| **Virtualization** | [Module 14](../14-virtualization-and-cloud-networking/README.md) | NFV, CNF, UPF on cloud |
-
 ---
 
 ## 🧪 Hands-On: 5G Core Network (Open5GS)
@@ -362,5 +359,17 @@ cd UERANSIM
 | [Open5GS](https://open5gs.org/) | Implementation | Open-source 4G/5G Core |
 
 ---
+** — *Next: [5G Deep Dive](../05-5g-deep-dive/README.md)*
 
-> **"Cellular architecture isn't just about base stations and cores — it's about *managing mobility at scale* while making the network programmable."** — *Next: [5G Deep Dive](../05-5g-deep-dive/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Mobile Ip | Mobile IP |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Sctp | Multi-homing |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Cellular backhaul |
+
+
+<div align="center">
+**[⬆ Back to Top](#cellular-architecture-2g-3g-4g-5g)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-wifi-security/README.md)** | **[Next →](../05-5g-deep-dive/README.md)**
+</div>

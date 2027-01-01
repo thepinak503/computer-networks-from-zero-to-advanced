@@ -1,6 +1,6 @@
 [Home](../../README.md)
 > [Module 00: Introduction to Computer Networks](../README.md)
-> End-to-End Principle
+> End To End Principle
 
 [← Previous Topic](../07-measuring-network-performance/README.md)
 [Module Index](../README.md)
@@ -29,8 +29,7 @@ By the end of this topic, you will be able to:
 ---
 
 ## 📖 The Principle
-
-> **"The function in question can completely and correctly be implemented only with the knowledge and help of the application standing at the end points of the communication system. Therefore, providing that questioned function as a feature of the communication system itself is not possible. (Sometimes an incomplete version of the function provided by the communication system may be useful as a performance enhancement.)"**
+**
 >
 > — Saltzer, Reed, Clark (1984), *End-to-End Arguments in System Design*
 
@@ -181,14 +180,6 @@ flowchart TD
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Measuring Network Performance ←](../07-measuring-network-performance/README.md) | [Module Index](../README.md) | [Common Misconceptions →](../09-common-misconceptions/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [Saltzer, Reed, Clark (1984). *End-to-End Arguments in System Design*](https://dsf.berkeley.edu/cs268/papers/saltzer-e2e.pdf) — Original paper
@@ -199,8 +190,14 @@ flowchart TD
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | End-to-end principle in TCP |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Application | Application-level reliability |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#end-to-end-principle)** | **[📖 Next Topic: Common Misconceptions →](../09-common-misconceptions/README.md)**
-
+**[⬆ Back to Top](#end-to-end-principle)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-measuring-network-performance/README.md)** | **[Next →](../09-common-misconceptions/README.md)**
 </div>

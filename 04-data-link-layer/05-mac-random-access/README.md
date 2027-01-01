@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 05. MAC Random Access (CSMA/CD & CSMA/CA)
+
+[← Previous Topic](../04-flow-control/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-mac-controlled-access/README.md)
+
+---
+
 # 05. MAC Random Access (CSMA/CD & CSMA/CA)
 
 > **How do multiple devices share a single medium without central coordination?**
@@ -370,15 +380,6 @@ csma_cd_simulation()
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [Abramson, "The ALOHA System" (1970)](https://dl.acm.org/doi/10.1145/362661.362674) | Classic paper |
-| [Metcalfe & Boggs, "Ethernet: Distributed Packet Switching" (1976)](https://dl.acm.org/doi/10.1145/800214.806657) | Ethernet origin |
-| [IEEE 802.11-2020](https://standards.ieee.org/ieee/802.11/) | Wi-Fi standard |
-| *Computer Networks* (Tanenbaum) §4.2-4.3 | Textbook |
-
 ---
 
 ## ✅ Self-Check
@@ -395,3 +396,17 @@ csma_cd_simulation()
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [04. Flow Control](../04-flow-control/README.md) | [Module 04: Data Link Layer](../README.md) | [06. MAC Controlled Access](../06-mac-controlled-access/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Csma/Ca | Wi-Fi CSMA/CA |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Bluetooth | Bluetooth MAC |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Tdma | Cellular TDMA |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | Time-sensitive networking |
+
+
+<div align="center">
+**[⬆ Back to Top](#05-mac-random-access-csmacd-csmaca)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-flow-control/README.md)** | **[Next →](../06-mac-controlled-access/README.md)**
+</div>

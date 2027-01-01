@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > DHCPv4 & DHCPv6
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> DHCPv4 & DHCPv6
 
-# DHCPv4 & DHCPv6
-
-**DHCP (Dynamic Host Configuration Protocol)** automates IP address assignment and network configuration. DHCPv4 (RFC 2131) for IPv4, DHCPv6 (RFC 8415) for IPv6.
+[← Previous Topic](../11-icmpv6-ndp/README.md)
+[Module Index](../README.md)
+[Next Topic →](../13-nat-pat/README.md)
 
 ---
 
@@ -295,14 +297,6 @@ Server → Relay (unicast) → Client (unicast)
 
 ---
 
-## Related Topics
-
-- [IPv4 Addressing](02-ipv4-addressing/README.md) — DHCPv4 provides addresses
-- [IPv6 Addressing](09-ipv6-addressing/README.md) — SLAAC vs DHCPv6
-- [ICMPv6 & NDP](11-icmpv6-ndp/README.md) — RA M/O flags control DHCPv6 use
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — VPC DHCP options, prefix delegation
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `dhclient`, `dhcpcd`, `systemd-networkd`, packet captures
-
----
-
-**Previous:** [ICMPv6 & NDP](11-icmpv6-ndp/README.md) | **Next:** [NAT & PAT](13-nat-pat/README.md)
+<div align="center">
+**[⬆ Back to Top](#dhcpv4-dhcpv6)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-icmpv6-ndp/README.md)** | **[Next →](../13-nat-pat/README.md)**
+</div>

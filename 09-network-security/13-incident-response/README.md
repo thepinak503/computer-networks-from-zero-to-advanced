@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 13. Incident Response
+
+[← Previous Topic](../12-security-monitoring-siem/README.md)
+[Module Index](../README.md)
+[Next Topic →](../14-compliance-standards/README.md)
+
+---
+
 # 13. Incident Response
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Incident Response**
@@ -224,19 +234,6 @@ graph TD
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Security Monitoring & SIEM](../12-security-monitoring-siem/README.md) | 09 | **Previous topic** — SIEM alerts drive IR |
-| [Threat Intelligence](../11-threat-intelligence/README.md) | 09 | Intel provides context, attribution |
-| [Network Forensics](../05-intrusion-detection-prevention/README.md) | 09 | Zeek/Suricata/PCAP for evidence |
-| [Compliance & Standards](../14-compliance-standards/README.md) | 09 | Regulatory notification requirements |
-| [Emerging Threats](../15-emerging-threats/README.md) | 09 | New IR scenarios (supply chain, AI) |
-| [Network Management](../../13-network-management-and-troubleshooting/README.md) | 13 | Troubleshooting vs IR distinction |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -249,10 +246,14 @@ graph TD
 | TheHive/Playbooks | [thehive-project.org](https://thehive-project.org/) |
 | FIRST CSIRT Framework | [first.org/global/simulation](https://www.first.org/global/simulation) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Troubleshooting | Incident response |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Runbooks | Failure scenarios |
 
-| Previous | Next |
-|----------|------|
-| [12. Security Monitoring & SIEM](../12-security-monitoring-siem/README.md) | [14. Compliance & Standards](../14-compliance-standards/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#13-incident-response)** | **[📖 Module Index](../README.md)** | **[← Previous](../12-security-monitoring-siem/README.md)** | **[Next →](../14-compliance-standards/README.md)**
+</div>

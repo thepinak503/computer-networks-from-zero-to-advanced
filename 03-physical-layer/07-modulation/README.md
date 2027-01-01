@@ -1,6 +1,15 @@
-# 03.7 Modulation: ASK, FSK, PSK, QAM
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Modulation: ASK, FSK, PSK, QAM
 
-> **"Modulation puts bits on a carrier. The constellation tells the story."**
+[← Previous Topic](../06-spread-spectrum/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-error-detection-physical/README.md)
+
+---
+
+# 03.7 Modulation: ASK, FSK, PSK, QAM
+**
 
 ---
 
@@ -350,17 +359,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | Baseband encoding vs passband modulation |
-| **Bandwidth & Data Rate** | [03.4](../04-bandwidth-data-rate/README.md) | Modulation order determines bits/symbol |
-| **Multiplexing** | [03.5](../05-multiplexing/README.md) | OFDM subcarriers each modulated |
-| **Wi-Fi** | [Module 10](../10-wireless-and-mobile-networks/README.md) | Wi-Fi modulation evolution BPSK→4096-QAM |
-| **Cellular** | [Module 10](../10-wireless-and-mobile-networks/README.md) | LTE/5G modulation, adaptive modulation |
-| **Fiber Optics** | [03.11](../11-fiber-optics-deep-dive/README.md) | Coherent QAM, probabilistic constellation shaping |
-
 ---
 
 ## 🧪 Hands-On: Constellation Plotter
@@ -462,5 +460,17 @@ plt.show()
 | *Coherent Optical Communications* (Kikuchi) | Book | Optical QAM, DSP |
 
 ---
+** — *Next: [Error Detection at Physical Layer](../08-error-detection-physical/README.md)*
 
-> **"The constellation is the fingerprint of a modulation scheme — read it, and you know the channel's health."** — *Next: [Error Detection at Physical Layer](../08-error-detection-physical/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wifi | QAM in Wi-Fi |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | 5G | 5G NR modulation |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Fiber | Coherent optical QAM |
+
+
+<div align="center">
+**[⬆ Back to Top](#modulation-ask-fsk-psk-qam)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-spread-spectrum/README.md)** | **[Next →](../08-error-detection-physical/README.md)**
+</div>

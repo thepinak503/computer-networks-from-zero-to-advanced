@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > Network Layer Security
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> Network Layer Security
 
-# Network Layer Security
-
-Security mechanisms operating at **Layer 3 (Network)**: IPsec, IPv6 Extension Header filtering, BGPsec, RPKI, SAV, and control-plane hardening.
+[← Previous Topic](../17-anycast-load-balancing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-routing/README.md)
 
 ---
 
@@ -249,20 +251,6 @@ FlowSpec Rule:
 
 ---
 
-## Related Topics
-
-- [IPsec](15-ipsec/README.md) — Full IPsec detail
-- [IPv6 Header](10-ipv6-header-extension-headers/README.md) — Extension header processing
-- [IPv6 Transition](14-ipv6-transition-mechanisms/README.md) — NAT64, translation security
-- [Module 06: Routing](../06-routing-protocols/README.md) — BGP, RPKI, BGPsec, FlowSpec
-- [Module 09: Security](../09-network-security/README.md) — TLS (L4), MACsec (L2), Zero Trust
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — Security groups, NACLs, Cloud Armor, WAF
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `bgpq`, `rpki-client`, `flowspec`, `tcpdump` analysis
-
----
-
-**Previous:** [Anycast & Load Balancing](17-anycast-load-balancing/README.md) | **Module 05 Complete**
-
 ---
 
 ## Module 05: Quick Reference Index
@@ -287,3 +275,15 @@ FlowSpec Rule:
 | 16 | Multicast | ASM/SSM/BIDIR, IGMPv3/MLDv2, PIM-SM/SSM/BIDIR, MSDP |
 | 17 | Anycast/LB | Same IP multiple nodes, DNS/CDN/DDoS, ECMP, Maglev |
 | 18 | Network Layer Security | RPKI, BGPsec, ASPA, uRPF/SAV, CoPP, FlowSpec, RTBH |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | Network security |
+| [Network Security (Module 09)](../09-network-security/README.md) | Secure Routing | RPKI/ROA |
+
+
+<div align="center">
+**[⬆ Back to Top](#network-layer-security)** | **[📖 Module Index](../README.md)** | **[← Previous](../17-anycast-load-balancing/README.md)** | **[Next →](../06-routing/README.md)**
+</div>

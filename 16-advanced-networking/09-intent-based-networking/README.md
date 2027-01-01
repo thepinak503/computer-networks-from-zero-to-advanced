@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **Intent-Based Networking (IBN)**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> Intent-Based Networking (IBN)
 
-[<< Previous: Software-Defined Networking](../08-software-defined-networking/README.md) | [Module 16 Index](../README.md) | [Next: In-Band Network Telemetry >>](../10-in-band-network-telemetry/README.md)
+[← Previous Topic](../08-software-defined-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-in-band-network-telemetry/README.md)
 
 ---
 
@@ -374,3 +378,16 @@ kubectl apply -f https://github.com/openshift/cluster-network-operator/releases/
 ---
 
 [<< Previous: Software-Defined Networking](../08-software-defined-networking/README.md) | [Module 16 Index](../README.md) | [Next: In-Band Network Telemetry >>](../10-in-band-network-telemetry/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Iac | Intent-based IaC |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sdn | SDN assurance |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud intent |
+
+
+<div align="center">
+**[⬆ Back to Top](#intent-based-networking-ibn)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-software-defined-networking/README.md)** | **[Next →](../10-in-band-network-telemetry/README.md)**
+</div>

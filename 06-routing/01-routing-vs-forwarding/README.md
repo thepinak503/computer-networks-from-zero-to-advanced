@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Routing vs Forwarding
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-static-routing/README.md)
+
+---
+
 # 06.1 Routing vs Forwarding
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 01 of 14 | **Estimated Time**: 30-45 min
@@ -12,26 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Explain the router architecture: RIB vs FIB
 - [ ] Understand how routing protocols populate the RIB and how the FIB is derived
 - [ ] Identify where routing decisions happen vs where packets are moved
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| — | [Module 06: Routing](../README.md) | [02 Static Routing](../02-static-routing/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.1 Routing vs Forwarding**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [IP Forwarding & Longest Prefix Match](../../05-network-layer/05-ip-forwarding-longest-prefix-match/README.md) | 05 | Foundation: Data plane forwarding mechanics |
-| [Router Architecture](../../11-network-devices-and-infrastructure/02-router-architecture/README.md) | 11 | Deep dive: Control plane vs data plane hardware |
-| [Network Layer Functions](../../05-network-layer/01-network-layer-functions/README.md) | 05 | Prerequisite: Forwarding vs routing at Layer 3 |
 
 ---
 
@@ -183,8 +173,17 @@ Rate-limiting control-plane traffic (routing protocol hellos, ARP, ICMP) to prot
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Data plane |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router architecture |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Mpls | SR-MPLS |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Srv6 | SRv6 |
+
+
 <div align="center">
-
-**[⬆ Top](#061-routing-vs-forwarding)** | **[📖 Module Index](../README.md)** | **[➡ Next: Static Routing →](../02-static-routing/README.md)**
-
+**[⬆ Back to Top](#routing-vs-forwarding)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-static-routing/README.md)**
 </div>

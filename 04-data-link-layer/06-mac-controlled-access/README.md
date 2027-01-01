@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 06. MAC Controlled Access
+
+[← Previous Topic](../05-mac-random-access/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-mac-channelization/README.md)
+
+---
+
 # 06. MAC Controlled Access
 
 > **How do we share a medium with guaranteed access and no collisions?**
@@ -298,16 +308,6 @@ ring.simulate(20)
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.5 Token Ring](https://standards.ieee.org/ieee/802.5/) | Standard (historical) |
-| [IEEE 802.4 Token Bus](https://standards.ieee.org/ieee/802.4/) | Standard (historical) |
-| [IEEE 802.1Qbv - Time-Aware Shaper](https://standards.ieee.org/ieee/802.1/) | TSN standard |
-| *Computer Networks* (Tanenbaum) §4.4 | Textbook |
-| [TSN Introduction (NXP)](https://www.nxp.com/docs/en/white-paper/TSN-WP.pdf) | Industrial overview |
-
 ---
 
 ## ✅ Self-Check
@@ -323,3 +323,17 @@ ring.simulate(20)
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [05. MAC Random Access](../05-mac-random-access/README.md) | [Module 04: Data Link Layer](../README.md) | [07. MAC Channelization](../07-mac-channelization/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Csma/Ca | Wi-Fi CSMA/CA |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Bluetooth | Bluetooth MAC |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Tdma | Cellular TDMA |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | Time-sensitive networking |
+
+
+<div align="center">
+**[⬆ Back to Top](#06-mac-controlled-access)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-mac-random-access/README.md)** | **[Next →](../07-mac-channelization/README.md)**
+</div>

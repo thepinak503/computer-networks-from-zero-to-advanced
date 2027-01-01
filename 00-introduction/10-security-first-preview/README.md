@@ -4,6 +4,7 @@
 
 [← Previous Topic](../09-common-misconceptions/README.md)
 [Module Index](../README.md)
+[Next Topic →](../01-network-types-and-architectures/README.md)
 
 ---
 
@@ -28,8 +29,7 @@ By the end of this topic, you will be able to:
 ---
 
 ## 📖 Why Security First?
-
-> **"Security is not a feature. It's a property of the system."**
+**
 
 Networks were originally designed for **trusted environments** (ARPANET: known universities, military). The Internet inherited this trust model:
 - No authentication in IP, TCP, UDP, ICMP
@@ -103,8 +103,7 @@ graph TB
 
 ## 🔑 Key Security Concepts for Networkers
 
-### Zero Trust Networking
-> **"Never trust, always verify"**
+### Zero Trust Networking**
 
 | Traditional | Zero Trust |
 |-------------|------------|
@@ -195,14 +194,6 @@ Security is not a separate module—it's woven throughout:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next Module |
-|----------|--------------|-------------|
-| [Common Misconceptions ←](../09-common-misconceptions/README.md) | [Module Index](../README.md) | [Module 01: Network Types & Architectures →](../01-network-types-and-architectures/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [RFC 3552](https://www.rfc-editor.org/rfc/rfc3552) — Guidelines for Writing RFC Text on Security Considerations
@@ -212,12 +203,6 @@ Security is not a separate module—it's woven throughout:
 - [OWASP Network Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Network_Security_Cheat_Sheet.html)
 
 ---
-
-<div align="center">
-
-**[⬆ Back to Top](#security-first-preview)** | **[📖 Next Module: Network Types & Architectures →](../01-network-types-and-architectures/README.md)**
-
-</div>
 
 ---
 
@@ -240,3 +225,14 @@ You've completed all 10 topics in Module 00:
 - Review the [Module 00 Completion Checklist](../README.md#-completion-checklist)
 - Proceed to **[Module 01: Network Types & Architectures](../01-network-types-and-architectures/README.md)**
 - Complete the [Lab Exercises](../labs/README.md) for hands-on practice
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Principles | CIA triad, threat models |
+
+
+<div align="center">
+**[⬆ Back to Top](#security-first-preview)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-common-misconceptions/README.md)** | **[Next →](../01-network-types-and-architectures/README.md)**
+</div>

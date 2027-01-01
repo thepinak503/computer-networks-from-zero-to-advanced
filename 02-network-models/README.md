@@ -118,6 +118,20 @@ By the end of this module, you will be able to:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| OSI 7-Layer Model | [Module 03](../03-physical-layer/README.md), [Module 04](../04-data-link-layer/README.md), [Module 05](../05-network-layer/README.md), [Module 07](../07-transport-layer/README.md), [Module 08](../08-application-layer/README.md) | Each layer detailed in subsequent modules |
+| TCP/IP Model | [Module 05](../05-network-layer/README.md), [Module 06](../06-routing/README.md), [Module 07](../07-transport-layer/README.md), [Module 08](../08-application-layer/README.md) | Practical 4-layer view used throughout |
+| Encapsulation/Decapsulation | [Module 03](../03-physical-layer/README.md), [Module 04](../04-data-link-layer/README.md), [Module 05](../05-network-layer/README.md) | Physical framing → data link frames → IP packets |
+| PDUs (Protocol Data Units) | [Module 03](../03-physical-layer/README.md#0327-multiplexing), [Module 04](../04-data-link-layer/README.md#043-frame-structure), [Module 05](../05-network-layer/README.md#054-ipv4-packet-structure), [Module 07](../07-transport-layer/README.md#076-tcp-segment-structure) | Bits → Frames → Packets → Segments |
+| Layer Responsibilities | All Modules 03-08 | Each module covers its respective layer |
+
+---
+
+
+
 <div align="center">
 
 **[⬆ Back to Top](#module-02-network-models)** | **[📖 Previous Module](../01-network-types-and-architectures/README.md)** | **[📖 Next Module →](../03-physical-layer/README.md)** | **[🏠 Repository Root](../README.md)**

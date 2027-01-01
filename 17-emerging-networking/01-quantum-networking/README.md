@@ -1,27 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> Quantum Networking
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-interplanetary-networking/README.md)
+
+---
+
 # Quantum Networking
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 1 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| — | [Module 17 Overview](../README.md) | [02 Interplanetary Networking](../02-interplanetary-networking/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > Quantum Networking
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 03](../../03-physical-layer/README.md) | Physical Layer | Quantum signals, photonic qubits, fiber/waveguide propagation |
-| [Module 09](../../09-network-security/README.md) | Cryptography | QKD (Quantum Key Distribution), post-quantum cryptography |
-| [Module 10](../../10-wireless-and-mobile-networks/README.md) | Satellite & Space | Satellite QKD, free-space quantum channels |
-| [Module 17](../07-network-coding-information-centric/README.md) | Network Coding | Quantum network coding, entanglement-assisted coding |
 
 ---
 
@@ -290,3 +279,16 @@ print("With Eve:", bb84_simulate(eve_present=True))
 ---
 
 *Next: [Interplanetary Networking](../02-interplanetary-networking/README.md) — Networking across the solar system with delay-tolerant architectures.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Crypto | Post-quantum crypto |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Future | Quantum internet |
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Physical | Quantum PHY |
+
+
+<div align="center">
+**[⬆ Back to Top](#quantum-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-interplanetary-networking/README.md)**
+</div>

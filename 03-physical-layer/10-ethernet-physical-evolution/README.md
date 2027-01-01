@@ -1,6 +1,15 @@
-# 03.10 Ethernet Physical Layer Evolution
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Ethernet Physical Layer Evolution
 
-> **"Ethernet: from thick yellow cable to 400 Gbps over fiber — same frame, new physics."**
+[← Previous Topic](../09-synchronization-clock-recovery/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-fiber-optics-deep-dive/README.md)
+
+---
+
+# 03.10 Ethernet Physical Layer Evolution
+**
 
 ---
 
@@ -232,18 +241,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | Each Ethernet gen uses specific encoding |
-| **Transmission Media** | [03.2](../02-transmission-media/README.md) | Media defines reach and encoding choice |
-| **Synchronization** | [03.9](../09-synchronization-clock-recovery/README.md) | CDR specs per generation |
-| **Error Detection** | [03.8](../08-error-detection-physical/README.md) | PCS error detection per speed |
-| **Data Link Layer** | [Module 04](../04-data-link-layer/README.md) | MAC frame unchanged since 10 Mbps |
-| **Network Devices** | [Module 11](../11-network-devices-and-infrastructure/README.md) | Switch ASICs implement PCS/PMA |
-| **DCI / Coherent** | [Module 14](../14-virtualization-and-cloud-networking/README.md) | 400ZR/ZR+ for > 100 km |
-
 ---
 
 ## 🧪 Hands-On: Ethernet PHY Identification
@@ -340,5 +337,16 @@ for std in standards:
 | Ethernet Alliance Roadmap | Whitepaper | Future speeds (1.6T, 3.2T) |
 
 ---
+** — *Next: [Fiber Optics Deep Dive](../11-fiber-optics-deep-dive/README.md)*
 
-> **"Ethernet's genius: the frame format never changed. Only the physics got faster."** — *Next: [Fiber Optics Deep Dive](../11-fiber-optics-deep-dive/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Ethernet frame |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Switch | Switch architecture |
+
+
+<div align="center">
+**[⬆ Back to Top](#ethernet-physical-layer-evolution)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-synchronization-clock-recovery/README.md)** | **[Next →](../11-fiber-optics-deep-dive/README.md)**
+</div>

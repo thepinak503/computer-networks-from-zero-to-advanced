@@ -1,6 +1,15 @@
-# 03.6 Spread Spectrum: FHSS & DSSS
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Spread Spectrum: FHSS & DSSS
 
-> **"Spread spectrum: hide the signal in noise, then find it again."**
+[← Previous Topic](../05-multiplexing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-modulation/README.md)
+
+---
+
+# 03.6 Spread Spectrum: FHSS & DSSS
+**
 
 ---
 
@@ -267,15 +276,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Multiplexing** | [03.5](../05-multiplexing/README.md) | CDM is code-domain multiplexing |
-| **Modulation** | [03.7](../07-modulation/README.md) | DSSS uses BPSK/QPSK after spreading |
-| **Wireless Fundamentals** | [Module 10](../10-wireless-and-mobile-networks/README.md) | Bluetooth FHSS, 802.11b DSSS, CDMA in cellular |
-| **GPS** | [Module 10](../10-wireless-and-mobile-networks/README.md) | Gold codes, DSSS, processing gain ~43 dB |
-
 ---
 
 ## 🧪 Hands-On: DSSS Simulation
@@ -356,5 +356,16 @@ plt.show()
 | IS-95 / 3GPP TS 25.213 | Standards | CDMA/WCDMA spreading |
 
 ---
+** — *Next: [Modulation](../07-modulation/README.md)*
 
-> **"Spread spectrum doesn't avoid interference — it makes interference irrelevant."** — *Next: [Modulation](../07-modulation/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wifi | DSSS/FHSS in Wi-Fi |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Bluetooth | Bluetooth FHSS |
+
+
+<div align="center">
+**[⬆ Back to Top](#spread-spectrum-fhss-dsss)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-multiplexing/README.md)** | **[Next →](../07-modulation/README.md)**
+</div>

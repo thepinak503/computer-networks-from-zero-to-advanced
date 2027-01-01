@@ -1,6 +1,15 @@
-# 10.2 Wi-Fi Evolution (802.11 a/b/g/n/ac/ax/be)
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Wi-Fi Evolution (802.11 a/b/g/n/ac/ax/be)
 
-> **"Wi-Fi doesn't stand for Wireless Fidelity. It stands for 'We implemented Fleming's 802.11 and called it a brand.'"** — *Phil Belanger, Wi-Fi Alliance founding member*
+[← Previous Topic](../01-wireless-fundamentals/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-wifi-security/README.md)
+
+---
+
+# 10.2 Wi-Fi Evolution (802.11 a/b/g/n/ac/ax/be)
+** — *Phil Belanger, Wi-Fi Alliance founding member*
 
 ---
 
@@ -291,19 +300,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | OFDM, MIMO, beamforming, propagation |
-| **MAC: Random Access** | [04.5](../04-data-link-layer/05-mac-random-access/README.md) | CSMA/CA, DCF, EDCA foundation |
-| **MAC: Channelization** | [04.7](../04-data-link-layer/07-mac-channelization/README.md) | OFDMA, FDMA/TDMA/CDMA context |
-| **Wi-Fi Data Link** | [04.13](../04-data-link-layer/13-wifi-data-link/README.md) | 802.11 MAC deep dive |
-| **Wi-Fi Security** | [10.3](../03-wifi-security/README.md) | WPA3, OWE, SAE |
-| **Network Devices** | [Module 11](../11-network-devices-and-infrastructure/README.md) | AP architecture, controllers, roaming |
-| **Wireless Planning** | [10.11](../11-wireless-planning-optimization/README.md) | Site survey, channel planning, capacity |
-| **Emerging Wireless** | [10.12](../12-emerging-wireless/README.md) | Wi-Fi 8, 60 GHz, Li-Fi |
-
 ---
 
 ## 🧪 Hands-On: Wi-Fi Frame Analysis
@@ -376,5 +372,18 @@ def parse_dot11(pkt):
 | [Wi-Fi Alliance Certification](https://www.wi-fi.org/discover-wi-fi/wi-fi-certified) | Program | Interoperability testing |
 
 ---
+** — *Next: [Wi-Fi Security](../03-wifi-security/README.md)*
 
-> **"Wi-Fi 7 doesn't just go faster — it goes *smarter*. MLO, puncturing, and MRU mean the spectrum finally works *for* you, not against you."** — *Next: [Wi-Fi Security](../03-wifi-security/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Wired vs wireless |
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Modulation | QAM/OFDMA |
+| [Network Security (Module 09)](../09-network-security/README.md) | Access Control | 802.1X/EAP |
+| [Network Security (Module 09)](../09-network-security/README.md) | Crypto | WPA3 crypto |
+
+
+<div align="center">
+**[⬆ Back to Top](#wi-fi-evolution-80211-abgnacaxbe)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-wireless-fundamentals/README.md)** | **[Next →](../03-wifi-security/README.md)**
+</div>

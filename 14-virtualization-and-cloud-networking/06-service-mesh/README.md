@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Service Mesh
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Service Mesh
 
-# Service Mesh
-
-A **service mesh** is a dedicated infrastructure layer for handling service-to-service communication. It provides **observability**, **security** (mTLS), **traffic management**, and **resilience** — transparently, without application code changes.
+[← Previous Topic](../05-kubernetes-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-cloud-networking/README.md)
 
 ---
 
@@ -200,17 +202,6 @@ graph TB
 
 ---
 
-## Related Topics
-
-- [Module 07: mTLS](../07-transport-layer/README.md) — TLS 1.3, mutual auth fundamentals
-- [Module 08: gRPC](../08-application-layer/12-emerging-protocols/README.md) — gRPC, HTTP/2, xDS
-- [Module 09: Zero Trust](../09-network-security/07-zero-trust-architecture/README.md) — Zero trust principles
-- [Module 16: Sidecar / eBPF](../16-advanced-networking/04-ebpf-xdp-networking/README.md) — Cilium eBPF datapath
-- [Kubernetes Networking](05-kubernetes-networking/README.md) — Pod networking, NetworkPolicy
-- [Cloud Networking](07-cloud-networking/README.md) — Cloud load balancers, ingress
-
----
-
 ## Quick Start: Istio
 
 ```bash
@@ -246,4 +237,15 @@ istioctl dashboard kiali
 
 ---
 
-**Previous:** [Kubernetes Networking](05-kubernetes-networking/README.md) | **Next:** [Cloud Networking](07-cloud-networking/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tls | mTLS |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Grpc | gRPC load balancing |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | Mesh observability |
+
+
+<div align="center">
+**[⬆ Back to Top](#service-mesh)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-kubernetes-networking/README.md)** | **[Next →](../07-cloud-networking/README.md)**
+</div>

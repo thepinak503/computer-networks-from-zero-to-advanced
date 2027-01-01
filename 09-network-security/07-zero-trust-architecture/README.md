@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 07. Zero Trust Architecture
+
+[← Previous Topic](../06-vpns/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-ddos-mitigation/README.md)
+
+---
+
 # 07. Zero Trust Architecture
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Zero Trust Architecture**
@@ -243,20 +253,6 @@ spec:
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [VPNs](../06-vpns/README.md) | 09 | **Previous topic** — ZTNA replaces VPN |
-| [Network Segmentation](../10-network-segmentation/README.md) | 09 | Micro-segmentation as ZT implementation |
-| [Cloud Networking](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Cloud-native ZT (IAM, PrivateLink, SPIFFE) |
-| [Modern Internet Architecture](../../15-modern-internet-architecture/README.md) | 15 | Zero Trust on the Internet (BeyondCorp, MASQUE) |
-| [Network Access Control](../03-network-access-control/README.md) | 09 | NAC as network-layer PEP |
-| [Identity & Authentication](../../08-application-layer/README.md) | 08 | IdP, MFA, FIDO2, OIDC for ZT |
-| [Service Mesh](../../14-virtualization-and-cloud-networking/06-service-mesh/README.md) | 14 | L7 micro-segmentation (Istio, Cilium, Linkerd) |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -269,10 +265,14 @@ spec:
 | OPA / Cedar | [Policy Engines](https://www.openpolicyagent.org/) |
 | SPIFFE/SPIRE | [Workload Identity](https://spiffe.io/) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud zero trust |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Segmentation | Micro-segmentation |
 
-| Previous | Next |
-|----------|------|
-| [06. VPNs](../06-vpns/README.md) | [08. DDoS Mitigation](../08-ddos-mitigation/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#07-zero-trust-architecture)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-vpns/README.md)** | **[Next →](../08-ddos-mitigation/README.md)**
+</div>

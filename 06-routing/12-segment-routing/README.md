@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Segment Routing (SR-MPLS, SRv6)
+
+[← Previous Topic](../11-bgp-in-practice/README.md)
+[Module Index](../README.md)
+[Next Topic →](../13-routing-security/README.md)
+
+---
+
 # 06.12 Segment Routing (SR-MPLS, SRv6)
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 12 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand SR-TE, TI-LFA, and EVPN integration
 - [ ] Configure basic SR-MPLS and SRv6
 - [ ] Explain SRH (Segment Routing Header) in SRv6
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [11 BGP in Practice](../11-bgp-in-practice/README.md) | [Module 06: Routing](../README.md) | [13 Routing Security](../13-routing-security/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.12 Segment Routing**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | IS-IS/OSPF extensions for SR |
-| [Traffic Engineering](../10-traffic-engineering/README.md) | 06.10 | SR-TE, FlexAlgo |
-| [Convergence & FRR](../09-convergence-fast-reroute/README.md) | 06.9 | TI-LFA deep dive |
-| [Cloud Networking](../../14-virtualization-and-cloud-networking/02-vxlan-evpn/README.md) | 14.2 | SRv6 + EVPN |
-| [Advanced Networking](../../16-advanced-networking/02-segment-routing/README.md) | 16.2 | SR-MPLS/SRv6 advanced, uSID, compression |
 
 ---
 
@@ -322,8 +310,17 @@ Yes — SRv6 End.B6.Encaps can encapsulate SR-MPLS, or Mapping Server translates
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Mpls | SR-MPLS |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Srv6 | SRv6 |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Evpn | EVPN integration |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Data plane |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router architecture |
+
+
 <div align="center">
-
-**[⬆ Top](#0612-segment-routing-sr-mpls-srv6)** | **[⬅ Prev: BGP in Practice](../11-bgp-in-practice/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Routing Security →](../13-routing-security/README.md)**
-
+**[⬆ Back to Top](#segment-routing-sr-mpls-srv6)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-bgp-in-practice/README.md)** | **[Next →](../13-routing-security/README.md)**
 </div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 07. Multiplexing & Demultiplexing
+
+[← Previous Topic](../06-addressing-at-each-layer/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-protocol-data-units/README.md)
+
+---
+
 # 07. Multiplexing & Demultiplexing
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Multiplexing & Demultiplexing**  
@@ -326,22 +336,6 @@ Inner: Ethernet Frame (any EtherType)
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Addressing at Each Layer](../06-addressing-at-each-layer/README.md) | 02 | Addresses are the multiplexing keys |
-| [Data Units (PDU/SDU)](../05-data-units/README.md) | 02 | PDUs carry multiplexing keys |
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | How headers carry demux keys |
-| [Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) | 02 | Multiplexing as layer responsibility |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **Port multiplexing, sockets, 5-tuple detail** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **Protocol field, Next Header chain detail** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **EtherType, VLAN, LLC multiplexing detail** |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | **FDM/TDM/WDM/OFDM/MIMO detail** |
-| [Application Layer Protocols](../../08-application-layer/README.md) | 08 | **HTTP/2, HTTP/3, QUIC multiplexing detail** |
-
----
-
 ## 📖 Key References
 
 | Reference | Relevance |
@@ -355,10 +349,15 @@ Inner: Ethernet Frame (any EtherType)
 | RFC 7540 | HTTP/2 stream multiplexing |
 | Saltzer 1984 | End-to-end arguments (multiplexing at edges) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Mac | Channelization |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ip | Protocol field |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Ports | Port multiplexing |
 
-| Previous | Next |
-|----------|------|
-| [06. Addressing at Each Layer](../06-addressing-at-each-layer/README.md) | [08. Protocol Data Units](../08-protocol-data-units/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#07-multiplexing-demultiplexing)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-addressing-at-each-layer/README.md)** | **[Next →](../08-protocol-data-units/README.md)**
+</div>

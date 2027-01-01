@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **Time-Sensitive Networking (TSN)**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> Time-Sensitive Networking (TSN)
 
-[<< Previous: In-Band Network Telemetry](../10-in-band-network-telemetry/README.md) | [Module 16 Index](../README.md) | [Next: Deterministic Networking >>](../12-deterministic-networking/README.md)
+[← Previous Topic](../10-in-band-network-telemetry/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-deterministic-networking/README.md)
 
 ---
 
@@ -450,3 +454,7 @@ tc filter add dev eth0 ingress chain 0 pref 49152 \
 ---
 
 [<< Previous: In-Band Network Telemetry](../10-in-band-network-telemetry/README.md) | [Module 16 Index](../README.md) | [Next: Deterministic Networking >>](../12-deterministic-networking/README.md)
+
+<div align="center">
+**[⬆ Back to Top](#time-sensitive-networking-tsn)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-in-band-network-telemetry/README.md)** | **[Next →](../12-deterministic-networking/README.md)**
+</div>

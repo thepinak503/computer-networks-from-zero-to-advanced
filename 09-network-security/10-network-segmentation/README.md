@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 10. Network Segmentation & Micro-Segmentation
+
+[← Previous Topic](../09-secure-routing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-threat-intelligence/README.md)
+
+---
+
 # 10. Network Segmentation & Micro-Segmentation
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Network Segmentation**
@@ -364,20 +374,6 @@ policies/
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Secure Routing](../09-secure-routing/README.md) | 09 | **Previous topic** — Routing between segments |
-| [Zero Trust Architecture](../07-zero-trust-architecture/README.md) | 09 | Micro-segmentation implements ZT |
-| [VLANs (Module 04)](../../04-data-link-layer/09-vlans/README.md) | 04 | **Module 04** — VLAN fundamentals |
-| [VRF (Module 11)](../../11-network-devices-and-infrastructure/README.md) | 11 | VRF on routers/switches |
-| [VXLAN/EVPN (Module 14)](../../14-virtualization-and-cloud-networking/02-vxlan-evpn/README.md) | 14 | **Module 14** — Deep dive on VXLAN/EVPN |
-| [Service Mesh (Module 14)](../../14-virtualization-and-cloud-networking/06-service-mesh/README.md) | 14 | Istio/Cilium/Linkerd for L7 segmentation |
-| [Cloud Networking (Module 14)](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Cloud segmentation (SG, NACL, VPC) |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -391,10 +387,15 @@ policies/
 | SPIFFE/SPIRE | [Workload Identity](https://spiffe.io/) |
 | NIST SP 800-207 | [Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Vlan | VLAN segmentation |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Vxlan | Overlay segmentation |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Dc | DC segmentation |
 
-| Previous | Next |
-|----------|------|
-| [09. Secure Routing](../09-secure-routing/README.md) | [11. Threat Intelligence](../11-threat-intelligence/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#10-network-segmentation-micro-segmentation)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-secure-routing/README.md)** | **[Next →](../11-threat-intelligence/README.md)**
+</div>

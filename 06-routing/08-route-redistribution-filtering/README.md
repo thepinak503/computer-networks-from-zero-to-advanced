@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Route Redistribution & Filtering
+
+[← Previous Topic](../07-routing-metrics-path-selection/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-convergence-fast-reroute/README.md)
+
+---
+
 # 06.8 Route Redistribution & Filtering
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 08 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand redistribution loops and prevention (route tags, AD)
 - [ ] Apply filtering: prefix-lists, route-maps, distribute-lists
 - [ ] Design safe redistribution topologies
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [07 Routing Metrics & Path Selection](../07-routing-metrics-path-selection/README.md) | [Module 06: Routing](../README.md) | [09 Convergence & Fast Reroute](../09-convergence-fast-reroute/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.8 Route Redistribution & Filtering**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Static Routing](../02-static-routing/README.md) | 06.2 | Redistribute static into dynamic |
-| [Distance Vector Protocols](../03-distance-vector-protocols/README.md) | 06.3 | RIP/EIGRP redistribution |
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | OSPF/IS-IS redistribution |
-| [Path Vector (BGP)](../05-path-vector-bgp/README.md) | 06.5 | BGP ↔ IGP redistribution |
-| [Traffic Engineering](../10-traffic-engineering/README.md) | 06.10 | TE policy via redistribution filtering |
 
 ---
 
@@ -344,8 +332,13 @@ Route-map: more powerful (match/set), supports tags, metrics, communities. Distr
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud route redistribution |
+
+
 <div align="center">
-
-**[⬆ Top](#068-route-redistribution--filtering)** | **[⬅ Prev: Routing Metrics & Path Selection](../07-routing-metrics-path-selection/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Convergence & Fast Reroute →](../09-convergence-fast-reroute/README.md)**
-
+**[⬆ Back to Top](#route-redistribution-filtering)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-routing-metrics-path-selection/README.md)** | **[Next →](../09-convergence-fast-reroute/README.md)**
 </div>

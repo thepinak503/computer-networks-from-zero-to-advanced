@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Network Virtualization Concepts
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Network Virtualization Concepts
 
-# Network Virtualization Concepts
-
-Network virtualization decouples **network services** from the **underlying physical infrastructure**. It enables multiple virtual networks to coexist on a shared physical substrate, each with its own topology, addressing, and policies.
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-vxlan-evpn/README.md)
 
 ---
 
@@ -155,16 +157,6 @@ graph TB
 
 ---
 
-## Related Topics
-
-- [Module 04: VLANs (802.1Q)](../04-data-link-layer/09-vlans/README.md) — L2 segmentation foundation
-- [Module 05: IPsec (AH, ESP, IKE)](../05-network-layer/15-ipsec/README.md) — Encryption for overlays
-- [Module 11: Data Center Topologies](../11-network-devices-and-infrastructure/07-data-center-topologies/README.md) — Leaf-spine, Clos for underlay
-- [VXLAN & EVPN](02-vxlan-evpn/README.md) — Industry-standard overlay implementation
-- [Module 16: SRv6](../16-advanced-networking/02-segment-routing-srv6/README.md) — Next-gen overlay with SRv6
-
----
-
 ## Summary
 
 | Concept | Key Takeaway |
@@ -177,4 +169,15 @@ graph TB
 
 ---
 
-**Next:** [VXLAN & EVPN](02-vxlan-evpn/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Vlan | L2 virtualization |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Overlay | Network overlays |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sdn | SDN control plane |
+
+
+<div align="center">
+**[⬆ Back to Top](#network-virtualization-concepts)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-vxlan-evpn/README.md)**
+</div>

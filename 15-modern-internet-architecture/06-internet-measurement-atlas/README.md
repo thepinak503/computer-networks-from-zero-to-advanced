@@ -1,20 +1,16 @@
-# 06. Internet Measurement & Atlas
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 06. Internet Measurement & Atlas
 
-[Home](../../README.md) > [Module 15](../README.md) > Internet Measurement & Atlas
+[← Previous Topic](../05-internet-routing-security/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-internet-governance/README.md)
 
 ---
 
-## Navigation
+# 06. Internet Measurement & Atlas
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [05. Internet Routing Security](../05-internet-routing-security/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [07. Internet Governance](../07-internet-governance/README.md) |
-
-## Related Topics
-
-- [Module 12: Network Performance & Optimization — Benchmarking](../../12-network-performance-optimization/01-benchmarking-methodology/README.md) — Performance measurement methodology
-- [Module 13: Network Observability & Monitoring](../../13-network-observability-monitoring/README.md) — Telemetry, logging, metrics, alerting
-- [Module 16: Advanced BGP & Routing Security — In-band Network Telemetry (INT)](../../16-advanced-bgp-routing-security/05-int-telemetry/README.md) — Per-packet telemetry, INT/IOAM
+[Home](../../README.md) > [Module 15](../README.md) > Internet Measurement & Atlas
 
 ---
 
@@ -324,3 +320,16 @@ graph LR
 ---
 
 *Previous: [05. Internet Routing Security](../05-internet-routing-security/README.md) | Next: [07. Internet Governance](../07-internet-governance/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Metrics | Internet metrics |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | Observability |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Int | Telemetry |
+
+
+<div align="center">
+**[⬆ Back to Top](#06-internet-measurement-atlas)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-internet-routing-security/README.md)** | **[Next →](../07-internet-governance/README.md)**
+</div>

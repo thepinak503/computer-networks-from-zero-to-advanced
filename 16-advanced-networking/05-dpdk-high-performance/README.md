@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **DPDK High Performance Networking**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> DPDK High Performance Networking
 
-[<< Previous: eBPF/XDP Networking](../04-ebpf-xdp-networking/README.md) | [Module 16 Index](../README.md) | [Next: Linux Kernel Networking >>](../06-linux-kernel-networking/README.md)
+[← Previous Topic](../04-ebpf-xdp-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-linux-kernel-networking/README.md)
 
 ---
 
@@ -305,3 +309,16 @@ sudo build/l2fwd -l 1-2 -n 4 -- -p 0x3 -q 1
 ---
 
 [<< Previous: eBPF/XDP Networking](../04-ebpf-xdp-networking/README.md) | [Module 16 Index](../README.md) | [Next: Linux Kernel Networking >>](../06-linux-kernel-networking/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Nic | Poll-mode drivers |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | P4 + DPDK |
+| [Performance (Module 12)](../12-network-performance/README.md) | Benchmarking | High-perf benchmarking |
+
+
+<div align="center">
+**[⬆ Back to Top](#dpdk-high-performance-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-ebpf-xdp-networking/README.md)** | **[Next →](../06-linux-kernel-networking/README.md)**
+</div>

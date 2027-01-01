@@ -1,6 +1,15 @@
-# 03.4 Bandwidth & Data Rate
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Bandwidth & Data Rate
 
-> **"Bandwidth is the canvas. Data rate is the painting."**
+[← Previous Topic](../03-encoding-schemes/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-multiplexing/README.md)
+
+---
+
+# 03.4 Bandwidth & Data Rate
+**
 
 ---
 
@@ -204,18 +213,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Signals** | [03.1](../01-signals-analog-vs-digital/README.md) | Bandwidth defined in frequency domain |
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | Encoding determines bits/symbol (M) |
-| **Modulation** | [03.7](../07-modulation/README.md) | Passband modulation achieves bits/symbol |
-| **Multiplexing** | [03.5](../05-multiplexing/README.md) | OFDM/WDM multiply capacity by subdividing B |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | Each speed targets specific spectral efficiency |
-| **Wireless** | [Module 10](../10-wireless-and-mobile-networks/README.md) | SNR varies with distance, fading, interference |
-| **Fiber Optics** | [03.11](../11-fiber-optics-deep-dive/README.md) | Coherent detection approaches Shannon limit |
-
 ---
 
 ## 🧪 Hands-On: Capacity Calculator
@@ -294,5 +291,16 @@ for name, bw, rate in [
 | IEEE 802.3 / 802.11 standards | Standards | Real-world spectral efficiency |
 
 ---
+** — *Next: [Multiplexing](../05-multiplexing/README.md)*
 
-> **"Nyquist says how fast you *can* signal. Shannon says how fast you *can communicate*."** — *Next: [Multiplexing](../05-multiplexing/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Capacity | Shannon-Hartley theorem |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Fragmentation | MTU considerations |
+
+
+<div align="center">
+**[⬆ Back to Top](#bandwidth-data-rate)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-encoding-schemes/README.md)** | **[Next →](../05-multiplexing/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 09: TCP Optimization — Buffer Tuning, Window Scaling, BBR, Performance
+
+[← Previous Topic](../08-tcp-timers/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-tcp-security/README.md)
+
+---
+
 # Topic 09: TCP Optimization — Buffer Tuning, Window Scaling, BBR, Performance
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 08: TCP Timers](08-tcp-timers/README.md)
@@ -18,27 +28,6 @@ TCP performance optimization spans buffer sizing, window scaling, congestion con
 - [ ] Optimize TCP for datacenter (low RTT, shallow buffers) vs WAN (high RTT, bufferbloat)
 - [ ] Use `ss`, `iperf3`, `Wireshark` for performance analysis
 - [ ] Apply sysctl tuning for specific workloads
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [08: TCP Timers](08-tcp-timers/README.md) | [Module 07](../README.md) | [10: TCP Security](10-tcp-security/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Optimization
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Flow Control](06-tcp-flow-control/README.md) | 07 | Receiver window sizing |
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | Algorithm selection |
-| [Network Performance](../12-network-performance/README.md) | 12 | End-to-end tuning |
-| [Linux Kernel Networking](../11-network-devices-and-infrastructure/README.md) | 11 | Kernel bypass, XDP |
 
 ---
 
@@ -492,3 +481,15 @@ done
 ---
 
 > **Previous**: [08: TCP Timers](08-tcp-timers/README.md) | **Next**: [10: TCP Security](10-tcp-security/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http | HTTP/2, HTTP/3 |
+| [Performance (Module 12)](../12-network-performance/README.md) | Benchmarking | Performance tuning |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-09-tcp-optimization-buffer-tuning-window-scaling-bbr-performance)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-tcp-timers/README.md)** | **[Next →](../10-tcp-security/README.md)**
+</div>

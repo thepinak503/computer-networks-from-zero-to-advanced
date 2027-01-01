@@ -152,6 +152,20 @@ By the end of this module, you will be able to:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| IPv4/IPv6 Addressing & Subnetting | [Module 04](../04-data-link-layer/README.md#045-mac-addresses), [Module 06](../06-routing/README.md#064-routing-tables), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | MAC/IP mapping → Routing tables → Cloud VPC subnets |
+| IP Forwarding & LPM | [Module 04](../04-data-link-layer/README.md#0433-mac-learning), [Module 06](../06-routing/README.md#063-router-architecture), [Module 11](../11-network-devices-and-infrastructure/README.md#112-router-architecture) | Switch MAC lookup → IP LPM → Router FIB |
+| ICMP, ARP, NDP | [Module 04](../04-data-link-layer/README.md#046-unicast-multicast-broadcast), [Module 13](../13-network-management-and-troubleshooting/README.md#138-packet-capture--analysis) | Neighbor discovery → Troubleshooting tools |
+| Fragmentation & MTU/PMTUD | [Module 03](../03-physical-layer/README.md#0339-twisted-pair-cable), [Module 07](../07-transport-layer/README.md#0727-tcp-options), [Module 12](../12-network-performance/README.md#124-tcp-performance-optimization) | Physical MTU → TCP MSS → Performance tuning |
+| NAT, DHCP, IPv6 Transition | [Module 08](../08-application-layer/README.md#085-email-protocols), [Module 14](../14-virtualization-and-cloud-networking/README.md#143-kubernetes-networking-cni), [Module 15](../15-modern-internet-architecture/README.md#156-peering-strategy--economics) | App-layer protocols → Container networking → Internet routing |
+
+---
+
+
+
 <div align="center">
 
 **[⬆ Back to Top](#module-05-network-layer-and-ip)** | **[📖 Previous Module](../04-data-link-layer/README.md)** | **[📖 Next Module →](../06-routing/README.md)** | **[🏠 Repository Root](../README.md)**

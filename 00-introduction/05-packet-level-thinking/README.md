@@ -1,6 +1,6 @@
 [Home](../../README.md)
 > [Module 00: Introduction to Computer Networks](../README.md)
-> Packet-Level Thinking
+> Packet Level Thinking
 
 [← Previous Topic](../04-fundamental-terminology/README.md)
 [Module Index](../README.md)
@@ -205,14 +205,6 @@ When troubleshooting, ask packet-level questions:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Fundamental Terminology ←](../04-fundamental-terminology/README.md) | [Module Index](../README.md) | [Network vs. Internet vs. Web →](../06-network-vs-internet-vs-web/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [Baran, P. (1964). *On Distributed Communications*](https://www.rand.org/pubs/research_memoranda/RM3420.html) — Packet switching concept
@@ -222,8 +214,13 @@ When troubleshooting, ask packet-level questions:
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Functions | Network layer packet handling |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#packet-level-thinking)** | **[📖 Next Topic: Network vs. Internet vs. Web →](../06-network-vs-internet-vs-web/README.md)**
-
+**[⬆ Back to Top](#packet-level-thinking)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-fundamental-terminology/README.md)** | **[Next →](../06-network-vs-internet-vs-web/README.md)**
 </div>

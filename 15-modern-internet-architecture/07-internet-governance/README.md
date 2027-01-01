@@ -1,20 +1,16 @@
-# 07. Internet Governance
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 07. Internet Governance
 
-[Home](../../README.md) > [Module 15](../README.md) > Internet Governance
+[← Previous Topic](../06-internet-measurement-atlas/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-web-performance-core-web-vitals/README.md)
 
 ---
 
-## Navigation
+# 07. Internet Governance
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [06. Internet Measurement & Atlas](../06-internet-measurement-atlas/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [08. Web Performance & Core Web Vitals](../08-web-performance-core-web-vitals/README.md) |
-
-## Related Topics
-
-- [Module 05: IANA Functions](../../05-ip-addressing-routing/03-iana-functions/README.md) — IANA number resources, protocol parameters
-- [Module 08: Internet Standards & IETF](../../08-http-web-protocols/05-standards-ietf/README.md) — RFC process, IETF structure, standardization
-- [Module 17: Future Internet Architectures](../../17-future-internet-architectures/README.md) — Emerging governance models, SCION, NDN
+[Home](../../README.md) > [Module 15](../README.md) > Internet Governance
 
 ---
 
@@ -282,3 +278,16 @@ graph LR
 ---
 
 *Previous: [06. Internet Measurement & Atlas](../06-internet-measurement-atlas/README.md) | Next: [08. Web Performance & Core Web Vitals](../08-web-performance-core-web-vitals/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Compliance | Standards |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Emerging | Protocol standards |
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Quantum | Quantum standards |
+
+
+<div align="center">
+**[⬆ Back to Top](#07-internet-governance)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-internet-measurement-atlas/README.md)** | **[Next →](../08-web-performance-core-web-vitals/README.md)**
+</div>

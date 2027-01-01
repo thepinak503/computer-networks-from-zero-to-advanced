@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Static Routing
+
+[← Previous Topic](../01-routing-vs-forwarding/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-distance-vector-protocols/README.md)
+
+---
+
 # 06.2 Static Routing
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 02 of 14 | **Estimated Time**: 45-60 min
@@ -13,27 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Explain default routes (0.0.0.0/0, ::/0) and gateway of last resort
 - [ ] Compare static vs dynamic routing trade-offs
 - [ ] Troubleshoot static routing issues (recursive lookup failure, black holes)
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [01 Routing vs Forwarding](../01-routing-vs-forwarding/README.md) | [Module 06: Routing](../README.md) | [03 Distance Vector Protocols](../03-distance-vector-protocols/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.2 Static Routing**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Connected Routes](../../05-network-layer/01-network-layer-functions/README.md#connected-routes) | 05 | Directly attached networks (AD=0) |
-| [Administrative Distance](../06-interior-vs-exterior-gateway-protocols/README.md#administrative-distance) | 06.6 | Static routes AD=1 (Cisco) / 5 (Juniper) |
-| [Default Routing](../02-static-routing/README.md#default-routes) | This topic | Gateway of last resort |
-| [Route Redistribution](../08-route-redistribution-filtering/README.md) | 06.8 | Redistributing static into dynamic protocols |
 
 ---
 
@@ -249,8 +238,17 @@ Use IP SLA tracking, BFD, or object tracking to withdraw the route when next-hop
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Data plane |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router architecture |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Management | Config management |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Mpls | SR-MPLS |
+
+
 <div align="center">
-
-**[⬆ Top](#062-static-routing)** | **[⬅ Prev: Routing vs Forwarding](../01-routing-vs-forwarding/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Distance Vector Protocols →](../03-distance-vector-protocols/README.md)**
-
+**[⬆ Back to Top](#static-routing)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-routing-vs-forwarding/README.md)** | **[Next →](../03-distance-vector-protocols/README.md)**
 </div>

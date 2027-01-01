@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **07. Traffic Engineering & Performance**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Traffic Engineering Performance
+
+[← Previous Topic](../06-quality-of-service/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-network-benchmarking-tools/README.md)
 
 ---
 
@@ -195,19 +201,15 @@ graph LR
 - **Flex-Algo**: Per-class topology (red=voice, blue=video)
 - **On-demand SR-Policy**: PCC initiates per-flow/class
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Te | RSVP-TE/SR-TE |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Te | SR-TE |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Dci | DCI performance |
 
-- [Module 06: Routing & Traffic Engineering](../../06-routing-traffic-engineering/README.md) — Routing protocol TE extensions
-- [Module 14: Segment Routing & SR-TE](../../14-segment-routing/README.md) — Deep dive SR-TE
-- [Module 15: CDN & Edge Performance](../../15-cdn-edge/README.md) — Content-aware TE
-- [06. Quality of Service](./06-quality-of-service/README.md) — Class-based treatment
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [06. Quality of Service →](./06-quality-of-service/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [08. Network Benchmarking Tools →](./08-network-benchmarking-tools/README.md) |
+<div align="center">
+**[⬆ Back to Top](#traffic-engineering-performance)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-quality-of-service/README.md)** | **[Next →](../08-network-benchmarking-tools/README.md)**
+</div>

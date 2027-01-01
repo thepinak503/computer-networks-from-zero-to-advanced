@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Firewalls & Security Appliances
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Firewalls & Security Appliances
+
+[← Previous Topic](../03-load-balancers/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-network-interface-cards/README.md)
 
 ---
 
@@ -416,17 +422,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Firewall Technologies** | [Module 09](../09-network-security/04-firewall-technologies/README.md) | Detailed firewall types and deployment |
-| **Network Access Control (802.1X)** | [Module 09](../09-network-security/03-network-access-control/README.md) | Port-based access, integrates with FW |
-| **IPS/IDS** | [Module 09](../09-network-security/05-intrusion-detection-prevention/README.md) | Deep packet inspection engines |
-| **Zero Trust Architecture** | [Module 09](../09-network-security/07-zero-trust-architecture/README.md) | Identity-based access, SASE foundation |
-| **DDoS Mitigation** | [Module 09](../09-network-security/08-ddos-mitigation/README.md) | Volumetric attack protection |
-| **Cloud Security Groups** | [Module 14](../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | Cloud-native distributed firewall |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -539,24 +534,6 @@ openssl s_client -connect example.com:443 -showcerts \
 
 ---
 
-## 📖 Further Reading
-
-### Vendor Architecture Guides
-- [Palo Alto Networks PAN-OS Architecture](https://www.paloaltonetworks.com/documentation/pan-os/pan-os-panorama-architecture)
-- [Fortinet Security Fabric](https://www.fortinet.com/resources/whitepapers/security-fabric-architecture)
-- [Check Point Infinity Architecture](https://www.checkpoint.com/downloads/infinity-architecture/)
-- [Cisco Secure Firewall Architecture](https://www.cisco.com/c/en/us/products/collateral/security/secure-firewall/architecture.html)
-
-### Open Source
-- [Cilium eBPF Datapath](https://docs.cilium.io/en/stable/architecture/)
-- [nftables](https://wiki.nftables.org/) - Linux kernel packet classification
-- [OPNsense/pfSense](https://opnsense.org/) - Open source firewall appliances
-
-### Standards & Frameworks
-- NIST SP 800-41 Rev 1 - Guidelines on Firewalls and Firewall Policy
-- NIST SP 800-207 - Zero Trust Architecture
-- RFC 4949 - Internet Security Glossary (firewall definitions)
-
 ---
 
 ## 🔄 Navigation
@@ -568,3 +545,16 @@ openssl s_client -connect example.com:443 -showcerts \
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | Firewall tech |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Nat | NAT on firewall |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud firewall |
+
+
+<div align="center">
+**[⬆ Back to Top](#firewalls-security-appliances)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-load-balancers/README.md)** | **[Next →](../05-network-interface-cards/README.md)**
+</div>

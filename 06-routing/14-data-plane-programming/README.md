@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Data Plane Programming (P4, eBPF/XDP)
+
+[← Previous Topic](../13-routing-security/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-transport-layer/README.md)
+
+---
+
 # 06.14 Data Plane Programming (P4, eBPF/XDP)
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 14 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand eBPF/XDP: kernel bypass, networking use cases
 - [ ] Compare P4 vs eBPF vs DPDK trade-offs
 - [ ] Identify use cases: load balancing, telemetry, security, SRv6
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [13 Routing Security](../13-routing-security/README.md) | [Module 06: Routing](../README.md) | — |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.14 Data Plane Programming**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Routing vs Forwarding](../01-routing-vs-forwarding/README.md) | 06.1 | Control plane vs data plane separation |
-| [Router Architecture](../../11-network-devices-and-infrastructure/02-router-architecture/README.md) | 11.2 | ASIC, NPU, SmartNIC, pipeline |
-| [Segment Routing](../12-segment-routing/README.md) | 06.12 | SRv6 SID processing in P4/eBPF |
-| [Advanced Networking](../../16-advanced-networking/03-data-plane-programming/README.md) | 16.3 | P4 deep dive, Tofino, BMv2 |
-| [Advanced Networking](../../16-advanced-networking/04-ebpf-xdp/README.md) | 16.4 | eBPF/XDP deep dive, CO-RE, AF_XDP |
 
 ---
 
@@ -399,8 +387,14 @@ Yes — P4 on SmartNIC/ASIC for line-rate, eBPF on host for last-mile logic; or 
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | P4 programming |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ebpf | eBPF/XDP |
+
+
 <div align="center">
-
-**[⬆ Top](#0614-data-plane-programming-p4-ebpfxdp)** | **[⬅ Prev: Routing Security](../13-routing-security/README.md)** | **[📖 Module Index](../README.md)** | **[🏠 Repository Root](../../README.md)**
-
+**[⬆ Back to Top](#data-plane-programming-p4-ebpfxdp)** | **[📖 Module Index](../README.md)** | **[← Previous](../13-routing-security/README.md)** | **[Next →](../07-transport-layer/README.md)**
 </div>

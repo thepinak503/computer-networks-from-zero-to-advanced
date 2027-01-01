@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> File Transfer Protocols — FTP, SFTP, SCP, rsync
+
+[← Previous Topic](../05-email-protocols/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-remote-access/README.md)
+
+---
+
 # File Transfer Protocols — FTP, SFTP, SCP, rsync
 
 > **Module 08** | **Topic 06** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **File Transfer**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Email Protocols](../05-email-protocols/README.md) | [Module 08: Application Layer](../README.md) | [Remote Access →](../07-remote-access/README.md) |
-
----
-
-## Related Topics
-
-- [Remote Access](../07-remote-access/README.md) — SSH foundation for SFTP/SCP
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — TCP foundations
-- [Module 09: Network Security](../../09-network-security/README.md) — SSH security
-- [Module 11: Network Devices](../../11-network-devices-and-infrastructure/README.md) — Device config transfer
 
 ---
 
@@ -363,10 +354,14 @@ rsync rsync://host/
 - [rsync Algorithm](https://rsync.samba.org/tech_report/) — Tridgell's thesis
 - [rsync Man Page](https://download.samba.org/pub/rsync/rsync.html)
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP for bulk transfer |
+| [Performance (Module 12)](../12-network-performance/README.md) | Performance | Transfer optimization |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Email Protocols](../05-email-protocols/README.md) | [Module 08: Application Layer](../README.md) | [Remote Access →](../07-remote-access/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#file-transfer-protocols-ftp-sftp-scp-rsync)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-email-protocols/README.md)** | **[Next →](../07-remote-access/README.md)**
+</div>

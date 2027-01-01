@@ -1,6 +1,15 @@
-# 03.2 Transmission Media
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Transmission Media
 
-> **"The medium is the message — and the constraint."** — *Marshall McLuhan, adapted for networking*
+[← Previous Topic](../01-signals-analog-vs-digital/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-encoding-schemes/README.md)
+
+---
+
+# 03.2 Transmission Media
+** — *Marshall McLuhan, adapted for networking*
 
 ---
 
@@ -257,17 +266,6 @@ Target: > 10-20 dB margin
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Signals** | [03.1](../01-signals-analog-vs-digital/README.md) | Media constrains signal types and bandwidth |
-| **Encoding Schemes** | [03.3](../03-encoding-schemes/README.md) | Media determines encoding (e.g., PAM4 for high-speed copper) |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | Ethernet standards define media specs per speed |
-| **Data Center Infrastructure** | [Module 11](../11-network-devices-and-infrastructure/README.md) | Cabling, patch panels, structured wiring |
-| **Wireless & Mobile** | [Module 10](../10-wireless-and-mobile-networks/README.md) | RF propagation, antenna theory, spectrum |
-| **DCI / Long Haul** | [Module 14](../14-virtualization-and-cloud-networking/README.md) | Coherent optics, DWDM, submarine cables |
-
 ---
 
 ## 🧪 Hands-On: Link Budget Calculator
@@ -324,5 +322,17 @@ print(f"Viable: {result['viable']}")
 | IEEE 802.3 Clause 80+ | Standard | Ethernet PHY media specs |
 
 ---
+** — *Next: [Encoding Schemes](../03-encoding-schemes/README.md)*
 
-> **"Choose your media wisely — it determines your reach, speed, and budget."** — *Next: [Encoding Schemes](../03-encoding-schemes/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Copper/fiber media |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wireless | Wireless propagation |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Cabling | Structured wiring |
+
+
+<div align="center">
+**[⬆ Back to Top](#transmission-media)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-signals-analog-vs-digital/README.md)** | **[Next →](../03-encoding-schemes/README.md)**
+</div>

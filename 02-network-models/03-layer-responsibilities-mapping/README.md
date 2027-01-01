@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 03. Layer Responsibilities Mapping
+
+[← Previous Topic](../02-tcp-ip-model/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-encapsulation-decapsulation/README.md)
+
+---
+
 # 03. Layer Responsibilities Mapping
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Layer Responsibilities Mapping**  
@@ -185,23 +195,6 @@ Some responsibilities **intentionally** span layers for optimization:
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [OSI Reference Model](../01-osi-reference-model/README.md) | 02 | OSI layer responsibilities detail |
-| [TCP/IP Model](../02-tcp-ip-model/README.md) | 02 | TCP/IP layer responsibilities detail |
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | How responsibilities manifest in headers |
-| [Data Units (PDU/SDU)](../05-data-units/README.md) | 02 | Naming of data at each layer |
-| [Addressing at Each Layer](../06-addressing-at-each-layer/README.md) | 02 | Deep dive on addressing schemes |
-| [Multiplexing/Demultiplexing](../07-multiplexing-demultiplexing/README.md) | 02 | How layers share media |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | L1 responsibilities detail |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | L2 responsibilities detail |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | L3 responsibilities detail |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | L4 responsibilities detail |
-
----
-
 ## 📖 Key References
 
 | Reference | Relevance |
@@ -211,10 +204,14 @@ Some responsibilities **intentionally** span layers for optimization:
 | RFC 3439 | Architectural guidelines, layering principles |
 | ISO/IEC 7498-1 | OSI layer service definitions |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Ecn | Explicit congestion notification |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Pmtud | Path MTU discovery |
 
-| Previous | Next |
-|----------|------|
-| [02. TCP/IP Model](../02-tcp-ip-model/README.md) | [04. Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#03-layer-responsibilities-mapping)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-tcp-ip-model/README.md)** | **[Next →](../04-encapsulation-decapsulation/README.md)**
+</div>

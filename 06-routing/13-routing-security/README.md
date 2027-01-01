@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Routing Security
+
+[← Previous Topic](../12-segment-routing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../14-data-plane-programming/README.md)
+
+---
+
 # 06.13 Routing Security
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 13 of 14 | **Estimated Time**: 45-60 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand BGPsec for path validation
 - [ ] Apply prefix filtering, max-prefix, GTSM
 - [ ] Explain MANRS (Mutually Agreed Norms for Routing Security)
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [12 Segment Routing](../12-segment-routing/README.md) | [Module 06: Routing](../README.md) | [14 Data Plane Programming](../14-data-plane-programming/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.13 Routing Security**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Path Vector (BGP)](../05-path-vector-bgp/README.md) | 06.5 | BGP security fundamentals |
-| [BGP in Practice](../11-bgp-in-practice/README.md) | 06.11 | RPKI configuration, operational practices |
-| [Network Security](../../09-network-security/01-security-principles-threat-models/README.md) | 09.1 | Security principles, threat models |
-| [Modern Internet Architecture](../../15-modern-internet-architecture/05-internet-routing-security/README.md) | 15.5 | RPKI deployment, ROV, ASPA |
-| [Advanced Networking](../../16-advanced-networking/02-advanced-bgp/README.md) | 16 | BGPsec, BMP, FlowSpec |
 
 ---
 
@@ -304,8 +292,17 @@ Sets TTL=255, expects TTL=254. Drops spoofed packets from >1 hop away (TTL would
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Secure Routing | RPKI/BGPsec |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Security | Internet routing security |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Data plane |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router architecture |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+
+
 <div align="center">
-
-**[⬆ Top](#0613-routing-security)** | **[⬅ Prev: Segment Routing](../12-segment-routing/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Data Plane Programming →](../14-data-plane-programming/README.md)**
-
+**[⬆ Back to Top](#routing-security)** | **[📖 Module Index](../README.md)** | **[← Previous](../12-segment-routing/README.md)** | **[Next →](../14-data-plane-programming/README.md)**
 </div>

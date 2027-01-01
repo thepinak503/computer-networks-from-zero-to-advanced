@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Load Balancers
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Load Balancers
+
+[← Previous Topic](../02-router-architecture/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-firewalls-security-appliances/README.md)
 
 ---
 
@@ -408,17 +414,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **TCP/UDP Transport** | [Module 07](../07-transport-layer/README.md) | L4 LB operates on transport headers |
-| **HTTP/1.1, HTTP/2, HTTP/3** | [Module 08](../08-application-layer/03-http-versions/README.md) | L7 LB parses application protocols |
-| **TLS/SSL Termination** | [Module 08](../08-application-layer/04-tls-ssl/README.md) | L7 LB offloads cryptographic operations |
-| **Cloud Load Balancers** | [Module 14](../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | AWS ALB/NLB, GCP Cloud LB, Azure LB |
-| **CDN Architecture** | [Module 15](../15-modern-internet-architecture/03-content-delivery-networks/README.md) | Global load balancing, edge routing |
-| **eBPF/XDP** | [Module 16](../16-advanced-networking/04-ebpf-xdp-networking/README.md) | Kernel-level LB implementation |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -510,28 +505,6 @@ gcloud compute forwarding-rules create my-lb \
 
 ---
 
-## 📖 Further Reading
-
-### Industry Architecture Papers
-- "MAGLEV: A Fast and Reliable Software Network Load Balancer" (Google, NSDI 2017)
-- "Envoy: C++ L7 Proxy for Service Mesh" (Lyft/CNCF)
-- "Katran: High-Performance L4 Load Balancer with XDP" (Facebook)
-- "Consistent Hashing with Bounded Loads" (Google, 2017)
-
-### Open Source Projects
-- [HAProxy](https://www.haproxy.org/) - Mature L4/L7 LB
-- [NGINX](https://nginx.org/) - Web server + LB
-- [Envoy](https://www.envoyproxy.io/) - Cloud-native edge/service proxy
-- [Cilium](https://cilium.io/) - eBPF-based networking/LB
-- [MetalLB](https://metallb.universe.tf/) - Bare metal LB for Kubernetes
-- [Katran](https://github.com/facebookincubator/katran) - XDP L4 LB
-- [Traefik](https://traefik.io/) - Cloud-native application proxy
-
-### Cloud Provider Documentation
-- [AWS Elastic Load Balancing](https://docs.aws.amazon.com/elasticloadbalancing/)
-- [GCP Cloud Load Balancing](https://cloud.google.com/load-balancing/docs)
-- [Azure Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/)
-
 ---
 
 ## 🔄 Navigation
@@ -543,3 +516,16 @@ gcloud compute forwarding-rules create my-lb \
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | L4 load balancing |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http | L7 load balancing |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud LB |
+
+
+<div align="center">
+**[⬆ Back to Top](#load-balancers)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-router-architecture/README.md)** | **[Next →](../04-firewalls-security-appliances/README.md)**
+</div>

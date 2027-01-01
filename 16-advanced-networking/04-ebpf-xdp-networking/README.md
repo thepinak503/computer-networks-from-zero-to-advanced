@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **eBPF/XDP Networking**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> eBPF/XDP Networking
 
-[<< Previous: P4 Data Plane Programming](../03-data-plane-programming-p4/README.md) | [Module 16 Index](../README.md) | [Next: DPDK High Performance >>](../05-dpdk-high-performance/README.md)
+[← Previous Topic](../03-data-plane-programming-p4/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-dpdk-high-performance/README.md)
 
 ---
 
@@ -280,3 +284,16 @@ cd xdp-tutorial && make
 ---
 
 [<< Previous: P4 Data Plane Programming](../03-data-plane-programming-p4/README.md) | [Module 16 Index](../README.md) | [Next: DPDK High Performance >>](../05-dpdk-high-performance/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Nic | XDP/AF_XDP |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cni | Cilium |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP optimization |
+
+
+<div align="center">
+**[⬆ Back to Top](#ebpfxdp-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-data-plane-programming-p4/README.md)** | **[Next →](../05-dpdk-high-performance/README.md)**
+</div>

@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Packet Analysis with Wireshark
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Packet Analysis with Wireshark
+
+[← Previous Topic](../06-troubleshooting-methodologies/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-common-failure-scenarios/README.md)
 
 ---
 
@@ -493,23 +499,15 @@ if __name__ == "__main__":
         time.sleep(60)
 ```
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP analysis |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http | HTTP analysis |
+| [Network Security (Module 09)](../09-network-security/README.md) | Ids | Threat analysis |
 
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Packet-Level Thinking](../00-packet-level-thinking/README.md) | 00 | Foundational packet analysis concepts |
-| [Physical Layer Analysis](../03-physical-layer/03-physical-analysis/README.md) | 03 | Physical layer captures |
-| [Security Analysis](../09-network-security/04-security-analysis/README.md) | 09 | Security-focused packet analysis |
-| [TCP Analysis](../07-transport-layer/03-tcp-analysis/README.md) | 07 | Transport-layer deep dive |
 
----
-
-## Navigation
-
-👈 **Previous:** [Troubleshooting Methodologies](../06-troubleshooting-methodologies/README.md)
-
-👉 **Next:** [Common Failure Scenarios](../08-common-failure-scenarios/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+<div align="center">
+**[⬆ Back to Top](#packet-analysis-with-wireshark)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-troubleshooting-methodologies/README.md)** | **[Next →](../08-common-failure-scenarios/README.md)**
+</div>

@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **02. Queueing Theory**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Queueing Theory
+
+[← Previous Topic](../01-performance-metrics-measurement/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-congestion-control-theory/README.md)
 
 ---
 
@@ -135,19 +141,17 @@ For hard guarantees (VoIP, industrial control):
 4. **AQM + shallow buffers = low latency** (modern approach)
 5. **Per-flow queuing (FQ) prevents** head-of-line blocking
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Congestion | TCP queueing |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Flow | Link queueing |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Int | Queue telemetry |
+| [Routing (Module 06)](../06-routing/README.md) | Te | Congestion-aware TE |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ecn | ECN marking |
 
-- [Module 04: Flow Control & Windowing](../../04-flow-control-windowing/README.md) — Receiver-driven flow control
-- [Module 07: TCP Congestion Control](../../07-tcp-congestion-control/README.md) — TCP's interaction with queues
-- [Module 11: Switch Architecture & Buffer Management](../../11-network-devices-architecture/README.md) — Hardware queue implementation
-- [Module 16: Advanced AQM (CAKE, FQ-CoDel)](../../16-advanced-topics/README.md) — Modern queue management
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [01. Performance Metrics →](./01-performance-metrics-measurement/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [03. Congestion Control Theory →](./03-congestion-control-theory/README.md) |
+<div align="center">
+**[⬆ Back to Top](#queueing-theory)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-performance-metrics-measurement/README.md)** | **[Next →](../03-congestion-control-theory/README.md)**
+</div>

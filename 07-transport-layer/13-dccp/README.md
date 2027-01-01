@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 13: DCCP — Datagram Congestion Control Protocol
+
+[← Previous Topic](../12-sctp/README.md)
+[Module Index](../README.md)
+[Next Topic →](../14-transport-layer-multiplexing/README.md)
+
+---
+
 # Topic 13: DCCP — Datagram Congestion Control Protocol
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 12: SCTP](12-sctp/README.md)
@@ -18,27 +28,6 @@ DCCP (RFC 4340) provides congestion-controlled, unreliable datagram transport. I
 - [ ] Explain handshake: 3-way with feature negotiation
 - [ ] Describe use cases: streaming, gaming, real-time
 - [ ] Compare DCCP vs UDP vs TCP vs QUIC
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [12: SCTP](12-sctp/README.md) | [Module 07](../README.md) | [14: Transport Layer Multiplexing](14-transport-layer-multiplexing/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > DCCP
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | CCID-2 mimics TCP |
-| [QUIC](11-quic-http3/README.md) | 07 | QUIC also has unreliable extension |
-| [RTP/RTCP](../08-application-layer/README.md) | 08 | DCCP as RTP transport |
-| [WebRTC](../08-application-layer/README.md) | 08 | Alternative to SCTP data channels |
 
 ---
 
@@ -394,3 +383,14 @@ ss -d -i state established '( dport = :5000 or sport = :5000 )'
 ---
 
 > **Previous**: [12: SCTP](12-sctp/README.md) | **Next**: [14: Transport Layer Multiplexing](14-transport-layer-multiplexing/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Streaming | Datagram congestion control |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-13-dccp-datagram-congestion-control-protocol)** | **[📖 Module Index](../README.md)** | **[← Previous](../12-sctp/README.md)** | **[Next →](../14-transport-layer-multiplexing/README.md)**
+</div>

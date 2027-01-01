@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> PAN / LAN / MAN / WAN
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-client-server-vs-peer-to-peer/README.md)
+
+---
+
 # 01.1 PAN / LAN / MAN / WAN
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 1 of 8 | **Estimated Time:** 45 min
@@ -12,27 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Identify typical technologies, ownership models, and use cases for each
 - [ ] Explain how network scope affects design decisions (latency, bandwidth, cost)
 - [ ] Classify a given network scenario into the correct category
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| — | [Module 01: Network Types & Architectures](../README.md) | [02. Client-Server vs Peer-to-Peer](../02-client-server-vs-peer-to-peer/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.1 PAN / LAN / MAN / WAN**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [03 Physical Layer](../03-physical-layer/README.md) | Transmission Media | Physical media choices per scope (copper, fiber, wireless) |
-| [04 Data Link Layer](../04-data-link-layer/README.md) | Ethernet / Wi-Fi | LAN/WLAN data link technologies |
-| [11 Network Devices](../11-network-devices-and-infrastructure/README.md) | Switch/Router Architecture | Devices that interconnect scopes |
-| [15 Modern Internet Architecture](../15-modern-internet-architecture/README.md) | Autonomous Systems | WAN as interconnected ASes |
 
 ---
 
@@ -269,8 +258,17 @@ Speed of light in fiber ≈ 200,000 km/s → **5 µs/km** one-way
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Wireless Physical | Bluetooth, Zigbee PHY |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Ethernet IEEE 802.3 |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wifi | Wi-Fi 802.11 |
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | Inter-AS routing |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Autonomous Systems | AS peering |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#011-pan--lan--man--wan)** | **[📖 Module Index](../README.md)** | **[➡ Next Topic: Client-Server vs Peer-to-Peer →](../02-client-server-vs-peer-to-peer/README.md)**
-
+**[⬆ Back to Top](#pan-lan-man-wan)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-client-server-vs-peer-to-peer/README.md)**
 </div>

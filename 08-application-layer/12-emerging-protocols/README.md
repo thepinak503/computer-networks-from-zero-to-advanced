@@ -1,26 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Emerging Protocols — gRPC, GraphQL, MQTT, CoAP
+
+[← Previous Topic](../11-streaming-realtime/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-network-security/README.md)
+
+---
+
 # Emerging Protocols — gRPC, GraphQL, MQTT, CoAP
 
 > **Module 08** | **Topic 12** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Emerging Protocols**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Streaming & Real-Time](../11-streaming-realtime/README.md) | [Module 08: Application Layer](../README.md) | — |
-
----
-
-## Related Topics
-
-- [HTTP Versions](../03-http-versions/README.md) — HTTP/2, HTTP/3 foundations
-- [TLS/SSL](../04-tls-ssl/README.md) — Transport security
-- [Network Management](../09-network-management/README.md) — gNMI, NETCONF
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — Service mesh, APIs
-- [Module 16: Advanced Networking](../../16-advanced-networking/README.md) — gRPC, gNMI, P4Runtime
 
 ---
 
@@ -589,10 +579,14 @@ spec:
 - [Envoy gRPC](https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/grpc_json_transcoder_filter)
 - [Istio Traffic Management](https://istio.io/latest/docs/tasks/traffic-management/)
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | gRPC over HTTP/2 |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Iot | MQTT/CoAP for IoT |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Streaming & Real-Time](../11-streaming-realtime/README.md) | [Module 08: Application Layer](../README.md) | — |
+
+<div align="center">
+**[⬆ Back to Top](#emerging-protocols-grpc-graphql-mqtt-coap)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-streaming-realtime/README.md)** | **[Next →](../09-network-security/README.md)**
+</div>

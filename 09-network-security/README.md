@@ -119,29 +119,6 @@ By the end of this module, you will be able to:
 
 ---
 
-## 🔗 Cross-Reference Navigation
-
-This module connects heavily with other modules:
-
-### Prerequisites (Foundation)
-| Module | Connection |
-|--------|------------|
-| [05: Network Layer & IP](../05-network-layer/README.md) | IPsec, IP addressing, routing, fragmentation |
-| [06: Routing](../06-routing/README.md) | BGP, RPKI, BGPsec, route leaks, hijacks |
-| [07: Transport Layer](../07-transport-layer/README.md) | TLS/DTLS, QUIC, TCP security, ports |
-| [08: Application Layer](../08-application-layer/README.md) | TLS 1.3, HTTPS, DNSSEC, SSH, certificates |
-
-### Dependent Modules (Applied Security)
-| Module | Connection |
-|--------|------------|
-| [10: Wireless & Mobile](../10-wireless-and-mobile-networks/README.md) | 802.1X over Wi-Fi (WPA3-Enterprise), 5G AKA |
-| [11: Network Devices](../11-network-devices-and-infrastructure/README.md) | Firewall appliances, load balancers, smart NICs |
-| [12: Network Performance](../12-network-performance/README.md) | DDoS impact, congestion, AQM, queue management |
-| [13: Network Management](../13-network-management-and-troubleshooting/README.md) | Monitoring, telemetry, config compliance |
-| [14: Virtualization & Cloud](../14-virtualization-and-cloud-networking/README.md) | VXLAN/EVPN, micro-segmentation, cloud security groups, ZTNA |
-| [15: Modern Internet](../15-modern-internet-architecture/README.md) | RPKI deployment, CDN DDoS, ECH, MASQUE, SCION |
-| [16: Advanced Networking](../16-advanced-networking/README.md) | eBPF/XDP, P4, DPDK for security data plane |
-| [17: Emerging Networking](../17-emerging-networking/README.md) | Quantum networking, AI/ML for security, 6G |
 
 ---
 
@@ -185,6 +162,29 @@ This module connects heavily with other modules:
 - [ ] Peer review completed
 
 ---
+
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Security Principles & Threat Models | [Module 05](../05-network-layer/README.md), [Module 07](../07-transport-layer/README.md), [Module 08](../08-application-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md) | IPsec, TLS, DNSSEC, WPA3 foundations |
+| Cryptography Foundations | [Module 07](../07-transport-layer/README.md#0735-quic), [Module 08](../08-application-layer/README.md#083-tls-transport-layer-security), [Module 14](../14-virtualization-and-cloud-networking/README.md#145-service-mesh) | QUIC crypto → TLS 1.3 → Service mesh mTLS |
+| Network Access Control (802.1X) | [Module 10](../10-wireless-and-mobile-networks/README.md#103-wi-fi-security-wepwpawpa2wpa3), [Module 11](../11-network-devices-and-infrastructure/README.md#113-firewalls--security-appliances) | Wi-Fi 802.1X → NGFW/NAC appliances |
+| Firewall Technologies | [Module 11](../11-network-devices-and-infrastructure/README.md#113-firewalls--security-appliances), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | NGFW appliances → eBPF/XDP firewalls |
+| IDS/IPS | [Module 12](../12-network-performance/README.md#127-measurement-methodologies), [Module 13](../13-network-management-and-troubleshooting/README.md#138-packet-capture--analysis) | Performance measurement → Packet capture analysis |
+| VPNs (IPsec, WireGuard) | [Module 05](../05-network-layer/README.md#0515-ipsec-ah-esp-ike), [Module 07](../07-transport-layer/README.md#0735-quic), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | IPsec → QUIC/DTLS → eBPF VPN |
+| Zero Trust Architecture | [Module 08](../08-application-layer/README.md#084-modern-api-patterns), [Module 14](../14-virtualization-and-cloud-networking/README.md#145-service-mesh), [Module 11](../11-network-devices-and-infrastructure/README.md#113-firewalls--security-appliances) | API patterns → Service mesh → NGFW |
+| DDoS Mitigation | [Module 12](../12-network-performance/README.md#128-capacity-planning), [Module 15](../15-modern-internet-architecture/README.md#151-cdn-architecture) | Capacity planning → CDN DDoS protection |
+| Secure Routing (RPKI, BGPsec) | [Module 06](../06-routing/README.md#0620-bgp), [Module 15](../15-modern-internet-architecture/README.md#153-bgp-in-the-global-internet) | BGP deep dive → Internet BGP security |
+| Network Segmentation | [Module 04](../04-data-link-layer/README.md#0435-vlan-fundamentals), [Module 14](../14-virtualization-and-cloud-networking/README.md#142-vxlan-data-plane--control-plane), [Module 11](../11-network-devices-and-infrastructure/README.md#119-data-center-fabric-design) | VLANs → VXLAN/EVPN → DC fabric |
+| Threat Intelligence | [Module 13](../13-network-management-and-troubleshooting/README.md#135-network-automation), [Module 16](../16-advanced-networking/README.md#09-intent-based-networking) | Network automation → Intent-based security |
+| Security Monitoring & SIEM | [Module 12](../12-network-performance/README.md#127-measurement-methodologies), [Module 13](../13-network-management-and-troubleshooting/README.md#132-monitoring-stack-architecture) | Performance measurement → Monitoring stack |
+| Incident Response | [Module 13](../13-network-management-and-troubleshooting/README.md#139-incident-response--runbooks), [Module 14](../14-virtualization-and-cloud-networking/README.md#143-kubernetes-networking-cni) | Runbooks → K8s incident response |
+| Compliance & Standards | [Module 08](../08-application-layer/README.md#085-email-protocols), [Module 15](../15-modern-internet-architecture/README.md#157-modern-internet-challenges) | Email security → Internet challenges |
+
+---
+
+
 
 ## 🧭 Navigation
 

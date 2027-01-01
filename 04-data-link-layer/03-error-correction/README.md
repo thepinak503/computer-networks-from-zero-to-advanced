@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 03. Error Correction (FEC)
+
+[← Previous Topic](../02-error-detection-crc/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-flow-control/README.md)
+
+---
+
 # 03. Error Correction (FEC)
 
 > **Can we fix errors without retransmission?**
@@ -303,16 +313,6 @@ print("All Hamming(7,4) single-error corrections passed!")
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| *Error Control Coding* (Lin & Costello) | Textbook (classic) |
-| *Modern Coding Theory* (Richardson & Urbanke) | LDPC bible |
-| [Arikan, "Channel Polarization" (2009)](https://arxiv.org/abs/0807.3917) | Polar codes paper |
-| [Gallager, "Low-Density Parity-Check Codes" (1962)](https://dspace.mit.edu/handle/1721.1/5698) | LDPC origin |
-| [802.3 Clause 74 (LDPC), 91 (RS-FEC)](https://standards.ieee.org/ieee/802.3/) | Ethernet FEC standards |
-
 ---
 
 ## ✅ Self-Check
@@ -328,3 +328,15 @@ print("All Hamming(7,4) single-error corrections passed!")
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [02. Error Detection & CRC](../02-error-detection-crc/README.md) | [Module 04: Data Link Layer](../README.md) | [04. Flow Control](../04-flow-control/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Reliability | TCP retransmission |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Fec | Wireless FEC |
+
+
+<div align="center">
+**[⬆ Back to Top](#03-error-correction-fec)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-error-detection-crc/README.md)** | **[Next →](../04-flow-control/README.md)**
+</div>

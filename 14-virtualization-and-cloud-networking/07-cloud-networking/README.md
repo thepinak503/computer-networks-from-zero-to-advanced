@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Cloud Networking
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Cloud Networking (AWS, GCP, Azure)
 
-# Cloud Networking (AWS, GCP, Azure)
-
-Cloud networking provides **virtual private networks** (VPC/VNet) with software-defined subnets, routing, gateways, and connectivity options — all managed via API.
+[← Previous Topic](../06-service-mesh/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-multi-cloud-hybrid/README.md)
 
 ---
 
@@ -232,17 +234,6 @@ graph LR
 
 ---
 
-## Related Topics
-
-- [Module 05: VPC/IP](../05-network-layer/README.md) — IP addressing, CIDR, NAT fundamentals
-- [Module 06: Cloud Routing](../06-routing/11-bgp-in-practice/README.md) — BGP for Direct Connect/Interconnect/ExpressRoute
-- [Module 11: Cloud Devices](../11-network-devices-and-infrastructure/README.md) — Cloud load balancers, firewalls
-- [Module 15: Internet Architecture](../15-modern-internet-architecture/README.md) — Peering, CDN, DNS at scale
-- [Multi-Cloud & Hybrid](08-multi-cloud-hybrid/README.md) — Interconnect, VPN, Cloud WAN
-- [Serverless & Edge Networking](09-serverless-edge-networking/README.md) — Lambda@Edge, Cloudflare Workers
-
----
-
 ## Quick Reference: Creating a Basic VPC/VNet
 
 ### AWS (CLI)
@@ -274,4 +265,17 @@ az network vnet subnet update --vnet-name my-vnet --resource-group my-rg --name 
 
 ---
 
-**Previous:** [Service Mesh](06-service-mesh/README.md) | **Next:** [Multi-Cloud & Hybrid](08-multi-cloud-hybrid/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Nat | Cloud NAT |
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | Cloud BGP |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdn | Cloud CDN |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Resilience | Multi-cloud resilience |
+| [Network Security (Module 09)](../09-network-security/README.md) | Segmentation | Cross-cloud segmentation |
+
+
+<div align="center">
+**[⬆ Back to Top](#cloud-networking-aws-gcp-azure)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-service-mesh/README.md)** | **[Next →](../08-multi-cloud-hybrid/README.md)**
+</div>

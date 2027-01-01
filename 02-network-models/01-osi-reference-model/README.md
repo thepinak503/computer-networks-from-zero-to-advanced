@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 01. OSI Reference Model (ISO/IEC 7498-1)
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-tcp-ip-model/README.md)
+
+---
+
 # 01. OSI Reference Model (ISO/IEC 7498-1)
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **OSI Reference Model**
@@ -264,20 +274,6 @@ graph TB
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP/IP Model](../02-tcp-ip-model/README.md) | 02 | Alternative layering model — descriptive vs prescriptive |
-| [Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) | 02 | Detailed comparison of each layer's duties |
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | How OSI layers add headers in practice |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | **Deep dive on OSI Layer 1** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **Deep dive on OSI Layer 2** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **Deep dive on OSI Layer 3** |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **Deep dive on OSI Layer 4** |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -287,10 +283,16 @@ graph TB
 | RFC 1123 | [Updated Requirements](https://www.rfc-editor.org/rfc/rfc1123) |
 | ITU-T X.200 | [OSI Reference Model (ITU)](https://www.itu.int/rec/T-REC-X.200) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Physical | Physical layer details |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Data Link | Framing, MAC |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Network | IP addressing |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Transport | TCP/UDP |
 
-| Previous | Next |
-|----------|------|
-| [Module 02 Overview](../README.md) | [02. TCP/IP Model](../02-tcp-ip-model/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#01-osi-reference-model-isoiec-7498-1)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-tcp-ip-model/README.md)**
+</div>

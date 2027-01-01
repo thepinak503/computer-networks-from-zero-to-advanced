@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > NAT & PAT
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> NAT & PAT (Network Address Translation / Port Address Translation)
 
-# NAT & PAT (Network Address Translation / Port Address Translation)
-
-**NAT** translates IP addresses between private and public address spaces. **PAT (NAPT)** extends this by translating ports, enabling many-to-one mapping.
+[← Previous Topic](../12-dhcpv4-dhcpv6/README.md)
+[Module Index](../README.md)
+[Next Topic →](../14-ipv6-transition-mechanisms/README.md)
 
 ---
 
@@ -201,15 +203,15 @@ Internal:  fd00:1::/64  →  External: 2001:db8:1::/64
 
 ---
 
-## Related Topics
+## 🔗 Related Concepts
 
-- [IPv4 Addressing](02-ipv4-addressing/README.md) — Private ranges (RFC 1918)
-- [IPv6 Addressing](09-ipv6-addressing/README.md) — ULA, NPTv6, NAT64
-- [Module 07: Transport](../07-transport-layer/README.md) — TCP/UDP port behavior
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — Cloud NAT, VPC egress, CGNAT
-- [Module 15: Internet Architecture](../15-modern-internet-architecture/README.md) — Middlebox impact
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — NAT table inspection, packet captures
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | NAT traversal |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud NAT |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Mobile | Mobile IP |
 
----
 
-**Previous:** [DHCPv4 & DHCPv6](12-dhcpv4-dhcpv6/README.md) | **Next:** [IPv6 Transition Mechanisms](14-ipv6-transition-mechanisms/README.md)
+<div align="center">
+**[⬆ Back to Top](#nat-pat-network-address-translation-port-address-translation)** | **[📖 Module Index](../README.md)** | **[← Previous](../12-dhcpv4-dhcpv6/README.md)** | **[Next →](../14-ipv6-transition-mechanisms/README.md)**
+</div>

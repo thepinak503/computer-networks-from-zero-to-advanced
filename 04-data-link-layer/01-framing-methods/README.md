@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 01. Framing Methods
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-error-detection-crc/README.md)
+
+---
+
 # 01. Framing Methods
 
 > **How does a receiver know where one frame ends and the next begins?**
@@ -292,15 +302,6 @@ print(f"Stuffed:   {stuffed.hex()}")
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [RFC 1662 - PPP in HDLC Framing](https://www.rfc-editor.org/rfc/rfc1662) | Standard |
-| [ISO 3309 / HDLC](https://www.iso.org/standard/3309.html) | Standard |
-| *Computer Networks* (Tanenbaum) §3.2 | Textbook |
-| [CAN Bit Stuffing Explained](https://www.can-cia.org/can-knowledge/can/can-bit-stuffing/) | Article |
-
 ---
 
 ## ✅ Self-Check
@@ -316,3 +317,15 @@ print(f"Stuffed:   {stuffed.hex()}")
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | — | [Module 04: Data Link Layer](../README.md) | [02. Error Detection & CRC](../02-error-detection-crc/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Encoding | Line coding |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Fragmentation | MTU vs frame size |
+
+
+<div align="center">
+**[⬆ Back to Top](#01-framing-methods)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-error-detection-crc/README.md)**
+</div>

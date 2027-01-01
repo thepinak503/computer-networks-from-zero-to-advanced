@@ -89,8 +89,8 @@ We think like a **university professor**, **networking engineer**, **protocol de
 │  ├── Progress Tracker → Check off topics as you complete them       │
 │  └── Reference Links → Glossary, References, Roadmap, Diagrams      │
 └─────────────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
+                               │
+                               ▼
 ┌─────────────────────────────────────────────────────────────────────┐
 │  MODULE README (e.g., 05-network-layer/README.md)                   │
 │  ├── Module Overview & Learning Objectives                          │
@@ -99,8 +99,8 @@ We think like a **university professor**, **networking engineer**, **protocol de
 │  ├── Cross-References (related concepts in other modules)           │
 │  └── Next Steps (what to study after this module)                   │
 └─────────────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
+                               │
+                               ▼
 ┌─────────────────────────────────────────────────────────────────────┐
 │  TOPIC README (e.g., 05-network-layer/ipv4/README.md)               │
 │  ├── Breadcrumb: Homepage → Module 05 → IPv4                       │
@@ -133,7 +133,7 @@ Track your learning journey by checking off completed topics. **Tip**: Open [ROA
   - [ ] What is Communication?
   - [ ] What is a Computer Network?
   - [ ] Why Do Networks Exist?
-  - [ ] Basic Network Terminology
+  - [ ] Basic Terminology
   - [ ] Network Classification
 - [ ] **Module 01** — [Network Types & Architectures](01-network-types-and-architectures/README.md)
   - [ ] LAN, WAN, MAN, PAN, CAN

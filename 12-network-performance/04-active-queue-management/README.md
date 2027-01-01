@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **04. Active Queue Management (AQM)**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Active Queue Management
+
+[← Previous Topic](../03-congestion-control-theory/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-explicit-congestion-notification/README.md)
 
 ---
 
@@ -180,19 +186,6 @@ graph LR
 - **L4S (Low Latency Low Loss Scalable)**: ECN + scalable CC (Prague, BBRv3)
 - **Dual-queue**: L4S traffic separate from Classic
 
----
-
-## Related Topics
-
-- [Module 07: TCP Response to AQM](../../07-tcp-congestion-control/README.md) — TCP reaction to marks/drops
-- [Module 11: Switch Buffer Architecture](../../11-network-devices-architecture/README.md) — Hardware queue implementation
-- [Module 16: Advanced AQM (CAKE, FQ-CoDel, L4S)](../../16-advanced-topics/README.md) — Deep dive
-- [05. Explicit Congestion Notification](./05-explicit-congestion-notification/README.md) — ECN marking instead of dropping
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [03. Congestion Control Theory →](./03-congestion-control-theory/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [05. Explicit Congestion Notification →](./05-explicit-congestion-notification/README.md) |
+<div align="center">
+**[⬆ Back to Top](#active-queue-management)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-congestion-control-theory/README.md)** | **[Next →](../05-explicit-congestion-notification/README.md)**
+</div>

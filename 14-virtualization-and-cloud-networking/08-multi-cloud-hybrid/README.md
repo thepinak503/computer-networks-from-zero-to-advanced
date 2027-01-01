@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Multi-Cloud & Hybrid Networking
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Multi-Cloud & Hybrid Networking
 
-# Multi-Cloud & Hybrid Networking
-
-**Multi-cloud** = using multiple cloud providers (AWS, GCP, Azure). **Hybrid** = connecting on-premises data centers with cloud. Both require **secure, reliable, scalable connectivity** with consistent policy and observability.
+[← Previous Topic](../07-cloud-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-serverless-edge-networking/README.md)
 
 ---
 
@@ -217,17 +219,6 @@ graph LR
 
 ---
 
-## Related Topics
-
-- [Module 06: BGP](../06-routing/11-bgp-in-practice/README.md) — BGP for cloud interconnect
-- [Module 15: Peering](../15-modern-internet-architecture/02-autonomous-systems-peering/README.md) — IXP, peering strategies
-- [Module 16: Intent-Based Networking](../16-advanced-networking/09-intent-based-networking/README.md) — Automation across clouds
-- [Cloud Networking](07-cloud-networking/README.md) — VPC/VNet fundamentals
-- [Serverless & Edge](09-serverless-edge-networking/README.md) — Edge connectivity
-- [DCI](10-data-center-interconnect/README.md) — Physical interconnect
-
----
-
 ## Decision Matrix: Choosing Connectivity
 
 | Requirement | Recommended |
@@ -241,4 +232,17 @@ graph LR
 
 ---
 
-**Previous:** [Cloud Networking](07-cloud-networking/README.md) | **Next:** [Serverless & Edge Networking](09-serverless-edge-networking/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Nat | Cloud NAT |
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | Cloud BGP |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdn | Cloud CDN |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Resilience | Multi-cloud resilience |
+| [Network Security (Module 09)](../09-network-security/README.md) | Segmentation | Cross-cloud segmentation |
+
+
+<div align="center">
+**[⬆ Back to Top](#multi-cloud-hybrid-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-cloud-networking/README.md)** | **[Next →](../09-serverless-edge-networking/README.md)**
+</div>

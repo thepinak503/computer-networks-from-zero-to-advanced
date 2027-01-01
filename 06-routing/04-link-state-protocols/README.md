@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Link State Protocols (OSPF, IS-IS)
+
+[← Previous Topic](../03-distance-vector-protocols/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-path-vector-bgp/README.md)
+
+---
+
 # 06.4 Link State Protocols (OSPF, IS-IS)
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 04 of 14 | **Estimated Time**: 90-120 min
@@ -16,32 +26,10 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [03 Distance Vector Protocols](../03-distance-vector-protocols/README.md) | [Module 06: Routing](../README.md) | [05 Path Vector (BGP)](../05-path-vector-bgp/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.4 Link State Protocols**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Layer & IP](../../05-network-layer/01-network-layer-functions/README.md) | 05 | Prerequisite: IP addressing, subnetting |
-| [Segment Routing](../12-segment-routing/README.md) | 06.12 | SR builds on IS-IS/OSPF extensions |
-| [Cloud Networking](../../14-virtualization-and-cloud-networking/02-vxlan-evpn/README.md) | 14.2 | OSPF/IS-IS as underlay for EVPN |
-| [Advanced Networking](../../16-advanced-networking/02-segment-routing/README.md) | 16.2 | SR-MPLS/SRv6 deep dive |
-
----
-
 ## 🔑 Key Concepts
 
 ### Link State Principle
-
-> **"Map the entire network"** — Each router:
+** — Each router:
 > - Builds **complete topology map** (LSDB)
 > - Runs **Dijkstra SPF** independently
 > - Computes **shortest path tree** rooted at self
@@ -387,8 +375,14 @@ Native TLV extensibility (no opaque LSA complexity), easier to add SR sub-TLVs (
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Distance Vector | Comparison |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Ospf | OSPF in practice |
+
+
 <div align="center">
-
-**[⬆ Top](#064-link-state-protocols-ospf-isis)** | **[⬅ Prev: Distance Vector Protocols](../03-distance-vector-protocols/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Path Vector (BGP) →](../05-path-vector-bgp/README.md)**
-
+**[⬆ Back to Top](#link-state-protocols-ospf-is-is)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-distance-vector-protocols/README.md)** | **[Next →](../05-path-vector-bgp/README.md)**
 </div>

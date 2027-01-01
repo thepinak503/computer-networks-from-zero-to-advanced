@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Common Failure Scenarios
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Common Failure Scenarios
+
+[← Previous Topic](../07-packet-analysis-wireshark/README.md)
+[Module Index](../README.md)
+[Next Topic →](../14-virtualization-and-cloud-networking/README.md)
 
 ---
 
@@ -398,26 +404,6 @@ openssl verify -CAfile ca-bundle.crt cert.pem
 
 ---
 
-## Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [STP Flapping](../04-data-link-layer/04-stp/README.md) | 04 | Detailed STP failure analysis |
-| [MTU/Asymmetric Routing](../05-network-layer/05-mtu-fragmentation/README.md) | 05 | MTU and asymmetric routing deep dive |
-| [Route Blackholes](../06-routing/04-route-blackholes/README.md) | 06 | Routing failure analysis |
-| [DNS Issues](../08-network-management-protocols/04-dns/README.md) | 08 | DNS troubleshooting |
-| [Packet Analysis](../07-packet-analysis-wireshark/README.md) | 13 | Using captures to diagnose these scenarios |
-
----
-
-## Navigation
-
-👈 **Previous:** [Packet Analysis with Wireshark](../07-packet-analysis-wireshark/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
-
----
-
 ## Module 13 Complete!
 
 You have completed all 8 topics in Module 13:
@@ -432,3 +418,16 @@ You have completed all 8 topics in Module 13:
 8. ✅ [Common Failure Scenarios](../08-common-failure-scenarios/README.md)
 
 **Next Module:** [Module 14: Cloud Networking](../../14-virtualization-and-cloud-networking/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Convergence | Routing failures |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Stp | L2 loops |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Fragmentation | MTU blackholes |
+
+
+<div align="center">
+**[⬆ Back to Top](#common-failure-scenarios)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-packet-analysis-wireshark/README.md)** | **[Next →](../14-virtualization-and-cloud-networking/README.md)**
+</div>

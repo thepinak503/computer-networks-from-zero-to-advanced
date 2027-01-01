@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> BGP in Practice
+
+[← Previous Topic](../10-traffic-engineering/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-segment-routing/README.md)
+
+---
+
 # 06.11 BGP in Practice
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 11 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Configure BGP route filtering and manipulation
 - [ ] Explain RPKI/ROA for origin validation
 - [ ] Troubleshoot common BGP issues
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [10 Traffic Engineering](../10-traffic-engineering/README.md) | [Module 06: Routing](../README.md) | [12 Segment Routing](../12-segment-routing/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.11 BGP in Practice**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Path Vector (BGP)](../05-path-vector-bgp/README.md) | 06.5 | BGP fundamentals, attributes, decision process |
-| [Interior vs Exterior Gateway Protocols](../06-interior-vs-exterior-gateway-protocols/README.md) | 06.6 | AS numbers, IGP/EGP interaction |
-| [Routing Security](../13-routing-security/README.md) | 06.13 | RPKI, BGPsec, MANRS deep dive |
-| [Modern Internet Architecture](../../15-modern-internet-architecture/02-autonomous-systems-peering/README.md) | 15.2 | Tier 1/2/3, IXPs, peering economics |
-| [Advanced BGP](../../16-advanced-networking/02-advanced-bgp/README.md) | 16 | BGPsec, BMP, FlowSpec, EVPN |
 
 ---
 
@@ -352,8 +340,16 @@ BGP Monitoring Protocol — streams BGP updates to collector for real-time visib
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Peering | AS peering |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Security | RPKI |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | BGP on routers |
+| [Network Security (Module 09)](../09-network-security/README.md) | Secure Routing | RPKI deployment |
+
+
 <div align="center">
-
-**[⬆ Top](#0611-bgp-in-practice)** | **[⬅ Prev: Traffic Engineering](../10-traffic-engineering/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Segment Routing →](../12-segment-routing/README.md)**
-
+**[⬆ Back to Top](#bgp-in-practice)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-traffic-engineering/README.md)** | **[Next →](../12-segment-routing/README.md)**
 </div>

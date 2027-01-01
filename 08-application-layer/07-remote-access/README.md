@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Remote Access — SSH, Telnet, RDP, VNC
+
+[← Previous Topic](../06-file-transfer/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-network-time/README.md)
+
+---
+
 # Remote Access — SSH, Telnet, RDP, VNC
 
 > **Module 08** | **Topic 07** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Remote Access**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← File Transfer](../06-file-transfer/README.md) | [Module 08: Application Layer](../README.md) | [Network Time →](../08-network-time/README.md) |
-
----
-
-## Related Topics
-
-- [File Transfer](../06-file-transfer/README.md) — SFTP/SCP over SSH
-- [TLS/SSL](../04-tls-ssl/README.md) — Certificate-based auth
-- [Module 09: Network Security](../../09-network-security/README.md) — Hardening, VPNs
-- [Module 11: Network Devices](../../11-network-devices-and-infrastructure/README.md) — Device management
 
 ---
 
@@ -488,10 +479,14 @@ graph TB
 - [Mozilla SSH Guidelines](https://infosec.mozilla.org/guidelines/openssh)
 - [Teleport](https://goteleport.com/) — Modern SSH access plane
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Vpns | VPN access |
+| [Network Security (Module 09)](../09-network-security/README.md) | Zero Trust | Zero trust access |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← File Transfer](../06-file-transfer/README.md) | [Module 08: Application Layer](../README.md) | [Network Time →](../08-network-time/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#remote-access-ssh-telnet-rdp-vnc)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-file-transfer/README.md)** | **[Next →](../08-network-time/README.md)**
+</div>

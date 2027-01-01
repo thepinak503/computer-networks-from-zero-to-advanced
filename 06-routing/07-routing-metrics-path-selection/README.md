@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Routing Metrics & Path Selection
+
+[← Previous Topic](../06-interior-vs-exterior-gateway-protocols/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-route-redistribution-filtering/README.md)
+
+---
+
 # 06.7 Routing Metrics & Path Selection
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 07 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand ECMP (Equal-Cost Multi-Path) and unequal-cost load balancing
 - [ ] Configure metric manipulation for traffic engineering
 - [ ] Troubleshoot suboptimal path selection
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [06 Interior vs Exterior Gateway Protocols](../06-interior-vs-exterior-gateway-protocols/README.md) | [Module 06: Routing](../README.md) | [08 Route Redistribution & Filtering](../08-route-redistribution-filtering/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.7 Routing Metrics & Path Selection**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Distance Vector Protocols](../03-distance-vector-protocols/README.md) | 06.3 | RIP hop count, EIGRP composite metric |
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | OSPF cost, IS-IS metric |
-| [Path Vector (BGP)](../05-path-vector-bgp/README.md) | 06.5 | BGP attributes (LOCAL_PREF, MED) |
-| [Traffic Engineering](../10-traffic-engineering/README.md) | 06.10 | RSVP-TE, SR-TE, metric manipulation |
-| [Advanced Networking](../../16-advanced-networking/01-mpls/README.md) | 16.1 | MPLS-TE, CBTS |
 
 ---
 
@@ -315,8 +303,17 @@ Max path metric 1023; max link metric 63. Large networks exceed this → must us
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Data plane |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router architecture |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+| [Performance (Module 12)](../12-network-performance/README.md) | Queueing | Delay metrics |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Te | Traffic engineering |
+
+
 <div align="center">
-
-**[⬆ Top](#067-routing-metrics--path-selection)** | **[⬅ Prev: Interior vs Exterior Gateway Protocols](../06-interior-vs-exterior-gateway-protocols/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Route Redistribution & Filtering →](../08-route-redistribution-filtering/README.md)**
-
+**[⬆ Back to Top](#routing-metrics-path-selection)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-interior-vs-exterior-gateway-protocols/README.md)** | **[Next →](../08-route-redistribution-filtering/README.md)**
 </div>

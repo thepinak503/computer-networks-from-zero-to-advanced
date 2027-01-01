@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 02. TCP/IP Model (DoD Model / Internet Model)
+
+[← Previous Topic](../01-osi-reference-model/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-layer-responsibilities-mapping/README.md)
+
+---
+
 # 02. TCP/IP Model (DoD Model / Internet Model)
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **TCP/IP Model**  
@@ -86,8 +96,7 @@ graph LR
 | **Protocol binding** | Standards-first, then implement | Implement-first, standardize what works |
 | **Layer boundaries** | Strict, well-defined | Pragmatic, sometimes blurry |
 | **Primary use case** | Design, teaching, procurement, architecture | Implementation, debugging, operations |
-
-> **"OSI is a beautiful theory. TCP/IP is a working reality. You need both."**
+**
 
 ---
 
@@ -254,20 +263,6 @@ graph TB
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [OSI Reference Model](../01-osi-reference-model/README.md) | 02 | Theoretical counterpart — 7 layers vs 4/5 |
-| [Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) | 02 | Side-by-side duty comparison |
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | How TCP/IP layers encapsulate in practice |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **Deep dive on TCP/IP Layer 3 (Internet)** |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **Deep dive on TCP/IP Layer 4** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **Deep dive on TCP/IP Layer 2 (Network Access)** |
-| [Application Layer Protocols](../../08-application-layer/README.md) | 08 | **Deep dive on TCP/IP Layer 5** |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -279,10 +274,15 @@ graph TB
 | RFC 871 | [TCP/IP Protocol Suite (1982)](https://www.rfc-editor.org/rfc/rfc871) |
 | Clark 1988 | [Design Philosophy of DARPA Internet](https://www.cs.princeton.edu/courses/archive/spr05/cos561/papers/clark88design.pdf) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ip | IPv4/IPv6 |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP segments |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Http | Application protocols |
 
-| Previous | Next |
-|----------|------|
-| [01. OSI Reference Model](../01-osi-reference-model/README.md) | [03. Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#02-tcpip-model-dod-model-internet-model)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-osi-reference-model/README.md)** | **[Next →](../03-layer-responsibilities-mapping/README.md)**
+</div>

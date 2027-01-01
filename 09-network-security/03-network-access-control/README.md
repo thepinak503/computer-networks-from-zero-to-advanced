@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 03. Network Access Control (NAC) — 802.1X, EAP, RADIUS
+
+[← Previous Topic](../02-cryptography-foundations/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-firewall-technologies/README.md)
+
+---
+
 # 03. Network Access Control (NAC) — 802.1X, EAP, RADIUS
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Network Access Control**
@@ -233,20 +243,6 @@ sequenceDiagram
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Cryptography Foundations](../02-cryptography-foundations/README.md) | 09 | **Previous topic** — EAP-TLS uses certificates/PKI |
-| [Zero Trust Architecture](../07-zero-trust-architecture/README.md) | 09 | NAC as network-layer enforcement point |
-| [Wi-Fi Security](../../10-wireless-and-mobile-networks/03-wi-fi-security/README.md) | 10 | 802.1X over Wi-Fi (WPA2/3-Enterprise) |
-| [Cloud IAM](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Cloud identity providers as RADIUS backend |
-| [VPNs](../06-vpns/README.md) | 09 | 802.1X for VPN client auth (EAP) |
-| [Device Profiling](../../11-network-devices-and-infrastructure/README.md) | 11 | MAB + profiling for headless devices |
-| [RADIUS/DIAMETER](../../08-application-layer/README.md) | 08 | AAA protocol details |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -259,10 +255,15 @@ sequenceDiagram
 | RFC 5931 | [EAP-PWD](https://www.rfc-editor.org/rfc/rfc5931) |
 | NIST SP 800-114 | [Enterprise Wireless Security](https://csrc.nist.gov/publications/detail/sp/800-114/final) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Directory | LDAP/AD |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Mac | 802.1X |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud IAM |
 
-| Previous | Next |
-|----------|------|
-| [02. Cryptography Foundations](../02-cryptography-foundations/README.md) | [04. Firewall Technologies](../04-firewall-technologies/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#03-network-access-control-nac-8021x-eap-radius)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-cryptography-foundations/README.md)** | **[Next →](../04-firewall-technologies/README.md)**
+</div>

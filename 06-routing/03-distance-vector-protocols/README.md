@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Distance Vector Protocols (RIP, EIGRP)
+
+[← Previous Topic](../02-static-routing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-link-state-protocols/README.md)
+
+---
+
 # 06.3 Distance Vector Protocols (RIP, EIGRP)
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 03 of 14 | **Estimated Time**: 60-90 min
@@ -16,32 +26,10 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [02 Static Routing](../02-static-routing/README.md) | [Module 06: Routing](../README.md) | [04 Link State Protocols](../04-link-state-protocols/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.3 Distance Vector Protocols**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Layer Basics](../../05-network-layer/01-network-layer-functions/README.md) | 05 | Prerequisite: IP addressing, forwarding |
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | Alternative algorithm (Dijkstra vs Bellman-Ford) |
-| [Routing Loops & Prevention](../06-routing/08-route-redistribution-filtering/README.md) | 06.8 | Redistribution between DV and LS protocols |
-| [Advanced Routing](../../16-advanced-networking/01-mpls/README.md) | 16 | EIGRP in MPLS VPN (PE-CE) |
-
----
-
 ## 🔑 Key Concepts
 
 ### Distance Vector Principle
-
-> **"Routing by rumor"** — Each router knows only:
+** — Each router knows only:
 > - **Distance** (metric) to destinations
 > - **Vector** (next-hop/interface) to reach them
 > - Learns from **directly connected neighbors** only
@@ -288,8 +276,14 @@ Advertise route back to source with metric=16 (infinite) to explicitly break loo
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Link State | Comparison |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Bgp | Path vector |
+
+
 <div align="center">
-
-**[⬆ Top](#063-distance-vector-protocols-rip-eigrp)** | **[⬅ Prev: Static Routing](../02-static-routing/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Link State Protocols →](../04-link-state-protocols/README.md)**
-
+**[⬆ Back to Top](#distance-vector-protocols-rip-eigrp)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-static-routing/README.md)** | **[Next →](../04-link-state-protocols/README.md)**
 </div>

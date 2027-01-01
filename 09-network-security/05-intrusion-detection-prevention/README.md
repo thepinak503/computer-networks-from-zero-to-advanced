@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 05. Intrusion Detection & Prevention (IDS/IPS)
+
+[← Previous Topic](../04-firewall-technologies/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-vpns/README.md)
+
+---
+
 # 05. Intrusion Detection & Prevention (IDS/IPS)
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Intrusion Detection & Prevention**
@@ -282,20 +292,6 @@ graph TD
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Firewall Technologies](../04-firewall-technologies/README.md) | 09 | **Previous topic** — Firewall blocks, IDS detects what passes |
-| [SIEM & Security Monitoring](../12-security-monitoring-siem/README.md) | 09 | Centralized alert correlation, log aggregation |
-| [Threat Intelligence](../11-threat-intelligence/README.md) | 09 | Feeds for IDS/IPS signature enrichment |
-| [Security Appliances](../../11-network-devices-and-infrastructure/04-firewalls-security-appliances/README.md) | 11 | Hardware IPS/IDS appliances |
-| [Network Performance](../../12-network-performance/README.md) | 12 | IDS impact on latency/throughput |
-| [eBPF/XDP](../../16-advanced-networking/04-ebpf-xdp/README.md) | 16 | Kernel-level packet capture for IDS |
-| [Malware Analysis](../../17-emerging-networking/README.md) | 17 | File extraction → sandbox analysis |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -308,10 +304,6 @@ graph TD
 | MISP Project | [misp-project.org](https://www.misp-project.org/) |
 | NIST SP 800-94 | [Intrusion Detection Systems](https://csrc.nist.gov/publications/detail/sp/800-94/final) |
 
----
-
-## 🧭 Navigation
-
-| Previous | Next |
-|----------|------|
-| [04. Firewall Technologies](../04-firewall-technologies/README.md) | [06. VPNs](../06-vpns/README.md) |
+<div align="center">
+**[⬆ Back to Top](#05-intrusion-detection-prevention-idsips)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-firewall-technologies/README.md)** | **[Next →](../06-vpns/README.md)**
+</div>

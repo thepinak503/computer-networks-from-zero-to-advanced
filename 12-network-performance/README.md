@@ -406,6 +406,23 @@ tracepoint:tcp:tcp_probe {
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Performance Fundamentals (Latency, Throughput, Jitter, Loss) | [Module 03](../03-physical-layer/README.md#038-bit-rate), [Module 07](../07-transport-layer/README.md#0715-flow-control), [Module 11](../11-network-devices-and-infrastructure/README.md#111-switch-architecture) | Physical bandwidth → TCP flow control → Switch buffer architecture |
+| Queueing Theory (M/M/1, M/G/1, Little's Law) | [Module 07](../07-transport-layer/README.md#0718-congestion-window), [Module 11](../11-network-devices-and-infrastructure/README.md#111-switch-architecture), [Module 16](../16-advanced-networking/README.md#10-in-band-network-telemetry) | TCP cwnd → Switch queues → INT telemetry |
+| Bufferbloat & AQM (RED, CoDel, PIE, FQ-CoDel, CAKE) | [Module 04](../04-data-link-layer/README.md#0414-flow-control), [Module 07](../07-transport-layer/README.md#0719-congestion-control), [Module 11](../11-network-devices-and-infrastructure/README.md#111-switch-architecture) | Link-layer flow control → TCP congestion control → Switch buffer management |
+| TCP Performance Optimization (BBR, CUBIC, Window Scaling, Pacing) | [Module 07](../07-transport-layer/README.md#0724-tcp-congestion-algorithms), [Module 11](../11-network-devices-and-infrastructure/README.md#114-load-balancers), [Module 15](../15-modern-internet-architecture/README.md#155-internet-resilience--measurement) | Congestion algorithms → Load balancer health → Internet measurement |
+| Application-Layer Performance (HTTP/1.1/2/3, Connection Pooling, Caching) | [Module 08](../08-application-layer/README.md#082-http-evolution), [Module 15](../15-modern-internet-architecture/README.md#151-cdn-architecture), [Module 13](../13-network-management-and-troubleshooting/README.md#132-monitoring-stack-architecture) | HTTP evolution → CDN architecture → Monitoring stack |
+| Data Center Network Performance (Incast, DCTCP, RoCEv2) | [Module 04](../04-data-link-layer/README.md#0437-link-aggregation), [Module 11](../11-network-devices-and-infrastructure/README.md#111-switch-architecture), [Module 14](../14-virtualization-and-cloud-networking/README.md#142-vxlan-data-plane--control-plane) | Link aggregation → Switch PFC/ECN → VXLAN/EVPN |
+| Measurement Methodologies (Active/Passive, TWAMP, OWAMP, NetFlow, eBPF) | [Module 06](../06-routing/README.md#0631-convergence), [Module 11](../11-network-devices-and-infrastructure/README.md#118-network-operating-systems), [Module 13](../13-network-management-and-troubleshooting/README.md#134-flow-analysis-netflow-ipfix-sflow) | Route convergence → NOS telemetry → Flow analysis |
+| Capacity Planning (Erlang B/C, Link Utilization, Queue Sizing) | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 11](../11-network-devices-and-infrastructure/README.md#119-data-center-fabric-design), [Module 15](../15-modern-internet-architecture/README.md#158-designing-for-the-global-internet) | IP forwarding → DC fabric → Global Internet design |
+
+---
+
+
+
 > **"In networks, latency is the tax you pay for distance. Throughput is the reward you get for engineering. Measure both, optimize relentlessly."**
 
 *Next: We explore Network Management & Troubleshooting — the operational practices, tools, and methodologies that keep networks running.*

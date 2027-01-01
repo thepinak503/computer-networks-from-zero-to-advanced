@@ -487,6 +487,24 @@ Scenario: "Intermittent 502 errors from API gateway"
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Observability Pillars (Metrics, Logs, Traces) | [Module 07](../07-transport-layer/README.md#0737-multiplexing-and-demultiplexing), [Module 11](../11-network-devices-and-infrastructure/README.md#118-network-operating-systems), [Module 12](../12-network-performance/README.md#127-measurement-methodologies) | Transport multiplexing → NOS telemetry → Performance measurement |
+| Monitoring Stack (Prometheus, Grafana, Loki, Tempo) | [Module 08](../08-application-layer/README.md#086-application-layer-observability), [Module 12](../12-network-performance/README.md#127-measurement-methodologies), [Module 14](../14-virtualization-and-cloud-networking/README.md#143-kubernetes-networking-cni) | App-layer observability → Performance tools → K8s monitoring |
+| Streaming Telemetry (gNMI, NETCONF, YANG) | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 06](../06-routing/README.md#063-router-architecture), [Module 11](../11-network-devices-and-infrastructure/README.md#118-network-operating-systems) | IP forwarding → Routing protocols → NOS gNMI support |
+| Flow Analysis (NetFlow, IPFIX, sFlow) | [Module 06](../06-routing/README.md#0620-bgp), [Module 11](../11-network-devices-and-infrastructure/README.md#114-load-balancers), [Module 15](../15-modern-internet-architecture/README.md#155-internet-resilience--measurement) | BGP flow analysis → LB traffic → Internet measurement |
+| Network Automation (Ansible, Nornir, Terraform, GitOps) | [Module 06](../06-routing/README.md#0625-route-redistribution), [Module 11](../11-network-devices-and-infrastructure/README.md#118-network-operating-systems), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | Route redistribution → NOS APIs → Cloud provider APIs |
+| Configuration Compliance & Drift Detection | [Module 06](../06-routing/README.md#0625-route-redistribution), [Module 11](../11-network-devices-and-infrastructure/README.md#118-network-operating-systems), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | Routing config → Device config → Cloud config |
+| Troubleshooting Frameworks (USE/RED, Binary Search, Control vs Data Plane) | [Module 04](../04-data-link-layer/README.md#0414-flow-control), [Module 07](../07-transport-layer/README.md#0715-flow-control), [Module 12](../12-network-performance/README.md#129-performance-troubleshooting-checklist) | Link flow control → TCP flow control → Performance troubleshooting |
+| Packet Capture & Analysis (Wireshark, Zeek, eBPF) | [Module 04](../04-data-link-layer/README.md#0430-ethernet), [Module 07](../07-transport-layer/README.md#076-tcp-segment-structure), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | Ethernet frames → TCP segments → eBPF tracing |
+| Incident Response & Runbooks (NIST 800-61, Blameless Postmortems) | [Module 09](../09-network-security/README.md#0913-incident-response), [Module 12](../12-network-performance/README.md#129-performance-troubleshooting-checklist), [Module 14](../14-virtualization-and-cloud-networking/README.md#143-kubernetes-networking-cni) | Security IR → Performance troubleshooting → K8s incident response |
+
+---
+
+
+
 > **"Observability is not a tool you buy — it's a culture you build. Automation is not a script you write — it's a platform you operate."**
 
 *Next: We explore Virtualization & Cloud Networking — overlays, VXLAN, EVPN, Kubernetes CNI, and the network architectures powering modern clouds.*

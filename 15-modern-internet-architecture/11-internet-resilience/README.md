@@ -1,20 +1,16 @@
-# 11. Internet Resilience
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 11. Internet Resilience
 
-[Home](../../README.md) > [Module 15](../README.md) > Internet Resilience
+[← Previous Topic](../10-censorship-circumvention/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-future-internet-architectures/README.md)
 
 ---
 
-## Navigation
+# 11. Internet Resilience
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [10. Censorship & Circumvention](../10-censorship-circumvention/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [12. Future Internet Architectures](../12-future-internet-architectures/README.md) |
-
-## Related Topics
-
-- [Module 06: BGP & Interdomain Routing — Fast Reroute](../../06-bgp-interdomain-routing/05-bgp-fast-reroute/README.md) — BGP PIC, FRR, TI-LFA
-- [Module 11: Data Center & IXP Infrastructure — Redundancy](../../11-data-center-ixp-infrastructure/04-redundancy-ha/README.md) — Multi-homing, ECMP, chassis redundancy
-- [Module 16: Advanced BGP & Routing Security — DetNet / Deterministic Networking](../../16-advanced-bgp-routing-security/07-detnet/README.md) — Bounded latency, zero loss, resource reservation
+[Home](../../README.md) > [Module 15](../README.md) > Internet Resilience
 
 ---
 
@@ -340,3 +336,16 @@ graph LR
 ---
 
 *Previous: [10. Censorship & Circumvention](../10-censorship-circumvention/README.md) | Next: [12. Future Internet Architectures](../12-future-internet-architectures/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Convergence | Routing resilience |
+| [Performance (Module 12)](../12-network-performance/README.md) | Capacity | Capacity planning |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Multi Cloud | Cloud resilience |
+
+
+<div align="center">
+**[⬆ Back to Top](#11-internet-resilience)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-censorship-circumvention/README.md)** | **[Next →](../12-future-internet-architectures/README.md)**
+</div>

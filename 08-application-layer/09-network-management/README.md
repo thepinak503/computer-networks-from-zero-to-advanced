@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Network Management — SNMP, NETCONF, gNMI
+
+[← Previous Topic](../08-network-time/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-directory-services/README.md)
+
+---
+
 # Network Management — SNMP, NETCONF, gNMI
 
 > **Module 08** | **Topic 09** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Network Management**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Network Time](../08-network-time/README.md) | [Module 08: Application Layer](../README.md) | [Directory Services →](../10-directory-services/README.md) |
-
----
-
-## Related Topics
-
-- [Module 11: Network Devices](../../11-network-devices-and-infrastructure/README.md) — Device architecture
-- [Module 13: Network Management & Troubleshooting](../../13-network-management-and-troubleshooting/README.md) — FCAPS, monitoring, observability
-- [Module 16: Advanced Networking](../../16-advanced-networking/README.md) — gNMI, gNOI, P4Runtime
-- [Module 05: Network Layer](../../05-network-layer/README.md) — IP addressing for management
 
 ---
 
@@ -479,10 +470,14 @@ graph TB
 - [OpenConfig Models](https://github.com/openconfig/public/tree/master/release/models)
 - [Network Automation with Ansible](https://docs.ansible.com/ansible/latest/network/index.html)
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Management | Management protocols |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Snmp | Device management |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Network Time](../08-network-time/README.md) | [Module 08: Application Layer](../README.md) | [Directory Services →](../10-directory-services/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#network-management-snmp-netconf-gnmi)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-network-time/README.md)** | **[Next →](../10-directory-services/README.md)**
+</div>

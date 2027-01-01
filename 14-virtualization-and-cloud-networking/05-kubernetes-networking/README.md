@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Kubernetes Networking
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Kubernetes Networking
 
-# Kubernetes Networking
-
-Kubernetes networking model: **every Pod gets its own IP**, all Pods communicate **without NAT**, and agents (kubelet, kube-proxy) see Pod IPs directly. This requires CNI plugin implementation.
+[← Previous Topic](../04-container-networking-cni/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-service-mesh/README.md)
 
 ---
 
@@ -281,17 +283,6 @@ spec:
 
 ---
 
-## Related Topics
-
-- [Container Networking (CNI)](04-container-networking-cni/README.md) — CNI plugins, chaining, IPAM
-- [Module 05: IP Addressing & Services](../05-network-layer/README.md) — IP, NAT, DNS fundamentals
-- [Module 07: Service/Ingress](../07-transport-layer/README.md) — Load balancing, proxy
-- [Module 08: DNS](../08-application-layer/02-dns/README.md) — DNS hierarchy, resolution
-- [Module 16: eBPF/Cilium](../16-advanced-networking/04-ebpf-xdp-networking/README.md) — Cilium datapath
-- [Service Mesh](06-service-mesh/README.md) — L7 policy, mTLS, traffic management
-
----
-
 ## Quick Reference
 
 | Task | Command |
@@ -305,4 +296,15 @@ spec:
 
 ---
 
-**Previous:** [Container Networking (CNI)](04-container-networking-cni/README.md) | **Next:** [Service Mesh](06-service-mesh/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Dns | K8s DNS |
+| [Network Security (Module 09)](../09-network-security/README.md) | Segmentation | NetworkPolicy |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Service Mesh | Service mesh |
+
+
+<div align="center">
+**[⬆ Back to Top](#kubernetes-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-container-networking-cni/README.md)** | **[Next →](../06-service-mesh/README.md)**
+</div>

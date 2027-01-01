@@ -215,14 +215,6 @@ smokeping --config /etc/smokeping/config
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [Network vs. Internet vs. Web ←](../06-network-vs-internet-vs-web/README.md) | [Module Index](../README.md) | [End-to-End Principle →](../08-end-to-end-principle/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [RFC 1323](https://www.rfc-editor.org/rfc/rfc1323) — TCP Extensions for High Performance (window scaling, timestamps)
@@ -232,8 +224,15 @@ smokeping --config /etc/smokeping/config
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Types (Module 01)](../01-network-types-and-architectures/README.md) | Network Types | PAN/LAN/MAN/WAN classification |
+| [Network Models (Module 02)](../02-network-models/README.md) | Models | OSI/TCP/IP reference models |
+| [Performance (Module 12)](../12-network-performance/README.md) | Metrics | Latency, throughput, jitter measurement |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#measuring-network-performance)** | **[📖 Next Topic: End-to-End Principle →](../08-end-to-end-principle/README.md)**
-
+**[⬆ Back to Top](#measuring-network-performance)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-network-vs-internet-vs-web/README.md)** | **[Next →](../08-end-to-end-principle/README.md)**
 </div>

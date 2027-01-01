@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 12. Security Monitoring & SIEM
+
+[← Previous Topic](../11-threat-intelligence/README.md)
+[Module Index](../README.md)
+[Next Topic →](../13-incident-response/README.md)
+
+---
+
 # 12. Security Monitoring & SIEM
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Security Monitoring & SIEM**
@@ -262,20 +272,6 @@ graph TD
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Threat Intelligence](../11-threat-intelligence/README.md) | 09 | **Previous topic** — Intel feeds enrich SIEM |
-| [IDS/IPS](../05-intrusion-detection-prevention/README.md) | 09 | IDS alerts → SIEM correlation |
-| [Incident Response](../13-incident-response/README.md) | 09 | SIEM alerts drive IR |
-| [Network Performance](../../12-network-performance/README.md) | 12 | NetFlow/sFlow for network behavioral analytics |
-| [Network Management](../../13-network-management-and-troubleshooting/README.md) | 13 | Log collection, SNMP, telemetry |
-| [Compliance](../14-compliance-standards/README.md) | 09 | SIEM for audit, log retention |
-| [Emerging Threats](../15-emerging-threats/README.md) | 09 | New detection requirements |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -288,10 +284,14 @@ graph TD
 | NIST SP 800-92 | [Log Management](https://csrc.nist.gov/publications/detail/sp/800-92/final) |
 | NIST SP 800-137 | [Continuous Monitoring](https://csrc.nist.gov/publications/detail/sp/800-137/final) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Observability | Security observability |
+| [Performance (Module 12)](../12-network-performance/README.md) | Metrics | Security metrics |
 
-| Previous | Next |
-|----------|------|
-| [11. Threat Intelligence](../11-threat-intelligence/README.md) | [13. Incident Response](../13-incident-response/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#12-security-monitoring-siem)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-threat-intelligence/README.md)** | **[Next →](../13-incident-response/README.md)**
+</div>

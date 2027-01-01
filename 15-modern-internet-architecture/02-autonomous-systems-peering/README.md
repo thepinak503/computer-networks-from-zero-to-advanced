@@ -1,20 +1,16 @@
-# 02. Autonomous Systems & Peering
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 02. Autonomous Systems & Peering
 
-[Home](../../README.md) > [Module 15](../README.md) > Autonomous Systems & Peering
+[← Previous Topic](../01-internet-architecture-evolution/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-content-delivery-networks/README.md)
 
 ---
 
-## Navigation
+# 02. Autonomous Systems & Peering
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [01. Internet Architecture Evolution](../01-internet-architecture-evolution/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [03. Content Delivery Networks](../03-content-delivery-networks/README.md) |
-
-## Related Topics
-
-- [Module 06: BGP & Interdomain Routing](../../06-bgp-interdomain-routing/README.md) — BGP protocol mechanics, path selection, communities
-- [Module 11: Data Center & IXP Infrastructure](../../11-data-center-ixp-infrastructure/README.md) — Physical IXP facilities, switching fabrics, colocation
-- [Module 16: Advanced BGP & Routing Security — BGP Operations](../../16-advanced-bgp-routing-security/01-bgp-operations/README.md) — Advanced peering policies, route servers, RPKI
+[Home](../../README.md) > [Module 15](../README.md) > Autonomous Systems & Peering
 
 ---
 
@@ -281,3 +277,16 @@ graph TB
 ---
 
 *Previous: [01. Internet Architecture Evolution](../01-internet-architecture-evolution/README.md) | Next: [03. Content Delivery Networks](../03-content-delivery-networks/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | BGP peering |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Ixp | IXP infrastructure |
+| [Network Security (Module 09)](../09-network-security/README.md) | Secure Routing | RPKI |
+
+
+<div align="center">
+**[⬆ Back to Top](#02-autonomous-systems-peering)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-internet-architecture-evolution/README.md)** | **[Next →](../03-content-delivery-networks/README.md)**
+</div>

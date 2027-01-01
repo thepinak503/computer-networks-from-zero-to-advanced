@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 15: Middlebox Interactions — NAT, Firewalls, Load Balancers, Proxies
+
+[← Previous Topic](../14-transport-layer-multiplexing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../16-transport-layer-evolution/README.md)
+
+---
+
 # Topic 15: Middlebox Interactions — NAT, Firewalls, Load Balancers, Proxies
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 14: Transport Layer Multiplexing](14-transport-layer-multiplexing/README.md)
@@ -18,27 +28,6 @@ Middleboxes (NATs, firewalls, load balancers, proxies) sit between endpoints and
 - [ ] Detail load balancer termination vs pass-through modes
 - [ ] Identify QUIC-specific middlebox challenges
 - [ ] Apply traversal techniques: STUN, TURN, ICE, keepalives
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [14: Transport Layer Multiplexing](14-transport-layer-multiplexing/README.md) | [Module 07](../README.md) | [16: Transport Layer Evolution](16-transport-layer-evolution/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > Middlebox Interactions
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [NAT Traversal](../05-network-layer/14-nat-traversal/README.md) | 05 | Network-layer NAT details |
-| [QUIC](11-quic-http3/README.md) | 07 | QUIC middlebox challenges |
-| [Transport Layer Security](../08-application-layer/08-tls-13/README.md) | 08 | TLS inspection by middleboxes |
-| [Network Security](../09-network-security/README.md) | 09 | Firewall policies |
 
 ---
 
@@ -395,3 +384,16 @@ conntrack -L -p udp --dport 443
 ---
 
 > **Previous**: [14: Transport Layer Multiplexing](14-transport-layer-multiplexing/README.md) | **Next**: [16: Transport Layer Evolution](16-transport-layer-evolution/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | NAT/firewall |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud middleboxes |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | QUIC evasion |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-15-middlebox-interactions-nat-firewalls-load-balancers-proxies)** | **[📖 Module Index](../README.md)** | **[← Previous](../14-transport-layer-multiplexing/README.md)** | **[Next →](../16-transport-layer-evolution/README.md)**
+</div>

@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Switch Architecture
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Switch Architecture
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-router-architecture/README.md)
 
 ---
 
@@ -252,16 +258,6 @@ Cut-Through:          [PREAMBLE][HEADER] → Forward immediately
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Spanning Tree Protocol (STP)** | [Module 04](../04-data-link-layer/10-spanning-tree-protocol/README.md) | Loop prevention in L2 switched networks |
-| **VLANs (802.1Q)** | [Module 04](../04-data-link-layer/09-vlans/README.md) | Switch forwarding domain segmentation |
-| **Ethernet Frame Format** | [Module 04](../04-data-link-layer/08-ethernet/README.md) | What switches parse and forward |
-| **IP Forwarding / LPM** | [Module 05](../05-network-layer/05-ip-forwarding-longest-prefix-match/README.md) | L3 switching uses same LPM concept |
-| **Linux Bridge** | [Module 14](../14-virtualization-and-cloud-networking/03-network-namespaces-linux-bridge/README.md) | Software switch implementation |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -299,24 +295,6 @@ show platform software fed switch active tcam utilization
 
 ---
 
-## 📖 Further Reading
-
-### Vendor Documentation
-- [Broadcom StrataXGS Architecture](https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs)
-- [Cisco Silicon One Architecture](https://www.cisco.com/c/en/us/products/routers/network-convergence-system-5500/silicon-one.html)
-- [Arista 7800R3 Architecture](https://www.arista.com/assets/data/pdf/Whitepapers/Arista-7800R3-Architecture.pdf)
-- [Juniper ExpressPlus/Penta Architecture](https://www.juniper.net/documentation/us/en/software/qfx/qfx-getting-started/topics/concept/qfx-series-packet-forwarding-engine-architecture.html)
-
-### Academic Papers
-- "The Design and Implementation of a High-Performance Switch" (McKeown et al.)
-- "Buffer Sizing in High-Speed Networks" (Appenzeller et al.)
-- "PIFO: Programmable Packet Scheduling" (Sivaraman et al., SIGCOMM 2016)
-
-### Standards
-- IEEE 802.1Q (VLAN bridging)
-- IEEE 802.3 (Ethernet)
-- IEEE 802.1Qbb (Priority-based Flow Control)
-
 ---
 
 ## 🔄 Navigation
@@ -328,3 +306,16 @@ show platform software fed switch active tcam utilization
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Ethernet switching |
+| [Routing (Module 06)](../06-routing/README.md) | Forwarding | L2 vs L3 forwarding |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable switch |
+
+
+<div align="center">
+**[⬆ Back to Top](#switch-architecture)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-router-architecture/README.md)**
+</div>

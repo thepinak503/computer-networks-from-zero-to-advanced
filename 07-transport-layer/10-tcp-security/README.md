@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 10: TCP Security — Attacks, Defenses, TCP-AO, Hardening
+
+[← Previous Topic](../09-tcp-optimization/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-quic-http3/README.md)
+
+---
+
 # Topic 10: TCP Security — Attacks, Defenses, TCP-AO, Hardening
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 09: TCP Optimization](09-tcp-optimization/README.md)
@@ -18,27 +28,6 @@ TCP was designed for reliability, not security. This topic covers classic and mo
 - [ ] Understand SYN flood and SYN cookie defense
 - [ ] Compare TCP MD5 Signature Option (RFC 2385) vs TCP-AO (RFC 5925)
 - [ ] Implement TCP hardening via sysctl and application design
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [09: TCP Optimization](09-tcp-optimization/README.md) | [Module 07](../README.md) | [11: QUIC/HTTP3](11-quic-http3/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Security
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Security](../09-network-security/README.md) | 09 | Transport layer security context |
-| [TLS/SSL](../08-application-layer/08-tls-ssl/README.md) | 08 | Application-layer encryption |
-| [BGP Security](../09-network-security/09-secure-routing/README.md) | 09 | TCP-AO for BGP |
-| [Firewall Technologies](../09-network-security/04-firewall-technologies/README.md) | 09 | TCP state inspection |
 
 ---
 
@@ -449,3 +438,15 @@ tcp.analysis.ack_rtt > 1000  # Unusually high RTT for ACK
 ---
 
 > **Previous**: [09: TCP Optimization](09-tcp-optimization/README.md) | **Next**: [11: QUIC/HTTP3](11-quic-http3/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | SYN flood protection |
+| [Network Security (Module 09)](../09-network-security/README.md) | Tls | TLS over TCP |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-10-tcp-security-attacks-defenses-tcp-ao-hardening)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-tcp-optimization/README.md)** | **[Next →](../11-quic-http3/README.md)**
+</div>

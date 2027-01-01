@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > IPv6 Transition Mechanisms
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> IPv6 Transition Mechanisms
 
-# IPv6 Transition Mechanisms
-
-Strategies for coexistence and migration from IPv4 to IPv6. Three pillars: **Dual Stack**, **Tunneling**, **Translation**.
+[← Previous Topic](../13-nat-pat/README.md)
+[Module Index](../README.md)
+[Next Topic →](../15-ipsec/README.md)
 
 ---
 
@@ -252,14 +254,17 @@ Internet ──────────▶│
 
 ---
 
-## Related Topics
+## 🔗 Related Concepts
 
-- [IPv6 Addressing](09-ipv6-addressing/README.md) — Prefixes, ULA, IPv4-mapped
-- [NAT & PAT](13-nat-pat/README.md) — CGNAT, NAT64, NPTv6
-- [Module 14: Cloud Networking](../14-virtualization-and-cloud-networking/README.md) — VPC dual stack, egress NAT, AWS NAT64
-- [Module 15: Internet Architecture](../15-modern-internet-architecture/README.md) — IPv6 deployment status
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `tayga`, `jool`, `tspc`, `dhcpcd` CLI
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ipv4 | IPv4 comparison |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | 5G | 5G IPv6 |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud IPv6 |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP over IPv6 |
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | IPv6 filtering |
 
----
 
-**Previous:** [NAT & PAT](13-nat-pat/README.md) | **Next:** [IPsec](15-ipsec/README.md)
+<div align="center">
+**[⬆ Back to Top](#ipv6-transition-mechanisms)** | **[📖 Module Index](../README.md)** | **[← Previous](../13-nat-pat/README.md)** | **[Next →](../15-ipsec/README.md)**
+</div>

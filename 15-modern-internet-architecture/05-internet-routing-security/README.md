@@ -1,20 +1,16 @@
-# 05. Internet Routing Security
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 05. Internet Routing Security
 
-[Home](../../README.md) > [Module 15](../README.md) > Internet Routing Security
+[← Previous Topic](../04-dns-infrastructure-scale/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-internet-measurement-atlas/README.md)
 
 ---
 
-## Navigation
+# 05. Internet Routing Security
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [04. DNS Infrastructure at Scale](../04-dns-infrastructure-scale/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [06. Internet Measurement & Atlas](../06-internet-measurement-atlas/README.md) |
-
-## Related Topics
-
-- [Module 06: BGP & Interdomain Routing — BGPsec](../../06-bgp-interdomain-routing/04-bgp-security-bgpsec/README.md) — BGPsec protocol, path validation
-- [Module 09: Network Security — Secure Routing](../../09-network-security/05-secure-routing/README.md) — RPKI, ROA, ASPA, route filtering
-- [Module 16: Advanced BGP & Routing Security — RPKI Deployment](../../16-advanced-bgp-routing-security/03-rpki-deployment/README.md) — RPKI deployment, validators, relying party software
+[Home](../../README.md) > [Module 15](../README.md) > Internet Routing Security
 
 ---
 
@@ -351,3 +347,16 @@ graph TB
 ---
 
 *Previous: [04. DNS Infrastructure at Scale](../04-dns-infrastructure-scale/README.md) | Next: [06. Internet Measurement & Atlas](../06-internet-measurement-atlas/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Routing (Module 06)](../06-routing/README.md) | Bgp Security | RPKI/BGPsec |
+| [Network Security (Module 09)](../09-network-security/README.md) | Secure Routing | ROV/ASPA |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ipv6 | IPv6 security |
+
+
+<div align="center">
+**[⬆ Back to Top](#05-internet-routing-security)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-dns-infrastructure-scale/README.md)** | **[Next →](../06-internet-measurement-atlas/README.md)**
+</div>

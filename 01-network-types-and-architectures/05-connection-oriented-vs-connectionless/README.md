@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Connection-Oriented vs Connectionless
+
+[← Previous Topic](../04-circuit-vs-packet-switching/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-service-models/README.md)
+
+---
+
 # 01.5 Connection-Oriented vs Connectionless
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 5 of 8 | **Estimated Time:** 45 min
@@ -12,27 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Map protocols to each model: TCP/SCTP vs UDP/IP, X.25/Frame Relay/ATM vs IP
 - [ ] Analyze trade-offs: state, overhead, reliability, mobility, multicast
 - [ ] Understand how connectionless IP + connection-oriented TCP creates the Internet service model
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [04. Circuit vs Packet Switching](../04-circuit-vs-packet-switching/README.md) | [Module 01: Network Types & Architectures](../README.md) | [06. Service Models](../06-service-models/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.5 Connection-Oriented vs Connectionless**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [04 Circuit vs Packet Switching](../04-circuit-vs-packet-switching/README.md) | Switching Modes | Virtual circuit = connection-oriented at network layer |
-| [07 Transport Layer](../07-transport-layer/README.md) | TCP vs UDP | Connection-oriented (TCP) vs connectionless (UDP) at L4 |
-| [06 Routing](../06-routing/README.md) | Forwarding | Connectionless forwarding (IP) vs label switching (MPLS) |
-| [09 Network Security](../09-network-security/README.md) | Firewalls / State | Stateful (connection-oriented) vs stateless inspection |
 
 ---
 
@@ -276,8 +265,13 @@ graph TB
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | Connection-oriented transport |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#015-connection-oriented-vs-connectionless)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: Circuit vs Packet Switching](../04-circuit-vs-packet-switching/README.md)** | **[➡ Next: Service Models →](../06-service-models/README.md)**
-
+**[⬆ Back to Top](#connection-oriented-vs-connectionless)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-circuit-vs-packet-switching/README.md)** | **[Next →](../06-service-models/README.md)**
 </div>

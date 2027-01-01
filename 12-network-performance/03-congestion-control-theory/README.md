@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **03. Congestion Control Theory**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Congestion Control Theory
+
+[← Previous Topic](../02-queueing-theory/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-active-queue-management/README.md)
 
 ---
 
@@ -150,19 +156,15 @@ graph TD
 | **ECN Mark** | Same as drop (RFC 3168) | Mark instead of drop |
 | **Delay Increase** | Vegas: decrease; BBR: model update | CoDel: target delay |
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Congestion | TCP algorithms |
+| [Routing (Module 06)](../06-routing/README.md) | Te | Congestion-aware TE |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ecn | ECN marking |
 
-- [Module 07: TCP Congestion Control](../../07-tcp-congestion-control/README.md) — Detailed TCP implementations
-- [Module 09: DDoS & Attack Mitigation](../../09-ddos-mitigation/README.md) — Congestion under attack
-- [Module 16: Advanced Topics - BBR, DCTCP, L4S](../../16-advanced-topics/README.md) — Modern algorithms
-- [04. Active Queue Management](./04-active-queue-management/README.md) — Network-assisted congestion control
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [02. Queueing Theory →](./02-queueing-theory/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [04. Active Queue Management →](./04-active-queue-management/README.md) |
+<div align="center">
+**[⬆ Back to Top](#congestion-control-theory)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-queueing-theory/README.md)** | **[Next →](../04-active-queue-management/README.md)**
+</div>

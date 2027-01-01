@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 08. Protocol Data Units (PDU) Deep Dive
+
+[← Previous Topic](../07-multiplexing-demultiplexing/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-cross-layer-interactions/README.md)
+
+---
+
 # 08. Protocol Data Units (PDU) Deep Dive
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Protocol Data Units**  
@@ -409,22 +419,6 @@ QUIC Short Header (1-RTT, established)
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Data Units (PDU/SDU)](../05-data-units/README.md) | 02 | PDU naming and concepts |
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | How headers stack |
-| [Multiplexing & Demultiplexing](../07-multiplexing-demultiplexing/README.md) | 02 | Header fields as demux keys |
-| [Addressing at Each Layer](../06-addressing-at-each-layer/README.md) | 02 | Address fields in headers |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | **L1 encoding, preamble, FCS detail** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **Ethernet, Wi-Fi, PPP frame detail** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **IPv4/IPv6 header detail, fragmentation, options** |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **TCP/UDP header detail, options, QUIC** |
-| [Application Layer Protocols](../../08-application-layer/README.md) | 08 | **TLS record detail, HTTP/2 frames, QUIC frames** |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -438,10 +432,6 @@ QUIC Short Header (1-RTT, established)
 | IEEE 802.3 | [Ethernet](https://standards.ieee.org/ieee/802.3/) |
 | RFC 894 | [IP over Ethernet](https://www.rfc-editor.org/rfc/rfc894) |
 
----
-
-## 🧭 Navigation
-
-| Previous | Next |
-|----------|------|
-| [07. Multiplexing & Demultiplexing](../07-multiplexing-demultiplexing/README.md) | [09. Cross-Layer Interactions](../09-cross-layer-interactions/README.md) |
+<div align="center">
+**[⬆ Back to Top](#08-protocol-data-units-pdu-deep-dive)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-multiplexing-demultiplexing/README.md)** | **[Next →](../09-cross-layer-interactions/README.md)**
+</div>

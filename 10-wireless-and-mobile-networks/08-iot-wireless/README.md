@@ -1,6 +1,15 @@
-# 10.8 IoT Wireless: LoRaWAN, Zigbee, Thread, Matter
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> IoT Wireless: LoRaWAN, Zigbee, Thread, Matter
 
-> **"IoT doesn't need the fastest network. It needs the *right* network: range, battery life, cost, and interoperability."**
+[← Previous Topic](../07-satellite-networks/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-bluetooth-ble/README.md)
+
+---
+
+# 10.8 IoT Wireless: LoRaWAN, Zigbee, Thread, Matter
+**
 
 ---
 
@@ -357,17 +366,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wireless Fundamentals** | [10.1](../01-wireless-fundamentals/README.md) | Sub-GHz propagation, link budget, CSS |
-| **Application Layer** | [Module 08](../08-application-layer/README.md) | MQTT, CoAP, HTTP over IoT transports |
-| **Bluetooth & BLE** | [10.9](../09-bluetooth-ble/README.md) | BLE commissioning for Matter, beacons |
-| **Cellular Architecture** | [10.4](../04-cellular-architecture/README.md) | NB-IoT/LTE-M/RedCap in 4G/5G RAN/Core |
-| **5G Deep Dive** | [10.5](../05-5g-deep-dive/README.md) | NR RedCap, mMTC, URLLC for industrial |
-| **Nanoscale** | [Module 17](../17-emerging-networking/README.md) | Molecular comm, future IoT |
-
 ---
 
 ## 🧪 Hands-On: LoRaWAN with ChirpStack
@@ -423,5 +421,16 @@ client.publish("application/1/device/0000000000000001/event/up", json.dumps(payl
 | [3GPP TS 38.331](https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/) | Spec | NR RRC (RedCap) |
 
 ---
+** — *Next: [Bluetooth & BLE](../09-bluetooth-ble/README.md)*
 
-> **"Matter finally solves the 'which hub?' problem. Thread gives it the mesh. Wi-Fi gives it bandwidth. BLE gives it the front door."** — *Next: [Bluetooth & BLE](../09-bluetooth-ble/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Mqtt | MQTT/CoAP |
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Molecular | Nanoscale comm |
+
+
+<div align="center">
+**[⬆ Back to Top](#iot-wireless-lorawan-zigbee-thread-matter)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-satellite-networks/README.md)** | **[Next →](../09-bluetooth-ble/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 01: Transport Layer Services
+
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-udp/README.md)
+
+---
+
 # Topic 01: Transport Layer Services
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Module 02](../02-network-models/README.md) (Multiplexing, Port Addressing)
@@ -19,26 +29,6 @@ The transport layer provides logical communication between processes running on 
 - [ ] Understand transport service primitives (LISTEN, CONNECT, SEND, RECEIVE, DISCONNECT)
 - [ ] Use the socket API: socket(), bind(), listen(), accept(), connect(), send(), recv(), close()
 - [ ] Explain the relationship between sockets and transport protocols
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| — | [Module 07](../README.md) | [02: UDP](02-udp/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > Transport Layer Services
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Multiplexing & Demultiplexing](../02-network-models/02.7-multiplexing-demultiplexing/README.md) | 02 | Foundation for transport multiplexing |
-| [Application Layer Paradigms](../08-application-layer/08.1-application-layer-paradigms/README.md) | 08 | Consumes transport services |
-| [Socket Programming](../08-application-layer/08.x-socket-programming/README.md) | 08 | Practical API usage |
 
 ---
 
@@ -231,3 +221,18 @@ nc -u hostname 53           # Connect to UDP port
 ---
 
 > **Next**: [Topic 02: UDP](02-udp/README.md) →
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Models (Module 02)](../02-network-models/README.md) | Multiplexing | Multiplexing & demultiplexing |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Paradigms | Application paradigms |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Functions | Network layer functions |
+| [Network Models (Module 02)](../02-network-models/README.md) | Transport | Layer services |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Network | Network services |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-01-transport-layer-services)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-udp/README.md)**
+</div>

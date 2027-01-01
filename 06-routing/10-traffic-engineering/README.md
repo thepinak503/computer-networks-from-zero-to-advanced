@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Traffic Engineering
+
+[← Previous Topic](../09-convergence-fast-reroute/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-bgp-in-practice/README.md)
+
+---
+
 # 06.10 Traffic Engineering
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 10 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand PCEP (Path Computation Element Protocol)
 - [ ] Configure basic RSVP-TE and SR-TE
 - [ ] Explain FlexAlgo (Flexible Algorithm) for constraint-based routing
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [09 Convergence & Fast Reroute](../09-convergence-fast-reroute/README.md) | [Module 06: Routing](../README.md) | [11 BGP in Practice](../11-bgp-in-practice/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.10 Traffic Engineering**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | OSPF/IS-IS TE extensions (Opaque LSAs / TLVs) |
-| [Convergence & FRR](../09-convergence-fast-reroute/README.md) | 06.9 | FRR for TE tunnels (LFA, TI-LFA) |
-| [Segment Routing](../12-segment-routing/README.md) | 06.12 | SR-TE = TE on SR |
-| [Cloud Networking](../../14-virtualization-and-cloud-networking/10-dci/README.md) | 14.10 | DCI with SR-TE |
-| [Advanced Networking](../../16-advanced-networking/01-mpls/README.md) | 16.1 | MPLS-TE deep dive, RSVP-TE |
 
 ---
 
@@ -381,8 +369,15 @@ Yes — Mapping Server translates SR SIDs to RSVP LSPs, or vice versa. Migration
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Sr Te | Segment routing TE |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud TE |
+| [Performance (Module 12)](../12-network-performance/README.md) | Performance | QoS |
+
+
 <div align="center">
-
-**[⬆ Top](#0610-traffic-engineering)** | **[⬅ Prev: Convergence & Fast Reroute](../09-convergence-fast-reroute/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: BGP in Practice →](../11-bgp-in-practice/README.md)**
-
+**[⬆ Back to Top](#traffic-engineering)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-convergence-fast-reroute/README.md)** | **[Next →](../11-bgp-in-practice/README.md)**
 </div>

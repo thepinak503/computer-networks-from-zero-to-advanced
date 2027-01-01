@@ -1,28 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> Network Coding & Information-Centric Networking
+
+[← Previous Topic](../06-6g-beyond/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-ai-ml-for-networking/README.md)
+
+---
+
 # Network Coding & Information-Centric Networking
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 7 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [06 6G & Beyond](../06-6g-beyond/README.md) | [Module 17 Overview](../README.md) | [08 AI/ML for Networking](../08-ai-ml-for-networking/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > Network Coding & Information-Centric Networking
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 05](../../05-network-layer/README.md) | Multicast | Network coding for multicast, COPE for wireless |
-| [Module 08](../../08-application-layer/README.md) | Content Delivery | ICN/NDN for content distribution, caching |
-| [Module 15](../../15-advanced-topics/README.md) | Future Internet | NDN as future internet architecture, CCNx |
-| [Module 17](../03-underwater-acoustic-networks/README.md) | Underwater | Fountain codes for high-loss UAN links |
-| [Module 12](../../12-network-performance/README.md) | Performance | Throughput gains, delay reduction via coding |
 
 ---
 
@@ -533,3 +521,16 @@ print(f"Match: {result == packets}")
 ---
 
 *Next: [AI/ML for Networking](../08-ai-ml-for-networking/README.md) — Machine learning transforming network management, control, and security.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | FEC in QUIC |
+| [Performance (Module 12)](../12-network-performance/README.md) | Congestion | Coding for congestion |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Streaming | Coding for streaming |
+
+
+<div align="center">
+**[⬆ Back to Top](#network-coding-information-centric-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-6g-beyond/README.md)** | **[Next →](../08-ai-ml-for-networking/README.md)**
+</div>

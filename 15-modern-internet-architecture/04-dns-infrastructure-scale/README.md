@@ -1,20 +1,16 @@
-# 04. DNS Infrastructure at Scale
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 04. DNS Infrastructure at Scale
 
-[Home](../../README.md) > [Module 15](../README.md) > DNS Infrastructure at Scale
+[← Previous Topic](../03-content-delivery-networks/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-internet-routing-security/README.md)
 
 ---
 
-## Navigation
+# 04. DNS Infrastructure at Scale
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [03. Content Delivery Networks](../03-content-delivery-networks/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [05. Internet Routing Security](../05-internet-routing-security/README.md) |
-
-## Related Topics
-
-- [Module 08: DNS & Name Resolution](../../08-dns-name-resolution/README.md) — DNS protocol, record types, resolution flow
-- [Module 09: Network Security — DNSSEC](../../09-network-security/04-dnssec/README.md) — DNSSEC validation, signing, key management
-- [Module 13: Network Observability & Monitoring](../../13-network-observability-monitoring/README.md) — DNS monitoring, RIPE Atlas, DNSViz
+[Home](../../README.md) > [Module 15](../README.md) > DNS Infrastructure at Scale
 
 ---
 
@@ -314,3 +310,16 @@ graph TB
 ---
 
 *Previous: [03. Content Delivery Networks](../03-content-delivery-networks/README.md) | Next: [05. Internet Routing Security](../05-internet-routing-security/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Dns | DNS basics |
+| [Network Security (Module 09)](../09-network-security/README.md) | Dnssec | DNSSEC |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Anycast DNS |
+
+
+<div align="center">
+**[⬆ Back to Top](#04-dns-infrastructure-at-scale)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-content-delivery-networks/README.md)** | **[Next →](../05-internet-routing-security/README.md)**
+</div>

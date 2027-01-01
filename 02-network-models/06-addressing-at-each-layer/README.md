@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 06. Addressing at Each Layer
+
+[← Previous Topic](../05-data-units/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-multiplexing-demultiplexing/README.md)
+
+---
+
 # 06. Addressing at Each Layer
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Addressing at Each Layer**  
@@ -288,23 +298,6 @@ flowchart LR
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [OSI Reference Model](../01-osi-reference-model/README.md) | 02 | Layer addressing overview |
-| [TCP/IP Model](../02-tcp-ip-model/README.md) | 02 | TCP/IP layer addressing |
-| [Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) | 02 | Addressing as layer responsibility |
-| [Data Units (PDU/SDU)](../05-data-units/README.md) | 02 | Address fields in PDUs |
-| [Multiplexing/Demultiplexing](../07-multiplexing-demultiplexing/README.md) | 02 | How addresses demultiplex |
-| [Protocol Data Units](../08-protocol-data-units/README.md) | 02 | Address field structures |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **MAC addressing, ARP, NDP detail** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **IPv4/IPv6 addressing, subnetting, CIDR detail** |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **Port numbers, sockets, 5-tuple detail** |
-| [Application Layer Protocols](../../08-application-layer/README.md) | 08 | **DNS, DHCP, URI schemes detail** |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -318,10 +311,17 @@ flowchart LR
 | IEEE 802 | [MAC Addressing (OUI)](https://standards.ieee.org/products-programs/regauth/) |
 | RFC 3986 | [URI Syntax](https://www.rfc-editor.org/rfc/rfc3986) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Physical | Physical addressing |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Mac | MAC addresses |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ip | IP addresses |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Ports | Port numbers |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Ecn | Explicit congestion notification |
 
-| Previous | Next |
-|----------|------|
-| [05. Data Units (PDU/SDU)](../05-data-units/README.md) | [07. Multiplexing & Demultiplexing](../07-multiplexing-demultiplexing/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#06-addressing-at-each-layer)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-data-units/README.md)** | **[Next →](../07-multiplexing-demultiplexing/README.md)**
+</div>

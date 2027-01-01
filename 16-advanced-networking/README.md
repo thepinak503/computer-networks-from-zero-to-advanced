@@ -80,21 +80,6 @@ graph TD
     M15 --> M16
 ```
 
-### Key Cross-References
-
-| This Module | References | Relationship |
-|-------------|------------|--------------|
-| **MPLS/MPLS-TE** | Module 05, 06, 14, 15 | Forwarding, TE, VPN, Carrier |
-| **Segment Routing** | Module 06, 14, 15 | Routing, SRv6, Internet Arch |
-| **P4** | Module 11, 14, 16 (eBPF) | SmartNICs, Prog. Data Plane |
-| **eBPF/XDP** | Module 11, 07, 16 (DPDK, Kernel) | SmartNICs, Transport, Kernel |
-| **DPDK** | Module 03, 11, 16 (Kernel) | Physical, SmartNICs, Kernel |
-| **Kernel Networking** | Module 05, 07, 14, 16 (eBPF) | IP Stack, TCP, Containers |
-| **NFV** | Module 14, 16 (SDN), 11 | Cloud/VNF, SDN, VNF Appliances |
-| **SDN** | Module 06, 14, 16 (P4Runtime) | Control Plane, Controller |
-| **Intent-Based** | Module 13, 14, 16 (Assurance) | Management, GitOps |
-| **INT** | Module 12, 13, 16 (P4) | Telemetry, Monitoring |
-| **TSN/DetNet** | Module 04, 11, 17 | Ethernet, Industrial, 6G |
 
 ---
 
@@ -209,5 +194,25 @@ After completing Module 16, proceed to:
 [<< Home](../../README.md) | [Next: Module 17 - Future Networks](../../17-future-networks/README.md)
 
 ---
+
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| MPLS & MPLS-TE | [Module 05](../05-network-layer/README.md), [Module 06](../06-routing/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 15](../15-modern-internet-architecture/README.md) | IP forwarding, Routing, Cloud networking, Internet architecture |
+| Segment Routing (SR-MPLS, SRv6) | [Module 06](../06-routing/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 15](../15-modern-internet-architecture/README.md) | Routing protocols, VXLAN/EVPN, Internet BGP |
+| P4 Data Plane Programming | [Module 11](../11-network-devices-and-infrastructure/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | SmartNICs/DPUs, Cloud networking, eBPF/XDP |
+| eBPF/XDP Networking | [Module 11](../11-network-devices-and-infrastructure/README.md), [Module 07](../07-transport-layer/README.md), [Module 16](../16-advanced-networking/README.md#05-dpdk-high-performance) | SmartNICs/DPUs, Transport layer, DPDK |
+| DPDK High Performance | [Module 03](../03-physical-layer/README.md), [Module 11](../11-network-devices-and-infrastructure/README.md), [Module 16](../16-advanced-networking/README.md#06-linux-kernel-networking) | Physical layer, Network devices, Kernel networking |
+| Linux Kernel Networking | [Module 05](../05-network-layer/README.md), [Module 07](../07-transport-layer/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | IP stack, TCP/UDP, Cloud CNI, eBPF |
+| Network Function Virtualization (NFV) | [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 16](../16-advanced-networking/README.md#08-software-defined-networking), [Module 11](../11-network-devices-and-infrastructure/README.md) | Cloud/VNF, SDN, Network devices |
+| Software-Defined Networking (SDN) | [Module 06](../06-routing/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 16](../16-advanced-networking/README.md#03-data-plane-programming-p4) | Control plane, Cloud controller, P4Runtime |
+| Intent-Based Networking | [Module 13](../13-network-management-and-troubleshooting/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md), [Module 16](../16-advanced-networking/README.md#09-intent-based-networking) | Management/automation, Cloud GitOps, Intent compilation |
+| In-Band Network Telemetry (INT) | [Module 12](../12-network-performance/README.md), [Module 13](../13-network-management-and-troubleshooting/README.md), [Module 16](../16-advanced-networking/README.md#03-data-plane-programming-p4) | Performance measurement, Monitoring, P4 |
+| Time-Sensitive Networking (TSN) / DetNet | [Module 04](../04-data-link-layer/README.md), [Module 11](../11-network-devices-and-infrastructure/README.md), [Module 17](../17-emerging-networking/README.md) | Ethernet switching, Industrial networks, 6G/emerging |
+
+---
+
+
 
 *Last updated: 2027 | Part of "Computer Networks: From Zero to Advanced"*

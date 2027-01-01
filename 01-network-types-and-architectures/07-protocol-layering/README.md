@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Protocol Layering
+
+[← Previous Topic](../06-service-models/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-internet-architecture/README.md)
+
+---
+
 # 01.7 Protocol Layering
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 7 of 8 | **Estimated Time:** 60 min
@@ -12,29 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Compare OSI 7-layer vs TCP/IP 4/5-layer models
 - [ ] Trace encapsulation/decapsulation: headers, trailers, PDUs at each layer
 - [ ] Identify cross-layer interactions where strict layering breaks (ECN, PMTUD, TCP-MD5, QUIC)
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [06. Service Models](../06-service-models/README.md) | [Module 01: Network Types & Architectures](../README.md) | [08. Internet Architecture](../08-internet-architecture/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.7 Protocol Layering**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [02 Network Models](../02-network-models/README.md) | OSI / TCP/IP Deep Dive | This topic introduces; Module 02 goes deep |
-| [03 Physical Layer](../03-physical-layer/README.md) | Layer 1 Details | Encoding, media, signals |
-| [04 Data Link Layer](../04-data-link-layer/README.md) | Layer 2 Details | Framing, MAC, switching |
-| [05 Network Layer](../05-network-layer/README.md) | Layer 3 Details | IP, routing, addressing |
-| [07 Transport Layer](../07-transport-layer/README.md) | Layer 4 Details | TCP, UDP, QUIC |
-| [08 Application Layer](../08-application-layer/README.md) | Layer 7 Details | DNS, HTTP, TLS |
 
 ---
 
@@ -285,8 +272,13 @@ graph TB
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Models (Module 02)](../02-network-models/README.md) | Models | Layering principles |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#017-protocol-layering)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: Service Models](../06-service-models/README.md)** | **[➡ Next: Internet Architecture →](../08-internet-architecture/README.md)** | **[🔗 Deep Dive: Module 02 Network Models →](../02-network-models/README.md)**
-
+**[⬆ Back to Top](#protocol-layering)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-service-models/README.md)** | **[Next →](../08-internet-architecture/README.md)**
 </div>

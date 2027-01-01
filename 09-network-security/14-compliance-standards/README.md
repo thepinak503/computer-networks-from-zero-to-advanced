@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 14. Compliance & Standards
+
+[← Previous Topic](../13-incident-response/README.md)
+[Module Index](../README.md)
+[Next Topic →](../15-emerging-threats/README.md)
+
+---
+
 # 14. Compliance & Standards
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Compliance & Standards**
@@ -204,20 +214,6 @@ audit-evidence/
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Incident Response](../13-incident-response/README.md) | 09 | **Previous topic** — IR required by all frameworks |
-| [Security Monitoring](../12-security-monitoring-siem/README.md) | 09 | SIEM for audit logging, monitoring |
-| [Network Segmentation](../10-network-segmentation/README.md) | 09 | Segmentation for PCI, NIST SC-7 |
-| [Cryptography Foundations](../02-cryptography-foundations/README.md) | 09 | Encryption standards (FIPS, TLS versions) |
-| [Cloud Networking](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Cloud compliance (CSPM, shared responsibility) |
-| [Zero Trust](../07-zero-trust-architecture/README.md) | 09 | ZT aligns with modern frameworks (NIST, CIS) |
-| [Emerging Threats](../15-emerging-threats/README.md) | 09 | New compliance areas (AI, supply chain) |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -231,10 +227,14 @@ audit-evidence/
 | FedRAMP | [fedramp.gov](https://www.fedramp.gov) |
 | STIGs | [public.cyber.mil/stigs](https://public.cyber.mil/stigs) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud compliance |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Documentation | Audit trails |
 
-| Previous | Next |
-|----------|------|
-| [13. Incident Response](../13-incident-response/README.md) | [15. Emerging Threats](../15-emerging-threats/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#14-compliance-standards)** | **[📖 Module Index](../README.md)** | **[← Previous](../13-incident-response/README.md)** | **[Next →](../15-emerging-threats/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 06. VPNs — IPsec, SSL/TLS, WireGuard
+
+[← Previous Topic](../05-intrusion-detection-prevention/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-zero-trust-architecture/README.md)
+
+---
+
 # 06. VPNs — IPsec, SSL/TLS, WireGuard
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **VPNs**
@@ -280,20 +290,6 @@ graph TB
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [IDS/IPS](../05-intrusion-detection-prevention/README.md) | 09 | **Previous topic** — Inspect VPN traffic after decryption |
-| [Zero Trust Architecture](../07-zero-trust-architecture/README.md) | 09 | VPN as legacy remote access; ZTNA replaces |
-| [IPsec Deep Dive](../../05-network-layer/15-ipsec/README.md) | 05 | **Module 05** — Protocol details, AH/ESP headers |
-| [WireGuard in Cloud](../../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | 14 | Cloud-managed WireGuard (Tailscale, Netmaker) |
-| [Transport Layer Security](../../07-transport-layer/README.md) | 07 | DTLS for SSL VPN (AnyConnect, OpenVPN) |
-| [Cryptography Foundations](../02-cryptography-foundations/README.md) | 09 | Algorithms: ChaCha20-Poly1305, Curve25519, HKDF |
-| [SD-WAN](../../16-advanced-networking/README.md) | 16 | VPN as underlay for SD-WAN overlay |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -307,10 +303,15 @@ graph TB
 | NIST SP 800-77 Rev. 1 | [IPsec VPN Guide](https://csrc.nist.gov/publications/detail/sp/800-77/rev-1/final) |
 | NIST SP 800-113 | [SSL VPN Guide](https://csrc.nist.gov/publications/detail/sp/800-113/final) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ipsec | IPsec VPN |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tls | SSL VPN |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Mobile | Mobile VPN |
 
-| Previous | Next |
-|----------|------|
-| [05. Intrusion Detection/Prevention](../05-intrusion-detection-prevention/README.md) | [07. Zero Trust Architecture](../07-zero-trust-architecture/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#06-vpns-ipsec-ssltls-wireguard)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-intrusion-detection-prevention/README.md)** | **[Next →](../07-zero-trust-architecture/README.md)**
+</div>

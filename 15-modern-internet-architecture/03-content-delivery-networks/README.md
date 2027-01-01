@@ -1,21 +1,16 @@
-# 03. Content Delivery Networks (CDNs)
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 03. Content Delivery Networks (CDNs)
 
-[Home](../../README.md) > [Module 15](../README.md) > Content Delivery Networks
+[← Previous Topic](../02-autonomous-systems-peering/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-dns-infrastructure-scale/README.md)
 
 ---
 
-## Navigation
+# 03. Content Delivery Networks (CDNs)
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [02. Autonomous Systems & Peering](../02-autonomous-systems-peering/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [04. DNS Infrastructure at Scale](../04-dns-infrastructure-scale/README.md) |
-
-## Related Topics
-
-- [Module 05: Anycast & Load Balancing](../../05-anycast-load-balancing/README.md) — Anycast routing, ECMP, L4/L7 load balancers
-- [Module 08: HTTP & Caching](../../08-http-web-protocols/04-http-caching/README.md) — Cache-Control, ETags, stale-while-revalidate
-- [Module 11: Data Center & IXP Infrastructure — Load Balancers](../../11-data-center-ixp-infrastructure/03-load-balancers/README.md) — L4/L7 LB architecture, consistent hashing
-- [Module 12: Network Performance & Optimization](../../12-network-performance-optimization/README.md) — Latency optimization, throughput, Core Web Vitals
+[Home](../../README.md) > [Module 15](../README.md) > Content Delivery Networks
 
 ---
 
@@ -258,3 +253,7 @@ graph TB
 ---
 
 *Previous: [02. Autonomous Systems & Peering](../02-autonomous-systems-peering/README.md) | Next: [04. DNS Infrastructure at Scale](../04-dns-infrastructure-scale/README.md)*
+
+<div align="center">
+**[⬆ Back to Top](#03-content-delivery-networks-cdns)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-autonomous-systems-peering/README.md)** | **[Next →](../04-dns-infrastructure-scale/README.md)**
+</div>

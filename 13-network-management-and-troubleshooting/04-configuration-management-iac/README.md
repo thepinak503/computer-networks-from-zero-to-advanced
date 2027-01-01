@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Configuration Management & IaC
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Configuration Management & Infrastructure as Code
+
+[← Previous Topic](../03-modern-management-netconf-restconf-gnmi/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-monitoring-observability/README.md)
 
 ---
 
@@ -907,22 +913,16 @@ vault_radius_secret: "radius-secret"
   run: echo "${{ steps.secrets.outputs.network/production/ansible }}" > .vault_pass
 ```
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Devices | Device management |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud management |
+| [Network Security (Module 09)](../09-network-security/README.md) | Monitoring | Security management |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Documentation | NetBox IaC |
 
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Terraform/Ansible for Cloud](../14-cloud-networking/04-terraform-ansible-cloud/README.md) | 14 | Cloud-specific IaC patterns |
-| [GitOps](../16-advanced-topics/04-gitops/README.md) | 16 | Advanced GitOps patterns |
-| [Modern Management Protocols](../03-modern-management-netconf-restconf-gnmi/README.md) | 13 | NETCONF/RESTCONF/gNMI for config deployment |
 
----
-
-## Navigation
-
-👈 **Previous:** [Modern Management: NETCONF/RESTCONF/gNMI](../03-modern-management-netconf-restconf-gnmi/README.md)
-
-👉 **Next:** [Monitoring & Observability](../05-monitoring-observability/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+<div align="center">
+**[⬆ Back to Top](#configuration-management-infrastructure-as-code)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-modern-management-netconf-restconf-gnmi/README.md)** | **[Next →](../05-monitoring-observability/README.md)**
+</div>

@@ -144,6 +144,20 @@ By the end of this module, you will be able to:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Signals & Encoding | [Module 02](../02-network-models/README.md#026-physical-layer-l1), [Module 04](../04-data-link-layer/README.md#0421-media-access-control-mac) | Physical layer service to Data Link layer |
+| Transmission Media (Copper/Fiber/Wireless) | [Module 04](../04-data-link-layer/README.md#0430-ethernet), [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 11](../11-network-devices-and-infrastructure/README.md#116-optics--transceivers) | Media → Ethernet → Wi-Fi/Cellular → Optics |
+| Multiplexing (FDM/TDM/WDM) | [Module 04](../04-data-link-layer/README.md#0429-channelization), [Module 10](../10-wireless-and-mobile-networks/README.md#101-wireless-fundamentals) | Physical multiplexing → MAC channelization → OFDMA |
+| Shannon/Nyquist Capacity | [Module 12](../12-network-performance/README.md#121-performance-fundamentals) | Theoretical limits → practical performance engineering |
+| Physical Layer Standards | [Module 11](../11-network-devices-and-infrastructure/README.md#116-optics--transceivers), [Module 16](../16-advanced-networking/README.md#03-p4-data-plane-programming) | Ethernet PHY → Optics → Programmable PHY |
+
+---
+
+
+
 <div align="center">
 
 **[⬆ Back to Top](#module-03-physical-layer)** | **[📖 Previous Module](../02-network-models/README.md)** | **[📖 Next Module →](../04-data-link-layer/README.md)** | **[🏠 Repository Root](../README.md)**

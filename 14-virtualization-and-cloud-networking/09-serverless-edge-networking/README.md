@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Serverless & Edge Networking
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Serverless & Edge Networking
 
-# Serverless & Edge Networking
-
-**Serverless** = functions-as-a-service (FaaS) with automatic scaling, no server management. **Edge** = compute at PoPs close to users. Both require specialized networking: **cold start optimization**, **VPC integration**, **global routing**, **HTTP/3**, and **distributed state**.
+[← Previous Topic](../08-multi-cloud-hybrid/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-data-center-interconnect/README.md)
 
 ---
 
@@ -265,16 +267,6 @@ graph TB
 
 ---
 
-## Related Topics
-
-- [Module 08: HTTP/3](../08-application-layer/03-http1-http2-http3/README.md) — HTTP/3, QUIC fundamentals
-- [Module 15: CDN & Edge](../15-modern-internet-architecture/03-content-delivery-networks/README.md) — CDN architecture, caching
-- [Module 16: Edge Computing](../16-advanced-networking/README.md) — Edge computing patterns
-- [Cloud Networking](07-cloud-networking/README.md) — VPC integration for serverless
-- [Multi-Cloud & Hybrid](08-multi-cloud-hybrid/README.md) — Edge across clouds
-
----
-
 ## Quick Comparison: Choosing Edge Platform
 
 | Requirement | Recommended |
@@ -289,4 +281,15 @@ graph TB
 
 ---
 
-**Previous:** [Multi-Cloud & Hybrid](08-multi-cloud-hybrid/README.md) | **Next:** [Data Center Interconnect (DCI)](10-data-center-interconnect/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Emerging | Serverless protocols |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Edge | Edge computing |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | Edge QUIC |
+
+
+<div align="center">
+**[⬆ Back to Top](#serverless-edge-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-multi-cloud-hybrid/README.md)** | **[Next →](../10-data-center-interconnect/README.md)**
+</div>

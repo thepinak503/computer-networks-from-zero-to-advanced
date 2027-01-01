@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Email Protocols — SMTP, IMAP, POP3
+
+[← Previous Topic](../04-tls-ssl/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-file-transfer/README.md)
+
+---
+
 # Email Protocols — SMTP, IMAP, POP3
 
 > **Module 08** | **Topic 05** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Email Protocols**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← TLS/SSL](../04-tls-ssl/README.md) | [Module 08: Application Layer](../README.md) | [File Transfer →](../06-file-transfer/README.md) |
-
----
-
-## Related Topics
-
-- [TLS/SSL](../04-tls-ssl/README.md) — STARTTLS, implicit TLS for email
-- [DNS](../02-dns/README.md) — MX records, SPF/DKIM/DMARC in TXT records
-- [Module 09: Network Security](../../09-network-security/README.md) — DKIM, SPF, DMARC, encryption
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — TCP foundations
 
 ---
 
@@ -426,10 +417,14 @@ openssl s_client -connect smtp.example.com:587 -starttls smtp
 - [RFC 7489](https://tools.ietf.org/html/rfc7489) — DMARC
 - [RFC 8461](https://tools.ietf.org/html/rfc8461) — MTA-STS
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Nat | Email through NAT |
+| [Network Security (Module 09)](../09-network-security/README.md) | Spam | Email security |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← TLS/SSL](../04-tls-ssl/README.md) | [Module 08: Application Layer](../README.md) | [File Transfer →](../06-file-transfer/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#email-protocols-smtp-imap-pop3)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-tls-ssl/README.md)** | **[Next →](../06-file-transfer/README.md)**
+</div>

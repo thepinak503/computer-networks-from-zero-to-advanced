@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Data Center Topologies
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Data Center Topologies
+
+[← Previous Topic](../06-cabling-structured-wiring/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-power-cooling/README.md)
 
 ---
 
@@ -386,17 +392,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Data Center Ethernet (PFC, ETS, DCBX)** | [Module 04](../04-data-link-layer/14-data-center-ethernet/README.md) | Lossless Ethernet for storage |
-| **Routing / ECMP** | [Module 06](../06-routing/07-routing-metrics-path-selection/README.md) | ECMP hashing in leaf-spine |
-| **Segment Routing** | [Module 06](../06-routing/12-segment-routing/README.md) | SR in data center fabric |
-| **VXLAN/EVPN** | [Module 14](../14-virtualization-and-cloud-networking/02-vxlan-evpn/README.md) | Overlay on leaf-spine underlay |
-| **Cloud Networking** | [Module 14](../14-virtualization-and-cloud-networking/07-cloud-networking/README.md) | VPC/VNet topologies |
-| **Time-Sensitive Networking (TSN)** | [Module 16](../16-advanced-networking/11-time-sensitive-networking/README.md) | Deterministic DC fabrics |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -544,26 +539,6 @@ show platform fm6000 ecmp 10.0.1.1
 
 ---
 
-## 📖 Further Reading
-
-### Architecture Papers
-- "A Scalable, Commodity Data Center Network Architecture" (Al-Fares et al., SIGCOMM 2008) - Fat-tree
-- "Jellyfish: Networking Data Centers Randomly" (Singla et al., NSDI 2012)
-- "BCube: A High Performance, Server-centric Network Architecture" (Guo et al., SIGCOMM 2009)
-- "Cisco Silicon One Architecture" - Disaggregated cell fabric
-
-### Vendor Design Guides
-- [Arista Leaf-Spine Design Guide](https://www.arista.com/assets/data/pdf/Design-Guides/Leaf-Spine-Design-Guide.pdf)
-- [Cisco Nexus 9000 Leaf-Spine](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/sw/design_guide/b_N9K_Design_Guide.html)
-- [Juniper QFX Series Fabric Design](https://www.juniper.net/documentation/us/en/software/qfx/qfx-fabric-design/topics/concept/fabric-design-overview.html)
-- [NVIDIA Spectrum Ethernet Fabric](https://www.nvidia.com/en-us/networking/ethernet-switching/spectrum/)
-
-### Tools
-- [NetBox](https://netbox.dev/) - DCIM with topology visualization
-- [Nautobot](https://nautobot.com/) - Network automation platform
-- [GraphViz](https://graphviz.org/) - Topology diagramming
-- [Draw.io](https://draw.io/) - Network diagrams
-
 ---
 
 ## 🔄 Navigation
@@ -575,3 +550,16 @@ show platform fm6000 ecmp 10.0.1.1
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Vxlan | DC overlay |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | P4 in DC |
+| [Performance (Module 12)](../12-network-performance/README.md) | Te | DC traffic engineering |
+
+
+<div align="center">
+**[⬆ Back to Top](#data-center-topologies)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-cabling-structured-wiring/README.md)** | **[Next →](../08-power-cooling/README.md)**
+</div>

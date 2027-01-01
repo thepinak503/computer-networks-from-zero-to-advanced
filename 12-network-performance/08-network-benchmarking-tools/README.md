@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **08. Network Benchmarking Tools**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Network Benchmarking Tools
+
+[← Previous Topic](../07-traffic-engineering-performance/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-performance-troubleshooting/README.md)
 
 ---
 
@@ -250,19 +256,15 @@ fig2.write_html('results/latency_trends.html')
 | **Background traffic** | Noise | Isolate test VLAN, `tc qdisc` shape |
 | **Clock sync** | OWAMP invalid | PTP/NTP stratum 1 |
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Nic | NIC benchmarking |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP benchmarking |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Packet Analysis | Wireshark analysis |
 
-- [Module 11: Network Device Testing Tools](../../11-network-devices-architecture/README.md) — Hardware test tools
-- [Module 13: Monitoring & Observability](../../13-network-monitoring/README.md) — Continuous benchmarking
-- [Module 16: Advanced Benchmarking](../../16-advanced-topics/README.md) — DPDK, XDP, eBPF tools
-- [01. Performance Metrics](./01-performance-metrics-measurement/README.md) — Metric definitions
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [07. Traffic Engineering →](./07-traffic-engineering-performance/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [09. Performance Troubleshooting →](./09-performance-troubleshooting/README.md) |
+<div align="center">
+**[⬆ Back to Top](#network-benchmarking-tools)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-traffic-engineering-performance/README.md)** | **[Next →](../09-performance-troubleshooting/README.md)**
+</div>

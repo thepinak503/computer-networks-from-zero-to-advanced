@@ -1,28 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> Interplanetary Networking
+
+[← Previous Topic](../01-quantum-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-underwater-acoustic-networks/README.md)
+
+---
+
 # Interplanetary Networking
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 2 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [01 Quantum Networking](../01-quantum-networking/README.md) | [Module 17 Overview](../README.md) | [03 Underwater Acoustic Networks](../03-underwater-acoustic-networks/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > Interplanetary Networking
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 05](../../05-network-layer/README.md) | Network Layer (IP) | Bundle Protocol (BPv7) replaces IP for DTN |
-| [Module 07](../../07-transport-layer/README.md) | Delay-Tolerant Transport | TCP fails at interplanetary delays; LTP, TCPCL, BP |
-| [Module 10](../../10-wireless-and-mobile-networks/README.md) | Satellite & Space | Deep space links, relay orbiters, optical comms |
-| [Module 15](../../15-advanced-topics/README.md) | Resilience & Future Internet | DTN architecture, space internet architecture |
-| [Module 17](../03-underwater-acoustic-networks/README.md) | Underwater Acoustic | Shared DTN challenges: high delay, disruption, asymmetry |
 
 ---
 
@@ -382,3 +370,16 @@ print(f"Earliest delivery: {result/3600:.2f} hours" if result else "No route")
 ---
 
 *Next: [Underwater Acoustic Networks](../03-underwater-acoustic-networks/README.md) — Networking in the ocean with acoustic physics constraints.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Satellite | Space networking |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Dccp | Delay-tolerant transport |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Resilience | Extreme resilience |
+
+
+<div align="center">
+**[⬆ Back to Top](#interplanetary-networking)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-quantum-networking/README.md)** | **[Next →](../03-underwater-acoustic-networks/README.md)**
+</div>

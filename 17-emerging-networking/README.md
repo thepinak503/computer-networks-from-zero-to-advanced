@@ -71,18 +71,6 @@ This module explores the **frontiers of networking research and emerging technol
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Related Modules | Connection |
-|-------|----------------|------------|
-| Quantum Networking | [Module 03](../03-physical-layer/README.md), [Module 09](../09-network-security/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md) | Physical layer quantum optics, post-quantum cryptography, satellite QKD |
-| Interplanetary Networking | [Module 05](../05-network-layer/README.md), [Module 07](../07-transport-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 15](../15-modern-internet-architecture/README.md) | IP in space, delay-tolerant transport, satellite links, internet resilience |
-| Underwater Acoustic | [Module 03](../03-physical-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md) | Acoustic propagation physics, wireless propagation challenges |
-| Molecular Communication | [Module 03](../03-physical-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 17.5](./05-neuromorphic-brain-computer-interfaces/README.md) | Nanoscale physics, IoT bio-sensors, neural signaling |
-| Neuromorphic/BCI | [Module 03](../03-physical-layer/README.md), [Module 16](../16-advanced-networking/README.md), [Module 17.4](./04-molecular-nanoscale-communication/README.md) | Spike-based signals, TSN/DetNet for real-time, neural interfaces |
-| 6G & Beyond | [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 16](../16-advanced-networking/README.md), [Module 17.8](./08-ai-ml-for-networking/README.md) | 5G evolution, AI/ML integration, programmable data planes |
-| Network Coding/ICN | [Module 05](../05-network-layer/README.md), [Module 08](../08-application-layer/README.md), [Module 15](../15-modern-internet-architecture/README.md) | Multicast/anycast, content delivery, future internet architectures |
-| AI/ML for Networking | [Module 12](../12-network-performance/README.md), [Module 13](../13-network-management-and-troubleshooting/README.md), [Module 16](../16-advanced-networking/README.md), [Module 15](../15-modern-internet-architecture/README.md) | Performance analytics, anomaly detection, intent-based networking, traffic engineering |
 
 ---
 
@@ -195,5 +183,22 @@ Congratulations on completing the **Computer Networks: Zero to Advanced** curric
 </div>
 
 ---
+
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Quantum Networking | [Module 03](../03-physical-layer/README.md), [Module 09](../09-network-security/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md) | Physical layer quantum optics, post-quantum cryptography, satellite QKD |
+| Interplanetary Networking | [Module 05](../05-network-layer/README.md), [Module 07](../07-transport-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 15](../15-modern-internet-architecture/README.md) | IP in space, delay-tolerant transport, satellite links, internet resilience |
+| Underwater Acoustic | [Module 03](../03-physical-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md) | Acoustic propagation physics, wireless propagation challenges |
+| Molecular Communication | [Module 03](../03-physical-layer/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 17.5](./05-neuromorphic-brain-computer-interfaces/README.md) | Nanoscale physics, IoT bio-sensors, neural signaling |
+| Neuromorphic/BCI | [Module 03](../03-physical-layer/README.md), [Module 16](../16-advanced-networking/README.md), [Module 17.4](./04-molecular-nanoscale-communication/README.md) | Spike-based signals, TSN/DetNet for real-time, neural interfaces |
+| 6G & Beyond | [Module 10](../10-wireless-and-mobile-networks/README.md), [Module 16](../16-advanced-networking/README.md), [Module 17.8](./08-ai-ml-for-networking/README.md) | 5G evolution, AI/ML integration, programmable data planes |
+| Network Coding/ICN | [Module 05](../05-network-layer/README.md), [Module 08](../08-application-layer/README.md), [Module 15](../15-modern-internet-architecture/README.md) | Multicast/anycast, content delivery, future internet architectures |
+| AI/ML for Networking | [Module 12](../12-network-performance/README.md), [Module 13](../13-network-management-and-troubleshooting/README.md), [Module 16](../16-advanced-networking/README.md), [Module 15](../15-modern-internet-architecture/README.md) | Performance analytics, anomaly detection, intent-based networking, traffic engineering |
+
+---
+
+
 
 *"The network is the computer — and the computer is becoming the network."* — **Sun Microsystems / Modern Cloud-Native Reality**

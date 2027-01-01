@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Circuit vs Packet Switching
+
+[← Previous Topic](../03-network-topologies/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-connection-oriented-vs-connectionless/README.md)
+
+---
+
 # 01.4 Circuit vs Packet Switching
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 4 of 8 | **Estimated Time:** 45 min
@@ -12,27 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Compare resource utilization, latency, jitter, and failure behavior
 - [ ] Understand statistical multiplexing and why it enables the Internet
 - [ ] Trace the evolution: circuit → packet → cell (ATM) → modern packet/MPLS/SR
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [03. Network Topologies](../03-network-topologies/README.md) | [Module 01: Network Types & Architectures](../README.md) | [05. Connection-Oriented vs Connectionless](../05-connection-oriented-vs-connectionless/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.4 Circuit vs Packet Switching**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [03 Physical Layer](../03-physical-layer/README.md) | Encoding / Multiplexing | FDM/TDM (circuit) vs statistical mux (packet) |
-| [06 Routing](../06-routing/README.md) | Forwarding vs Switching | Packet forwarding decisions per hop |
-| [07 Transport Layer](../07-transport-layer/README.md) | TCP/UDP | Transport over packet-switched network |
-| [16 Advanced Networking](../16-advanced-networking/README.md) | MPLS / Segment Routing | Label switching = virtual circuits over packet |
 
 ---
 
@@ -268,8 +257,14 @@ sequenceDiagram
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | IP forwarding vs L2 switching |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Functions | Circuit vs packet switching |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#014-circuit-vs-packet-switching)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: Network Topologies](../03-network-topologies/README.md)** | **[➡ Next: Connection-Oriented vs Connectionless →](../05-connection-oriented-vs-connectionless/README.md)**
-
+**[⬆ Back to Top](#circuit-vs-packet-switching)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-network-topologies/README.md)** | **[Next →](../05-connection-oriented-vs-connectionless/README.md)**
 </div>

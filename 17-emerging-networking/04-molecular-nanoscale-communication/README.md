@@ -1,27 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> Molecular & Nanoscale Communication
+
+[← Previous Topic](../03-underwater-acoustic-networks/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-neuromorphic-brain-computer-interfaces/README.md)
+
+---
+
 # Molecular & Nanoscale Communication
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 4 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [03 Underwater Acoustic Networks](../03-underwater-acoustic-networks/README.md) | [Module 17 Overview](../README.md) | [05 Neuromorphic & Brain-Computer Interfaces](../05-neuromorphic-brain-computer-interfaces/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > Molecular & Nanoscale Communication
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 03](../../03-physical-layer/README.md) | Physical Layer | Molecular transducers, diffusion channel, Brownian noise |
-| [Module 10](../../10-wireless-and-mobile-networks/README.md) | IoT & Wireless | Nanonetworks as ultimate IoT, in-body networks |
-| [Module 17](../05-neuromorphic-brain-computer-interfaces/README.md) | Neuromorphic | Molecular signaling in synapses, neural dust |
-| [Module 17](../08-ai-ml-for-networking/README.md) | AI/ML | ML for molecular channel estimation, nanomachine control |
 
 ---
 
@@ -365,3 +354,16 @@ print(f"Detected:{detected}")
 ---
 
 *Next: [Neuromorphic & Brain-Computer Interfaces](../05-neuromorphic-brain-computer-interfaces/README.md) — Neural signaling and brain-computer communication.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Physical | Molecular PHY |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Emerging | Molecular comm |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Iot | Nano-IoT |
+
+
+<div align="center">
+**[⬆ Back to Top](#molecular-nanoscale-communication)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-underwater-acoustic-networks/README.md)** | **[Next →](../05-neuromorphic-brain-computer-interfaces/README.md)**
+</div>

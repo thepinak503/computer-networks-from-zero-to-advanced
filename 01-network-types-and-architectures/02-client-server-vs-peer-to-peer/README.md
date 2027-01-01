@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Client-Server vs Peer-to-Peer
+
+[← Previous Topic](../01-pan-lan-man-wan/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-network-topologies/README.md)
+
+---
+
 # 01.2 Client-Server vs Peer-to-Peer
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 2 of 8 | **Estimated Time:** 45 min
@@ -12,26 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Identify trade-offs: scalability, fault tolerance, management, security
 - [ ] Recognize hybrid architectures in modern systems
 - [ ] Select appropriate architecture for a given use case
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [01. PAN / LAN / MAN / WAN](../01-pan-lan-man-wan/README.md) | [Module 01: Network Types & Architectures](../README.md) | [03. Network Topologies](../03-network-topologies/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.2 Client-Server vs Peer-to-Peer**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [08 Application Layer](../08-application-layer/README.md) | Application Paradigms | Client-server, P2P, hybrid at application layer |
-| [15 Modern Internet Architecture](../15-modern-internet-architecture/README.md) | CDNs / Edge Computing | Client-server at massive scale with edge distribution |
-| [16 Advanced Networking](../16-advanced-networking/README.md) | Service Mesh | Client-server with sidecar proxies |
 
 ---
 
@@ -295,8 +285,13 @@ graph TB
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Paradigms | Application architectures |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#012-client-server-vs-peer-to-peer)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: PAN/LAN/MAN/WAN](../01-pan-lan-man-wan/README.md)** | **[➡ Next: Network Topologies →](../03-network-topologies/README.md)**
-
+**[⬆ Back to Top](#client-server-vs-peer-to-peer)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-pan-lan-man-wan/README.md)** | **[Next →](../03-network-topologies/README.md)**
 </div>

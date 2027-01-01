@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **05. Explicit Congestion Notification (ECN)**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Explicit Congestion Notification
+
+[← Previous Topic](../04-active-queue-management/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-quality-of-service/README.md)
 
 ---
 
@@ -188,19 +194,15 @@ ss -ti | grep ecn
 | **FQ-CoDel/CAKE** | Per-flow marking, preserves flow isolation |
 | **DualQ (L4S)** | L4S queue marks, Classic queue drops |
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Congestion | TCP algorithms |
+| [Routing (Module 06)](../06-routing/README.md) | Te | Congestion-aware TE |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ecn | ECN marking |
 
-- [Module 05: IP Header & ECN Bits](../../05-ip-protocol/README.md) — IP ECN field definition
-- [Module 07: TCP ECN Implementation](../../07-tcp-congestion-control/README.md) — TCP state machine details
-- [Module 16: L4S & Scalable Congestion Control](../../16-advanced-topics/README.md) — Next-gen ECN
-- [04. Active Queue Management](./04-active-queue-management/README.md) — AQM marking logic
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [04. Active Queue Management →](./04-active-queue-management/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [06. Quality of Service →](./06-quality-of-service/README.md) |
+<div align="center">
+**[⬆ Back to Top](#explicit-congestion-notification)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-active-queue-management/README.md)** | **[Next →](../06-quality-of-service/README.md)**
+</div>

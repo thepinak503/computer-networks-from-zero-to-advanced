@@ -1,6 +1,15 @@
-# 10.1 Wireless Fundamentals
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Wireless Fundamentals
 
-> **"Wireless is just physics with a marketing budget. The spectrum doesn't care about your business model."**
+[← Previous Topic](../README.md)
+[Module Index](../README.md)
+[Next Topic →](../02-wifi-evolution/README.md)
+
+---
+
+# 10.1 Wireless Fundamentals
+**
 
 ---
 
@@ -314,23 +323,6 @@ Fade Margin = SNR - Required SNR for target BER/modulation
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Physical Layer Basics** | [Module 03](../03-physical-layer/README.md) | Signals, modulation, bandwidth, Shannon |
-| **Transmission Media** | [03.2](../03-physical-layer/02-transmission-media/README.md) | Wireless as unguided media |
-| **Spread Spectrum** | [03.6](../03-physical-layer/06-spread-spectrum/README.md) | FHSS/DSSS foundations for Wi-Fi/Bluetooth |
-| **Modulation** | [03.7](../03-physical-layer/07-modulation/README.md) | ASK/FSK/PSK/QAM → wireless constellations |
-| **MAC: Random Access** | [04.5](../04-data-link-layer/05-mac-random-access/README.md) | CSMA/CA foundation for Wi-Fi |
-| **MAC: Channelization** | [04.7](../04-data-link-layer/07-mac-channelization/README.md) | FDMA/TDMA/CDMA/OFDMA → cellular/Wi-Fi |
-| **Wi-Fi Data Link** | [04.13](../04-data-link-layer/13-wifi-data-link/README.md) | 802.11 MAC preview |
-| **Wireless Physical Layer** | [03.12](../03-physical-layer/12-wireless-physical-layer/README.md) | OFDM, MIMO, beamforming preview |
-| **Cellular Architecture** | [10.4](04-cellular-architecture/README.md) | RAN propagation, link budget |
-| **5G NR** | [10.5](05-5g-deep-dive/README.md) | mmWave, massive MIMO, beamforming |
-| **Satellite Links** | [10.7](07-satellite-networks/README.md) | FSPL, atmospheric effects, Doppler |
-| **Wireless Planning** | [10.11](11-wireless-planning-optimization/README.md) | Site surveys, propagation modeling |
-
 ---
 
 ## 🧪 Hands-On: Link Budget Calculator
@@ -398,5 +390,16 @@ for k, v in result.items():
 | [WINNER II Channel Models](https://www.ist-winner.org/WINNER2-Deliverables/) | Report | MIMO channel models |
 
 ---
+** — *Next: [Wi-Fi Evolution](../02-wifi-evolution/README.md)*
 
-> **"In wireless, the channel is not a pipe — it's a hostile environment that fights back. Your job is to make peace with physics."** — *Next: [Wi-Fi Evolution](../02-wifi-evolution/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Wireless Physical | Wireless PHY |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Wifi Data Link | 802.11 MAC |
+
+
+<div align="center">
+**[⬆ Back to Top](#wireless-fundamentals)** | **[📖 Module Index](../README.md)** | **[← Previous](../README.md)** | **[Next →](../02-wifi-evolution/README.md)**
+</div>

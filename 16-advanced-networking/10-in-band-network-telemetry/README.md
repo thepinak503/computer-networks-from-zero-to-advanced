@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **In-Band Network Telemetry (INT)**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> In-Band Network Telemetry (INT)
 
-[<< Previous: Intent-Based Networking](../09-intent-based-networking/README.md) | [Module 16 Index](../README.md) | [Next: Time-Sensitive Networking >>](../11-time-sensitive-networking/README.md)
+[← Previous Topic](../09-intent-based-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-time-sensitive-networking/README.md)
 
 ---
 
@@ -416,3 +420,7 @@ docker run -d --name clickhouse -p 8123:8123 -p 9000:9000 \
 ---
 
 [<< Previous: Intent-Based Networking](../09-intent-based-networking/README.md) | [Module 16 Index](../README.md) | [Next: Time-Sensitive Networking >>](../11-time-sensitive-networking/README.md)
+
+<div align="center">
+**[⬆ Back to Top](#in-band-network-telemetry-int)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-intent-based-networking/README.md)** | **[Next →](../11-time-sensitive-networking/README.md)**
+</div>

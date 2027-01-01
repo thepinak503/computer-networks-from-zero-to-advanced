@@ -425,6 +425,23 @@ Better: Use ER4 or check actual Tx power
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Switch Architecture (ASIC, TCAM, Buffer, Pipeline) | [Module 04](../04-data-link-layer/README.md#0433-mac-learning), [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 14](../14-virtualization-and-cloud-networking/README.md#142-vxlan-data-plane--control-plane) | MAC learning → IP forwarding → VXLAN/EVPN overlay |
+| Router Architecture (Control Plane vs Data Plane) | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 06](../06-routing/README.md#063-router-architecture), [Module 15](../15-modern-internet-architecture/README.md#153-bgp-in-the-global-internet) | IP forwarding → Routing protocols → Internet BGP |
+| Firewall Generations & NGFW | [Module 09](../09-network-security/README.md#094-firewall-technologies), [Module 13](../13-network-management-and-troubleshooting/README.md#138-packet-capture--analysis) | Security principles → Traffic analysis |
+| Load Balancers (L4/L7, Algorithms, Health Checks) | [Module 07](../07-transport-layer/README.md#0731-udp-datagram-structure), [Module 08](../08-application-layer/README.md#082-http-evolution), [Module 12](../12-network-performance/README.md#125-application-layer-performance) | Transport protocols → HTTP performance → App-layer optimization |
+| Optics & Transceivers (SR/DR/FR/LR/ER/ZR) | [Module 03](../03-physical-layer/README.md#0341-fiber-optic-cable), [Module 16](../16-advanced-networking/README.md#03-p4-data-plane-programming) | Fiber PHY → Programmable data plane |
+| Structured Cabling (TIA-568, ISO/IEC 11801) | [Module 03](../03-physical-layer/README.md#0338-transmission-media), [Module 11](../11-network-devices-and-infrastructure/README.md#119-data-center-fabric-design) | Media standards → Data center topology |
+| Network Operating Systems (IOS-XE, JunOS, EOS, SONiC) | [Module 06](../06-routing/README.md#0617-ospf), [Module 13](../13-network-management-and-troubleshooting/README.md#134-configuration-management--iac), [Module 14](../14-virtualization-and-cloud-networking/README.md#147-emerging-standards) | Routing protocols → Automation → Gateway API |
+| Data Center Fabric (Spine-Leaf, VXLAN/EVPN) | [Module 04](../04-data-link-layer/README.md#0435-vlan-fundamentals), [Module 14](../14-virtualization-and-cloud-networking/README.md#142-vxlan-data-plane--control-plane), [Module 15](../15-modern-internet-architecture/README.md#154-internet-exchange-points-ixps) | VLANs → Overlay networking → IXP interconnection |
+
+---
+
+
+
 > **"Protocols are the score; devices are the orchestra. The music only happens when the silicon, optics, and software play together."**
 
 *Next: We explore Network Performance — latency, throughput, congestion, queueing theory, and the tools to measure and optimize them.*

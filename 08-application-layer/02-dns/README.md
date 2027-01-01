@@ -1,27 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> DNS — Domain Name System
+
+[← Previous Topic](../01-application-layer-paradigms/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-http-versions/README.md)
+
+---
+
 # DNS — Domain Name System
 
 > **Module 08** | **Topic 02** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **DNS**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Application Layer Paradigms](../01-application-layer-paradigms/README.md) | [Module 08: Application Layer](../README.md) | [HTTP Versions →](../03-http-versions/README.md) |
-
----
-
-## Related Topics
-
-- [Application Layer Paradigms](../01-application-layer-paradigms/README.md) — Service discovery context
-- [HTTP Versions](../03-http-versions/README.md) — HTTP uses DNS for host resolution
-- [TLS/SSL](../04-tls-ssl/README.md) — Certificate validation uses DNS (DANE, CAA)
-- [Module 05: Network Layer](../../05-network-layer/README.md) — IP addressing, DHCP
-- [Module 09: Network Security](../../09-network-security/README.md) — DNSSEC, DoH/DoT
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — DNS Infrastructure at Scale
 
 ---
 
@@ -342,10 +331,15 @@ dig @1.1.1.1 example.com
 - [DNSSEC Deployment Guide](https://www.icann.org/resources/pages/dnssec-deployment-guide) — ICANN
 - [How DNS Works](https://www.verisign.com/en_US/website-presence/online/how-dns-works/index.xhtml) — Verisign
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Dhcp | DHCP options |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Dns Scale | DNS infrastructure |
+| [Network Security (Module 09)](../09-network-security/README.md) | Dnssec | DNS security |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Application Layer Paradigms](../01-application-layer-paradigms/README.md) | [Module 08: Application Layer](../README.md) | [HTTP Versions →](../03-http-versions/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#dns-domain-name-system)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-application-layer-paradigms/README.md)** | **[Next →](../03-http-versions/README.md)**
+</div>

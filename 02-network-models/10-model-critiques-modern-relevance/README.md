@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 10. Model Critiques & Modern Relevance
+
+[← Previous Topic](../09-cross-layer-interactions/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-physical-layer/README.md)
+
+---
+
 # 10. Model Critiques & Modern Relevance
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Model Critiques & Modern Relevance**  
@@ -239,21 +249,6 @@ Application (Microservices)
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [OSI Reference Model](../01-osi-reference-model/README.md) | 02 | OSI strengths/weaknesses detail |
-| [TCP/IP Model](../02-tcp-ip-model/README.md) | 02 | TCP/IP strengths/weaknesses detail |
-| [Cross-Layer Interactions](../09-cross-layer-interactions/README.md) | 02 | Modern protocols collapse layers |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **QUIC, TCP ossification, ECN, BBR detail** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **IPv6 extensions, SRv6, MPLS, PMTUD detail** |
-| [Application Layer Protocols](../../08-application-layer/README.md) | 08 | **TLS 1.3, QUIC, HTTP/3, mTLS, Service Mesh detail** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **VXLAN, EVPN, RoCE, InfiniBand detail** |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | **400G/800G, Coherent Optics, 5G NR detail** |
-
----
-
 ## 📖 Key References
 
 | Reference | Relevance |
@@ -285,15 +280,17 @@ Application (Microservices)
 - [ ] Completed all hands-on exercises from Module 02 Overview
 
 ---
-
-## 🧭 Navigation
-
-| Previous | Next |
-|----------|------|
-| [09. Cross-Layer Interactions](../09-cross-layer-interactions/README.md) | [Module 03: Physical Layer](../../03-physical-layer/README.md) |
-
----
-
-> **"All models are wrong, but some are useful." — George Box**
+ — George Box**
 >
 > **The OSI model is a beautiful theory. The TCP/IP model is a working reality. The modern network is a programmable, encrypted, identity-driven, policy-enforced mesh. You need all three perspectives.**
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Evolution | Internet model evolution |
+
+
+<div align="center">
+**[⬆ Back to Top](#10-model-critiques-modern-relevance)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-cross-layer-interactions/README.md)** | **[Next →](../03-physical-layer/README.md)**
+</div>

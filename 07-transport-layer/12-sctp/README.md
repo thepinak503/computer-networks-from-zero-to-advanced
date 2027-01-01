@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 12: SCTP — Stream Control Transmission Protocol
+
+[← Previous Topic](../11-quic-http3/README.md)
+[Module Index](../README.md)
+[Next Topic →](../13-dccp/README.md)
+
+---
+
 # Topic 12: SCTP — Stream Control Transmission Protocol
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 11: QUIC/HTTP3](11-quic-http3/README.md)
@@ -18,27 +28,6 @@ SCTP (RFC 4960) is a reliable, message-oriented transport protocol with multi-ho
 - [ ] Explain multi-streaming: ordered/unordered, stream sequence numbers
 - [ ] Describe multi-homing: primary/alternate paths, failover
 - [ ] Compare SCTP vs TCP vs UDP vs QUIC
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [11: QUIC/HTTP3](11-quic-http3/README.md) | [Module 07](../README.md) | [13: DCCP](13-dccp/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > SCTP
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Connection Management](03-tcp-connection-management/README.md) | 07 | 4-way vs 3-way handshake |
-| [QUIC](11-quic-http3/README.md) | 07 | Stream multiplexing comparison |
-| [WebRTC](../08-application-layer/README.md) | 08 | SCTP for data channels |
-| [Telecom Signaling](../15-modern-internet-architecture/README.md) | 15 | SIGTRAN, SS7 over IP |
 
 ---
 
@@ -443,3 +432,15 @@ sctp.verification_tag
 ---
 
 > **Previous**: [11: QUIC/HTTP3](11-quic-http3/README.md) | **Next**: [13: DCCP](13-dccp/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Streaming | Multi-streaming |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Mobile | Multi-homing |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-12-sctp-stream-control-transmission-protocol)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-quic-http3/README.md)** | **[Next →](../13-dccp/README.md)**
+</div>

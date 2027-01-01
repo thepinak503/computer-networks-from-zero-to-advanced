@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Container Networking (CNI)
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Container Networking (CNI)
 
-# Container Networking (CNI)
-
-**CNI** (Container Network Interface) is the standard plugin interface for configuring network interfaces in Linux containers. It defines a simple JSON-based contract between container runtimes (containerd, CRI-O, Podman, Docker) and network plugins.
+[← Previous Topic](../03-linux-network-namespaces/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-kubernetes-networking/README.md)
 
 ---
 
@@ -240,17 +242,6 @@ CNI_PATH=/opt/cni/bin \
 
 ---
 
-## Related Topics
-
-- [Linux Network Namespaces](03-linux-network-namespaces/README.md) — netns, veth, bridge (CNI foundation)
-- [Module 05: IP Addressing](../05-network-layer/README.md) — IPAM, subnets
-- [Module 07: Transport Layer](../07-transport-layer/README.md) — Port mapping, load balancing
-- [Module 11: CNI Plugins](../11-network-devices-and-infrastructure/README.md) — SmartNIC offload, DPDK
-- [Kubernetes Networking](05-kubernetes-networking/README.md) — Pod CIDR, Service, Ingress, NetworkPolicy
-- [Module 16: eBPF/XDP](../16-advanced-networking/04-ebpf-xdp-networking/README.md) — Cilium datapath
-
----
-
 ## Quick Reference: Choosing a CNI
 
 | Requirement | Recommended |
@@ -265,4 +256,14 @@ CNI_PATH=/opt/cni/bin \
 
 ---
 
-**Previous:** [Linux Network Namespaces](03-linux-network-namespaces/README.md) | **Next:** [Kubernetes Networking](05-kubernetes-networking/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Nic | CNI plugins |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ebpf | Cilium eBPF |
+
+
+<div align="center">
+**[⬆ Back to Top](#container-networking-cni)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-linux-network-namespaces/README.md)** | **[Next →](../05-kubernetes-networking/README.md)**
+</div>

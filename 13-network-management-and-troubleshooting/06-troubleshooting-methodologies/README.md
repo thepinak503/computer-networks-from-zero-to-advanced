@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > Troubleshooting Methodologies
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> Troubleshooting Methodologies
+
+[← Previous Topic](../05-monitoring-observability/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-packet-analysis-wireshark/README.md)
 
 ---
 
@@ -399,24 +405,15 @@ traceroute <dest>
 | [Action 1] | [Owner] | [Date] | [Status] |
 ```
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Troubleshooting | Performance troubleshooting |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp | TCP analysis |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Icmp | Ping/traceroute |
 
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [ICMP Troubleshooting](../05-network-layer/03-icmp/README.md) | 05 | ICMP for reachability testing |
-| [TCP Analysis](../07-transport-layer/03-tcp-analysis/README.md) | 07 | Transport-layer troubleshooting |
-| [Performance Troubleshooting](../12-network-performance/04-troubleshooting/README.md) | 12 | Performance-specific methodologies |
-| [Packet Analysis](../07-packet-analysis-wireshark/README.md) | 13 | Deep packet inspection techniques |
-| [Common Failure Scenarios](../08-common-failure-scenarios/README.md) | 13 | Pattern recognition for known failures |
 
----
-
-## Navigation
-
-👈 **Previous:** [Monitoring & Observability](../05-monitoring-observability/README.md)
-
-👉 **Next:** [Packet Analysis with Wireshark](../07-packet-analysis-wireshark/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+<div align="center">
+**[⬆ Back to Top](#troubleshooting-methodologies)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-monitoring-observability/README.md)** | **[Next →](../07-packet-analysis-wireshark/README.md)**
+</div>

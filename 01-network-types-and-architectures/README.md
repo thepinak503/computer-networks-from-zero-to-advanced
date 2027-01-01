@@ -2,7 +2,15 @@
 
 > **Prerequisites**: [Module 00: Introduction](../00-introduction/README.md)  
 > **Estimated Time**: 4-6 hours  
-> **Next Module**: [02-network-models](../02-network-models/README.md)
+> **Previous Module**: [← Previous: Module 00](../00-introduction/README.md)  
+> **Next Module**: [Next: Module 02 →](../02-network-models/README.md)  
+> **Home**: [🏠 Repository Root](../README.md)
+
+---
+
+## 📖 Module Introduction
+
+This module explores the different ways networks can be classified and organized. You'll learn to distinguish networks by geographic scope (PAN through WAN), understand architectural patterns (client-server vs peer-to-peer), and analyze how topology choices affect performance, reliability, and cost. These concepts form the vocabulary for describing any network you encounter.
 
 ---
 
@@ -118,6 +126,20 @@ By the end of this module, you will be able to:
 - [ ] Peer review completed
 
 ---
+
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Network Classification (PAN/LAN/WAN) | [Module 00](../00-introduction/README.md), [Module 10](../10-wireless-and-mobile-networks/README.md) | Basic definitions → wireless/mobile specifics |
+| Topologies | [Module 04](../04-data-link-layer/README.md), [Module 11](../11-network-devices-and-infrastructure/README.md) | Logical topologies → physical switch/router implementations |
+| Client-Server vs P2P | [Module 08](../08-application-layer/README.md), [Module 15](../15-modern-internet-architecture/README.md) | Architecture patterns → application/CDN architectures |
+| Circuit vs Packet Switching | [Module 00](../00-introduction/README.md#008-packet-switching-history), [Module 05](../05-network-layer/README.md) | Historical concept → modern IP forwarding |
+| Enterprise/Data Center Design | [Module 11](../11-network-devices-and-infrastructure/README.md), [Module 14](../14-virtualization-and-cloud-networking/README.md) | Network design → cloud/virtualized infrastructure |
+
+---
+
+
 
 <div align="center">
 

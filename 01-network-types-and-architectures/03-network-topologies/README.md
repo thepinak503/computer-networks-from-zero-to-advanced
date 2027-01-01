@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 01: Network Types & Architectures](../README.md)
+> Network Topologies
+
+[← Previous Topic](../02-client-server-vs-peer-to-peer/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-circuit-vs-packet-switching/README.md)
+
+---
+
 # 01.3 Network Topologies
 
 > **Module:** [01 Network Types & Architectures](../README.md) | **Topic:** 3 of 8 | **Estimated Time:** 60 min
@@ -12,27 +22,6 @@ By the end of this topic, you will be able to:
 - [ ] Distinguish **physical topology** (cabling) from **logical topology** (signal flow)
 - [ ] Analyze trade-offs: cost, scalability, fault tolerance, performance
 - [ ] Select appropriate topology for LAN, CAN, data center, and WAN scenarios
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [02. Client-Server vs Peer-to-Peer](../02-client-server-vs-peer-to-peer/README.md) | [Module 01: Network Types & Architectures](../README.md) | [04. Circuit vs Packet Switching](../04-circuit-vs-packet-switching/README.md) |
-
-**Breadcrumb:** [Home](../../../README.md) > [Module 01](../README.md) > **01.3 Network Topologies**
-
----
-
-## 📖 Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [04 Data Link Layer](../04-data-link-layer/README.md) | MAC / STP | Ring (token), Star (Ethernet), Mesh (STP loop prevention) |
-| [06 Routing](../06-routing/README.md) | Topology Discovery | OSPF/IS-IS build logical topology from physical |
-| [11 Network Devices](../11-network-devices-and-infrastructure/README.md) | Switch Architecture | Star topology implemented via switch fabric |
-| [14 Virtualization](../14-virtualization-and-cloud-networking/README.md) | Overlay Topologies | Virtual topologies over physical underlay |
 
 ---
 
@@ -355,7 +344,5 @@ graph LR
 ---
 
 <div align="center">
-
-**[⬆ Back to Top](#013-network-topologies)** | **[📖 Module Index](../README.md)** | **[⬅ Previous: Client-Server vs P2P](../02-client-server-vs-peer-to-peer/README.md)** | **[➡ Next: Circuit vs Packet Switching →](../04-circuit-vs-packet-switching/README.md)**
-
+**[⬆ Back to Top](#network-topologies)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-client-server-vs-peer-to-peer/README.md)** | **[Next →](../04-circuit-vs-packet-switching/README.md)**
 </div>

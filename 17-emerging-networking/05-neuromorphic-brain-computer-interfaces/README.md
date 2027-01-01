@@ -1,28 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> Neuromorphic & Brain-Computer Interfaces
+
+[← Previous Topic](../04-molecular-nanoscale-communication/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-6g-beyond/README.md)
+
+---
+
 # Neuromorphic & Brain-Computer Interfaces
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 5 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [04 Molecular & Nanoscale Communication](../04-molecular-nanoscale-communication/README.md) | [Module 17 Overview](../README.md) | [06 6G & Beyond](../06-6g-beyond/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > Neuromorphic & Brain-Computer Interfaces
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 03](../../03-physical-layer/README.md) | Physical Layer | Neural signals (spikes, LFP, EEG), electrodes, tissue interface |
-| [Module 17](../04-molecular-nanoscale-communication/README.md) | Molecular | Synaptic transmission = molecular communication |
-| [Module 17](../06-6g-beyond/README.md) | 6G | Integrated sensing & communication, neural interfaces |
-| [Module 16](../../16-deterministic-networking/README.md) | TSN/DetNet | Real-time neural data streams, closed-loop control |
-| [Module 12](../../12-network-performance/README.md) | Performance | Ultra-low latency, high reliability for BCI |
 
 ---
 
@@ -373,3 +361,16 @@ for i, n in enumerate(layer.neurons):
 ---
 
 *Next: [6G & Beyond](../06-6g-beyond/README.md) — The next generation of wireless with AI-native, THz, and holographic MIMO.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Sctp | Event-driven transport |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ai/Ml | Neuromorphic AI |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Emerging | BCI networks |
+
+
+<div align="center">
+**[⬆ Back to Top](#neuromorphic-brain-computer-interfaces)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-molecular-nanoscale-communication/README.md)** | **[Next →](../06-6g-beyond/README.md)**
+</div>

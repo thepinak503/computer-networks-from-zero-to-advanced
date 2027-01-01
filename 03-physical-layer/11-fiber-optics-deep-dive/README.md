@@ -1,6 +1,15 @@
-# 03.11 Fiber Optics Deep Dive
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Fiber Optics Deep Dive
 
-> **"Light carries the internet. Understanding fiber is understanding the backbone."**
+[← Previous Topic](../10-ethernet-physical-evolution/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-wireless-physical-layer/README.md)
+
+---
+
+# 03.11 Fiber Optics Deep Dive
+**
 
 ---
 
@@ -287,17 +296,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Transmission Media** | [03.2](../02-transmission-media/README.md) | Fiber types, connectors, transceivers |
-| **Encoding/Modulation** | [03.3](../03-encoding-schemes/README.md) / [03.7](../07-modulation/README.md) | PAM4, QAM, 64b/66b on fiber |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | Ethernet over fiber specs |
-| **Multiplexing** | [03.5](../05-multiplexing/README.md) | WDM, DWDM, flex-grid |
-| **Network Infrastructure** | [Module 11](../11-network-devices-and-infrastructure/README.md) | Cabling, patch panels, structured wiring |
-| **DCI / Long Haul** | [Module 14](../14-virtualization-and-cloud-networking/README.md) | 400ZR, OpenZR+, submarine cables |
-
 ---
 
 ## 🧪 Hands-On: Fiber Link Budget Calculator
@@ -407,5 +405,16 @@ print(f"Max reach (850 nm MMF, -4 dBm Tx, -6 dBm Rx): {max_reach(-4, -6, 3.0, 1.
 | OIF-400ZR / OpenZR+ / OpenROADM | Standards | Coherent pluggables, DCI |
 
 ---
+** — *Next: [Wireless Physical Layer](../12-wireless-physical-layer/README.md)*
 
-> **"Fiber is not infinite bandwidth — it's a nonlinear, dispersive channel that DSP tames."** — *Next: [Wireless Physical Layer](../12-wireless-physical-layer/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Dci | Data center interconnect |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Cabling | Fiber types |
+
+
+<div align="center">
+**[⬆ Back to Top](#fiber-optics-deep-dive)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-ethernet-physical-evolution/README.md)** | **[Next →](../12-wireless-physical-layer/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 05: TCP Reliability — Sequence Numbers, Acknowledgments & Retransmission
+
+[← Previous Topic](../04-tcp-segment-structure/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-tcp-flow-control/README.md)
+
+---
+
 # Topic 05: TCP Reliability — Sequence Numbers, Acknowledgments & Retransmission
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 04: TCP Segment Structure](04-tcp-segment-structure/README.md)
@@ -19,26 +29,6 @@ TCP provides **reliable, ordered byte-stream delivery** over an unreliable netwo
 - [ ] Explain Karn's algorithm for RTO measurement
 - [ ] Understand Selective Acknowledgment (SACK) and its benefits
 - [ ] Analyze Forward Acknowledgment (FACK) and loss recovery
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [04: TCP Segment Structure](04-tcp-segment-structure/README.md) | [Module 07](../README.md) | [06: TCP Flow Control](06-tcp-flow-control/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Reliability
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | Shares RTO, loss signals |
-| [TCP Security](10-tcp-security/README.md) | 07 | Sequence prediction attacks |
-| [Network Performance](../12-network-performance/12.9-performance-troubleshooting/README.md) | 12 | Retransmission analysis |
 
 ---
 
@@ -333,3 +323,15 @@ ss -ti | grep rto
 ---
 
 > **Previous**: [04: TCP Segment Structure](04-tcp-segment-structure/README.md) | **Next**: [06: TCP Flow Control](06-tcp-flow-control/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Error Correction | FEC vs ARQ |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Quic | QUIC reliability |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-05-tcp-reliability-sequence-numbers-acknowledgments-retransmission)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-tcp-segment-structure/README.md)** | **[Next →](../06-tcp-flow-control/README.md)**
+</div>

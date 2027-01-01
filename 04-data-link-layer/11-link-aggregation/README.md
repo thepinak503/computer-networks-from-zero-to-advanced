@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 11. Link Aggregation (LACP, 802.1AX)
+
+[← Previous Topic](../10-spanning-tree-protocol/README.md)
+[Module Index](../README.md)
+[Next Topic →](../12-ppp-hdlc/README.md)
+
+---
+
 # 11. Link Aggregation (LACP, 802.1AX)
 
 > **Combining multiple physical links into one logical link — Bandwidth, Redundancy, Load Balancing**
@@ -281,15 +291,6 @@ cat /proc/net/bonding/bond0
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.1AX (802.3ad)](https://standards.ieee.org/ieee/802.1/) | Standard |
-| [RFC 7432 - EVPN](https://www.rfc-editor.org/rfc/rfc7432) | EVPN ESI |
-| *Data Center Virtualization* (Cisco Press) | MLAG/vPC deep dive |
-| [Arista MLAG Guide](https://www.arista.com/en/support/toi) | Vendor |
-
 ---
 
 ## ✅ Self-Check
@@ -305,3 +306,7 @@ cat /proc/net/bonding/bond0
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [10. Spanning Tree Protocol](../10-spanning-tree-protocol/README.md) | [Module 04: Data Link Layer](../README.md) | [12. PPP/HDLC](../12-ppp-hdlc/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#11-link-aggregation-lacp-8021ax)** | **[📖 Module Index](../README.md)** | **[← Previous](../10-spanning-tree-protocol/README.md)** | **[Next →](../12-ppp-hdlc/README.md)**
+</div>

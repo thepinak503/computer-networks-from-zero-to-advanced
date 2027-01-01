@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Cabling & Structured Wiring
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Cabling & Structured Wiring
+
+[← Previous Topic](../05-network-interface-cards/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-data-center-topologies/README.md)
 
 ---
 
@@ -410,15 +416,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Transmission Media** | [Module 03](../03-physical-layer/02-transmission-media/README.md) | Copper/fiber physics, encoding |
-| **Ethernet Physical Layer** | [Module 03](../03-physical-layer/10-ethernet-physical-layer-evolution/README.md) | 10G/25G/100G/400G PHY standards |
-| **Data Center Interconnect (DCI)** | [Module 14](../14-virtualization-and-cloud-networking/10-data-center-interconnect/README.md) | Long-haul fiber, DWDM, OTN |
-| **Data Center Topologies** | [Module 11](../07-data-center-topologies/README.md) | Leaf-spine cabling patterns |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -525,29 +522,6 @@ curl -X POST http://netbox/api/dcim/cables/ \
 
 ---
 
-## 📖 Further Reading
-
-### Standards
-- **TIA-568-D** - Commercial Building Telecommunications Cabling Standard
-- **TIA-568-C.2** - Balanced Twisted-Pair Telecommunications Cabling
-- **TIA-568-C.3** - Optical Fiber Cabling Components Standard
-- **TIA-942** - Telecommunications Infrastructure Standard for Data Centers
-- **ISO/IEC 11801** - Information technology - Generic cabling for customer premises
-- **IEEE 802.3** - Ethernet PHY standards (clause 139 for 400G, clause 167 for 800G)
-
-### Vendor Resources
-- [Corning Fiber Optic Cabling](https://www.corning.com/optical-communications)
-- [CommScope SYSTIMAX](https://www.commscope.com/products/systimax/)
-- [Leviton Atlas-X1](https://www.leviton.com/en/products/atlas-x1)
-- [Panduit](https://www.panduit.com/) - Cabinets, cable management, connectivity
-- [FS.com](https://www.fs.com/) - Transceivers, DAC/AOC, patch cables
-
-### Tools
-- [Fluke Networks](https://www.flukenetworks.com/) - Certifiers (DSX, CertiFiber, OptiFiber)
-- [VIAVI Solutions](https://www.viavisolutions.com/) - T-BERD, MTS, ONMSi
-- [EXFO](https://www.exfo.com/) - FTB, MAX, FTBx
-- [NetBox](https://netbox.dev/) - DCIM/IPAM with cable modeling
-
 ---
 
 ## 🔄 Navigation
@@ -559,3 +533,15 @@ curl -X POST http://netbox/api/dcim/cables/ \
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Media | Physical media |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Ethernet cabling |
+
+
+<div align="center">
+**[⬆ Back to Top](#cabling-structured-wiring)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-network-interface-cards/README.md)** | **[Next →](../07-data-center-topologies/README.md)**
+</div>

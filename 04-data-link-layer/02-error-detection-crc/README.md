@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 02. Error Detection & CRC
+
+[← Previous Topic](../01-framing-methods/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-error-correction/README.md)
+
+---
+
 # 02. Error Detection & CRC
 
 > **How do we know if bits flipped during transmission?**
@@ -314,16 +324,6 @@ def internet_checksum(data: bytes) -> int:
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [CRC Catalog](https://reveng.sourceforge.io/crc-catalogue/all.htm) | Reference (all polynomials) |
-| [Painless Guide to CRC](https://www.zlib.net/crc_v3.txt) | Tutorial (Ross Williams) |
-| *Computer Networks* (Tanenbaum) §3.3 | Textbook |
-| [RFC 3309 - SCTP Checksum (CRC-32C)](https://www.rfc-editor.org/rfc/rfc3309) | Standard |
-| [Koopman & Chakravarty, "Cyclic Redundancy Code Selection"](https://users.ece.cmu.edu/~koopman/crc/) | Research |
-
 ---
 
 ## ✅ Self-Check
@@ -340,3 +340,15 @@ def internet_checksum(data: bytes) -> int:
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [01. Framing Methods](../01-framing-methods/README.md) | [Module 04: Data Link Layer](../README.md) | [03. Error Correction](../03-error-correction/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Error | Physical error detection |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Checksum | Transport checksums |
+
+
+<div align="center">
+**[⬆ Back to Top](#02-error-detection-crc)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-framing-methods/README.md)** | **[Next →](../03-error-correction/README.md)**
+</div>

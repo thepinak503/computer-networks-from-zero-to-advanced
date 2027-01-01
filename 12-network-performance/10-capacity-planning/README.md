@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **10. Capacity Planning**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Capacity Planning
+
+[← Previous Topic](../09-performance-troubleshooting/README.md)
+[Module Index](../README.md)
+[Next Topic →](../13-network-management-and-troubleshooting/README.md)
 
 ---
 
@@ -266,19 +272,15 @@ graph TD
 - **ROI / Payback**: Z months
 ```
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Dc | DC capacity |
+| [Internet Architecture (Module 15)](../15-modern-internet-architecture/README.md) | Cdn | CDN capacity |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Cloud | Cloud scaling |
 
-- [Module 14: Cloud Networking & Scaling](../../14-virtualization-and-cloud-networking/README.md) — Cloud capacity patterns
-- [Module 15: Internet Architecture & Peering](../../15-modern-internet-architecture/README.md) — Peering, transit economics
-- [Module 16: Advanced Capacity Topics](../../16-advanced-topics/README.md) — AI/ML forecasting, digital twins
-- [07. Traffic Engineering](./07-traffic-engineering-performance/README.md) — TE for capacity optimization
 
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [09. Performance Troubleshooting →](./09-performance-troubleshooting/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [Module 13: Network Monitoring & Observability →](../../13-network-monitoring/README.md) |
+<div align="center">
+**[⬆ Back to Top](#capacity-planning)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-performance-troubleshooting/README.md)** | **[Next →](../13-network-management-and-troubleshooting/README.md)**
+</div>

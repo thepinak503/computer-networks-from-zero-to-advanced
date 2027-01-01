@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > VXLAN & EVPN
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> VXLAN & EVPN
 
-# VXLAN & EVPN
-
-**VXLAN** (Virtual Extensible LAN, RFC 7348) provides L2 overlay over L3 underlay. **EVPN** (Ethernet VPN, RFC 7432/8365) adds a BGP-based control plane for MAC/IP advertisement, multihoming, and integrated routing/bridging (IRB).
+[← Previous Topic](../01-network-virtualization-concepts/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-linux-network-namespaces/README.md)
 
 ---
 
@@ -185,17 +187,6 @@ bridge fdb add 00:11:22:33:44:55 dev vxlan100 dst 10.0.2.20 self permanent
 
 ---
 
-## Related Topics
-
-- [Network Virtualization Concepts](01-network-virtualization-concepts/README.md) — Overlay/underlay fundamentals
-- [Module 04: VLANs](../04-data-link-layer/09-vlans/README.md) — L2 segmentation (VLAN vs VXLAN)
-- [Module 06: BGP EVPN](../06-routing/11-bgp-in-practice/README.md) — BGP extensions for EVPN
-- [Module 11: Data Center Topologies](../11-network-devices-and-infrastructure/07-data-center-topologies/README.md) — Leaf-spine for VXLAN fabric
-- [Module 16: SRv6](../16-advanced-networking/02-segment-routing-srv6/README.md) — SRv6 as EVPN successor
-- [Linux Network Namespaces](03-linux-network-namespaces/README.md) — VXLAN in netns
-
----
-
 ## Summary
 
 | Component | Key Point |
@@ -210,4 +201,15 @@ bridge fdb add 00:11:22:33:44:55 dev vxlan100 dst 10.0.2.20 self permanent
 
 ---
 
-**Previous:** [Network Virtualization Concepts](01-network-virtualization-concepts/README.md) | **Next:** [Linux Network Namespaces](03-linux-network-namespaces/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | VXLAN encapsulation |
+| [Routing (Module 06)](../06-routing/README.md) | Bgp | BGP EVPN |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Dc | DC spine-leaf |
+
+
+<div align="center">
+**[⬆ Back to Top](#vxlan-evpn)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-network-virtualization-concepts/README.md)** | **[Next →](../03-linux-network-namespaces/README.md)**
+</div>

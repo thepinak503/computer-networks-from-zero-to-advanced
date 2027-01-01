@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 07: TCP Congestion Control — Slow Start, Congestion Avoidance, Fast Retransmit/Recovery
+
+[← Previous Topic](../06-tcp-flow-control/README.md)
+[Module Index](../README.md)
+[Next Topic →](../08-tcp-timers/README.md)
+
+---
+
 # Topic 07: TCP Congestion Control — Slow Start, Congestion Avoidance, Fast Retransmit/Recovery
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 06: TCP Flow Control](06-tcp-flow-control/README.md)
@@ -19,27 +29,6 @@ TCP congestion control prevents **network collapse** by dynamically adjusting th
 - [ ] Compare Tahoe, Reno, NewReno, CUBIC, BBR
 - [ ] Understand ECN (Explicit Congestion Notification)
 - [ ] Analyze congestion control in datacenter vs WAN
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [06: TCP Flow Control](06-tcp-flow-control/README.md) | [Module 07](../README.md) | [08: TCP Timers](08-tcp-timers/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Congestion Control
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Reliability](05-tcp-reliability/README.md) | 07 | Shares RTO, loss signals |
-| [TCP Timers](08-tcp-timers/README.md) | 07 | RTO, persist timer interactions |
-| [Network Performance](../12-network-performance/12.9-performance-troubleshooting/README.md) | 12 | Congestion analysis |
-| [QUIC/HTTP3](11-quic-http3/README.md) | 07 | QUIC congestion control |
 
 ---
 
@@ -431,3 +420,16 @@ watch -n 0.1 'ss -ti | grep cwnd'
 ---
 
 > **Previous**: [06: TCP Flow Control](06-tcp-flow-control/README.md) | **Next**: [08: TCP Timers](08-tcp-timers/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Congestion Theory | AIMD, CUBIC, BBR |
+| [Routing (Module 06)](../06-routing/README.md) | Te | Congestion-aware routing |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Int | In-band telemetry |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-07-tcp-congestion-control-slow-start-congestion-avoidance-fast-retransmitrecovery)** | **[📖 Module Index](../README.md)** | **[← Previous](../06-tcp-flow-control/README.md)** | **[Next →](../08-tcp-timers/README.md)**
+</div>

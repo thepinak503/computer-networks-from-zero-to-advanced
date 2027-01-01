@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 10. Spanning Tree Protocol (STP/RSTP/MSTP)
+
+[← Previous Topic](../09-vlans-ieee-802-1q/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-link-aggregation/README.md)
+
+---
+
 # 10. Spanning Tree Protocol (STP/RSTP/MSTP)
 
 > **Preventing loops in Layer 2 networks — The algorithm that keeps Ethernet trees loop-free**
@@ -385,15 +395,6 @@ calculate_stp(bridges)
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.1D/1W/1S](https://standards.ieee.org/ieee/802.1/) | Standards |
-| [RFC 6325 - TRILL](https://www.rfc-editor.org/rfc/rfc6325) | Modern alternative |
-| *The All-New Switch Book* (Seifert/Edwards) Ch. 8 | Deep dive |
-| [Cisco STP Toolkit](https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/) | Vendor guide |
-
 ---
 
 ## ✅ Self-Check
@@ -410,3 +411,7 @@ calculate_stp(bridges)
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [09. VLANs IEEE 802.1Q](../09-vlans-ieee-802-1q/README.md) | [Module 04: Data Link Layer](../README.md) | [11. Link Aggregation](../11-link-aggregation/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#10-spanning-tree-protocol-stprstpmstp)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-vlans-ieee-802-1q/README.md)** | **[Next →](../11-link-aggregation/README.md)**
+</div>

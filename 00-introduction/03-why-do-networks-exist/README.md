@@ -1,6 +1,6 @@
 [Home](../../README.md)
 > [Module 00: Introduction to Computer Networks](../README.md)
-> Why Do Networks Exist?
+> Why Do Networks Exist
 
 [← Previous Topic](../02-what-is-a-computer-network/README.md)
 [Module Index](../README.md)
@@ -151,14 +151,6 @@ graph LR
 
 ---
 
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [What Is a Computer Network? ←](../02-what-is-a-computer-network/README.md) | [Module Index](../README.md) | [Fundamental Terminology →](../04-fundamental-terminology/README.md) |
-
----
-
 ## 📚 Further Reading
 
 - [Metcalfe, R. (1995). *Metcalfe's Law: A Network Becomes More Valuable as It Grows*](https://www.forbes.com/forbes/welcome/?toURL=https://www.forbes.com/asap/1995/0918/950918a.html)
@@ -167,8 +159,14 @@ graph LR
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Types (Module 01)](../01-network-types-and-architectures/README.md) | Network Types | PAN/LAN/MAN/WAN classification |
+| [Network Models (Module 02)](../02-network-models/README.md) | Models | OSI/TCP/IP reference models |
+
+
 <div align="center">
-
-**[⬆ Back to Top](#why-do-networks-exist)** | **[📖 Next Topic: Fundamental Terminology →](../04-fundamental-terminology/README.md)**
-
+**[⬆ Back to Top](#why-do-networks-exist)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-what-is-a-computer-network/README.md)** | **[Next →](../04-fundamental-terminology/README.md)**
 </div>

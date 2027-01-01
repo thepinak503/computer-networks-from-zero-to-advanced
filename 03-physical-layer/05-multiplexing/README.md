@@ -1,6 +1,15 @@
-# 03.5 Multiplexing: Sharing the Medium
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Multiplexing: Sharing the Medium
 
-> **"Multiplexing turns one pipe into many — without digging more trenches."**
+[← Previous Topic](../04-bandwidth-data-rate/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-spread-spectrum/README.md)
+
+---
+
+# 03.5 Multiplexing: Sharing the Medium
+**
 
 ---
 
@@ -332,17 +341,6 @@ graph LR
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Bandwidth & Data Rate** | [03.4](../04-bandwidth-data-rate/README.md) | Multiplexing multiplies effective capacity |
-| **Modulation** | [03.7](../07-modulation/README.md) | Each subcarrier/channel uses modulation |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | 10GBASE-T uses PAM16 on 4 pairs (SDM) |
-| **Wi-Fi** | [Module 10](../10-wireless-and-mobile-networks/README.md) | OFDM/OFDMA/MU-MIMO core to 802.11ax/be |
-| **5G NR** | [Module 10](../10-wireless-and-mobile-networks/README.md) | Flexible numerology, massive MIMO |
-| **Fiber/DCI** | [Module 14](../14-virtualization-and-cloud-networking/README.md) | DWDM, flex-grid, coherent SDM |
-
 ---
 
 ## 🧪 Hands-On: OFDM Visualization
@@ -437,5 +435,16 @@ plt.show()
 | 3GPP TS 38.211 | Standard | 5G NR numerology, OFDM |
 
 ---
+** — *Next: [Spread Spectrum](../06-spread-spectrum/README.md)*
 
-> **"Multiplexing is the art of sharing without fighting. Orthogonality is the peace treaty."** — *Next: [Spread Spectrum](../06-spread-spectrum/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Models (Module 02)](../02-network-models/README.md) | Multiplexing | Layer multiplexing |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Ofdma | OFDMA in Wi-Fi/5G |
+
+
+<div align="center">
+**[⬆ Back to Top](#multiplexing-sharing-the-medium)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-bandwidth-data-rate/README.md)** | **[Next →](../06-spread-spectrum/README.md)**
+</div>

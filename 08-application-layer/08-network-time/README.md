@@ -1,25 +1,16 @@
+[Home](../../README.md)
+> [Module 08: Application Layer](../README.md)
+> Network Time — NTP, PTP
+
+[← Previous Topic](../07-remote-access/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-network-management/README.md)
+
+---
+
 # Network Time — NTP, PTP
 
 > **Module 08** | **Topic 08** | **Status**: 📋 Planned
-
----
-
-## Navigation
-
-[Home](../../README.md) > [Module 08](../README.md) > **Network Time**
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Remote Access](../07-remote-access/README.md) | [Module 08: Application Layer](../README.md) | [Network Management →](../09-network-management/README.md) |
-
----
-
-## Related Topics
-
-- [Module 07: Transport Layer](../../07-transport-layer/README.md) — UDP/TCP for time protocols
-- [Module 09: Network Security](../../09-network-security/README.md) — NTP security, NTS
-- [Module 11: Network Devices](../../11-network-devices-and-infrastructure/README.md) — Device clock sync
-- [Module 15: Modern Internet Architecture](../../15-modern-internet-architecture/README.md) — Time infrastructure
 
 ---
 
@@ -465,10 +456,14 @@ chronyc sourcestats
 - [NTP Pool Project](https://www.ntppool.org/)
 - [Time Synchronization in Financial Networks](https://www.nist.gov/pml/time-and-frequency-division/time-synchronization-financial-networks)
 
----
+## 🔗 Related Concepts
 
-## Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Sync | Clock synchronization |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Tsn | Time-sensitive networking |
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [← Remote Access](../07-remote-access/README.md) | [Module 08: Application Layer](../README.md) | [Network Management →](../09-network-management/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#network-time-ntp-ptp)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-remote-access/README.md)** | **[Next →](../09-network-management/README.md)**
+</div>

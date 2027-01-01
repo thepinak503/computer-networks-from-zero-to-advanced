@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 13. Wi-Fi Data Link (IEEE 802.11 MAC)
+
+[← Previous Topic](../12-ppp-hdlc/README.md)
+[Module Index](../README.md)
+[Next Topic →](../14-data-center-ethernet/README.md)
+
+---
+
 # 13. Wi-Fi Data Link (IEEE 802.11 MAC)
 
 > **Wireless MAC — CSMA/CA, RTS/CTS, Block ACK, AMPDU, QoS, and Modern 802.11ax/be Features**
@@ -353,15 +363,6 @@ Radio 2 (6 GHz) ──────┘
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [IEEE 802.11-2020](https://standards.ieee.org/ieee/802.11/) | Complete standard |
-| *802.11 Wireless Networks* (Gast) | Deep dive book |
-| [CWNP Study Guides](https://www.cwnp.com/) | Certification prep |
-| [Wi-Fi Alliance Specs](https://www.wi-fi.org/) | Certification |
-
 ---
 
 ## ✅ Self-Check
@@ -379,3 +380,17 @@ Radio 2 (6 GHz) ──────┘
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [12. PPP/HDLC](../12-ppp-hdlc/README.md) | [Module 04: Data Link Layer](../README.md) | [14. Data Center Ethernet](../14-data-center-ethernet/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wifi Evolution | 802.11 MAC |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Wifi Security | WPA3 |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Vxlan | VXLAN/EVPN |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | P4 | Programmable data plane |
+
+
+<div align="center">
+**[⬆ Back to Top](#13-wi-fi-data-link-ieee-80211-mac)** | **[📖 Module Index](../README.md)** | **[← Previous](../12-ppp-hdlc/README.md)** | **[Next →](../14-data-center-ethernet/README.md)**
+</div>

@@ -1,20 +1,16 @@
-# 09. Privacy on the Internet
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 09. Privacy on the Internet
 
-[Home](../../README.md) > [Module 15](../README.md) > Privacy on the Internet
+[← Previous Topic](../08-web-performance-core-web-vitals/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-censorship-circumvention/README.md)
 
 ---
 
-## Navigation
+# 09. Privacy on the Internet
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [08. Web Performance & Core Web Vitals](../08-web-performance-core-web-vitals/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [10. Censorship & Circumvention](../10-censorship-circumvention/README.md) |
-
-## Related Topics
-
-- [Module 09: Network Security — TLS & Certificates](../../09-network-security/02-tls-certificates/README.md) — TLS 1.3, certificate transparency, mTLS
-- [Module 08: HTTP & Web Protocols — DoH/DoT](../../08-http-web-protocols/03-doh-dot/README.md) — Encrypted DNS protocols
-- [Module 16: Advanced BGP & Routing Security — ECH, MASQUE](../../16-advanced-bgp-routing-security/06-ech-masque/README.md) — Encrypted Client Hello, MASQUE proxying
+[Home](../../README.md) > [Module 15](../README.md) > Privacy on the Internet
 
 ---
 
@@ -362,3 +358,16 @@ graph TB
 ---
 
 *Previous: [08. Web Performance & Core Web Vitals](../08-web-performance-core-web-vitals/README.md) | Next: [10. Censorship & Circumvention](../10-censorship-circumvention/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Crypto | Encryption |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Tls | TLS 1.3 |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | QUIC privacy |
+
+
+<div align="center">
+**[⬆ Back to Top](#09-privacy-on-the-internet)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-web-performance-core-web-vitals/README.md)** | **[Next →](../10-censorship-circumvention/README.md)**
+</div>

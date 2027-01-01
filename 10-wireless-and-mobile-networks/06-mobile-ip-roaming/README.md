@@ -1,6 +1,15 @@
-# 10.6 Mobile IP & Roaming
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Mobile IP & Roaming
 
-> **"Mobility is not a feature. It's the default state of modern devices. The network must follow the user, not the other way around."**
+[← Previous Topic](../05-5g-deep-dive/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-satellite-networks/README.md)
+
+---
+
+# 10.6 Mobile IP & Roaming
+**
 
 ---
 
@@ -365,17 +374,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Cellular Architecture** | [10.4](../04-cellular-architecture/README.md) | GTP, S1/N3, handover procedures |
-| **5G Deep Dive** | [10.5](../05-5g-deep-dive/README.md) | Conditional HO, DAPS HO, network slicing roaming |
-| **Network Layer/IP** | [Module 05](../05-network-layer/README.md) | Mobile IP, tunneling, IPv6 |
-| **Transport Layer** | [Module 07](../07-transport-layer/README.md) | TCP behavior during handover, MPTCP |
-| **Internet Architecture** | [Module 15](../15-modern-internet-architecture/README.md) | Inter-PLMN, IPX, GRX, peering |
-| **Wi-Fi Evolution** | [10.2](../02-wifi-evolution/README.md) | 802.11r/k/v/ai roaming enhancements |
-
 ---
 
 ## 🧪 Hands-On: Mobile IPv6 Lab (Linux)
@@ -436,5 +434,16 @@ mip6dctl binding
 | [802.11r-2008](https://standards.ieee.org/ieee/802.11r/) | Standard | Fast BSS Transition |
 
 ---
+** — *Next: [Satellite Networks](../07-satellite-networks/README.md)*
 
-> **"The best handover is the one the user never notices. Conditional HO and DAPS in 5G finally make that possible at cellular scale."** — *Next: [Satellite Networks](../07-satellite-networks/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Nat | Mobile NAT |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | Connection migration |
+
+
+<div align="center">
+**[⬆ Back to Top](#mobile-ip-roaming)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-5g-deep-dive/README.md)** | **[Next →](../07-satellite-networks/README.md)**
+</div>

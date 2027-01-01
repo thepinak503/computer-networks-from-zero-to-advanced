@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 11](../README.md) > Network Interface Cards (SmartNICs, DPUs)
+[Home](../../README.md)
+> [Module 11: Network Devices & Infrastructure](../README.md)
+> Network Interface Cards (SmartNICs, DPUs)
+
+[← Previous Topic](../04-firewalls-security-appliances/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-cabling-structured-wiring/README.md)
 
 ---
 
@@ -425,17 +431,6 @@ By the end of this topic, you will be able to:
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Physical Layer / Ethernet** | [Module 03](../03-physical-layer/10-ethernet-physical-layer-evolution/README.md) | NIC PHY/MAC implementation |
-| **eBPF/XDP for Networking** | [Module 16](../16-advanced-networking/04-ebpf-xdp-networking/README.md) | Kernel bypass, XDP details |
-| **DPDK & High-Performance Packet Processing** | [Module 16](../16-advanced-networking/05-dpdk-high-performance-packet-processing/README.md) | DPDK architecture, PMDs |
-| **Linux Kernel Networking** | [Module 16](../16-advanced-networking/06-linux-kernel-networking/README.md) | sk_buff, net_device, qdisc |
-| **Container Networking (CNI)** | [Module 14](../14-virtualization-and-cloud-networking/04-container-networking/README.md) | CNI plugins, Multus, SR-IOV |
-| **Kubernetes Networking** | [Module 14](../14-virtualization-and-cloud-networking/05-kubernetes-networking/README.md) | Pod networking, NetworkPolicy |
-
 ---
 
 ## 🧪 Practical Exercises
@@ -543,28 +538,6 @@ ip link set eth0 vf 1 mac 00:11:22:33:44:66 vlan 200
 
 ---
 
-## 📖 Further Reading
-
-### Vendor Documentation
-- [NVIDIA BlueField DPU](https://www.nvidia.com/en-us/networking/data-processing-unit/)
-- [Intel IPU (Infrastructure Processing Unit)](https://www.intel.com/content/www/us/en/products/details/ipu.html)
-- [Marvell Octeon DPU](https://www.marvell.com/processors/octeon/)
-- [Fungible DPU](https://www.fungible.com/)
-- [Pensando Distributed Services Card](https://pensando.io/products/distributed-services-card/)
-
-### Open Source Projects
-- [DPDK](https://www.dpdk.org/) - Data Plane Development Kit
-- [Cilium](https://cilium.io/) - eBPF-based networking & security
-- [FD.io VPP](https://fd.io/) - Vector Packet Processing
-- [OVS-DPDK](https://docs.openvswitch.org/en/latest/intro/install/dpdk/) - Open vSwitch with DPDK
-- [P4.org](https://p4.org/) - Programmable data planes
-
-### Academic Papers
-- "The Design and Implementation of the DPDK" (Intel)
-- "XDP: eXpress Data Path" (Facebook/Netronome)
-- "P4: Programming Protocol-Independent Packet Processors" (SIGCOMM 2014)
-- "SmartNICs: A Survey" (IEEE Communications Surveys 2021)
-
 ---
 
 ## 🔄 Navigation
@@ -576,3 +549,7 @@ ip link set eth0 vf 1 mac 00:11:22:33:44:66 vlan 200
 ---
 
 *Last Updated: 2024 | Module 11: Network Devices & Infrastructure*
+
+<div align="center">
+**[⬆ Back to Top](#network-interface-cards-smartnics-dpus)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-firewalls-security-appliances/README.md)** | **[Next →](../06-cabling-structured-wiring/README.md)**
+</div>

@@ -393,6 +393,25 @@ Margin = 14 + 2 - 128 + 2 - 2 - (-137) = 25 dB ✓
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Wireless Fundamentals (Propagation, MIMO, Beamforming) | [Module 03](../03-physical-layer/README.md#0342-radio-waves), [Module 04](../04-data-link-layer/README.md#0429-channelization), [Module 16](../16-advanced-networking/README.md#11-time-sensitive-networking) | RF physics → MAC channelization → TSN wireless |
+| Wi-Fi Evolution (802.11 a/b/g/n/ac/ax/be) | [Module 04](../04-data-link-layer/README.md#0440-wi-fi-mac-fundamentals), [Module 09](../09-network-security/README.md#093-network-access-control) | MAC fundamentals → WPA3-Enterprise/802.1X |
+| Wi-Fi Security (WEP/WPA/WPA2/WPA3) | [Module 09](../09-network-security/README.md#092-cryptography-foundations), [Module 04](../04-data-link-layer/README.md#0427-csmaca) | Crypto foundations → CSMA/CA with encryption |
+| Cellular Architecture (2G→5G) | [Module 05](../05-network-layer/README.md#0512-apipa), [Module 06](../06-routing/README.md#0620-bgp), [Module 14](../14-virtualization-and-cloud-networking/README.md#144-cloud-provider-networking) | Mobile IP → BGP in mobile core → Cloud 5G |
+| 5G Deep Dive (Network Slicing, MEC, URLLC) | [Module 16](../16-advanced-networking/README.md#11-time-sensitive-networking), [Module 14](../14-virtualization-and-cloud-networking/README.md#145-service-mesh) | TSN/DetNet for URLLC → Service mesh at edge |
+| Mobile IP & Roaming | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 07](../07-transport-layer/README.md#0735-quic) | IP forwarding → QUIC connection migration |
+| Satellite Networks (GEO/MEO/LEO) | [Module 03](../03-physical-layer/README.md#0345-satellite-communication), [Module 17](../17-emerging-networking/README.md#172-interplanetary-networking) | Satellite PHY → Interplanetary DTN |
+| IoT Wireless (LoRaWAN, Zigbee, Thread, Matter) | [Module 04](../04-data-link-layer/README.md#0429-channelization), [Module 09](../09-network-security/README.md#097-zero-trust-architecture) | LPWAN MAC → Zero Trust for IoT |
+| Bluetooth & BLE | [Module 04](../04-data-link-layer/README.md#0429-channelization), [Module 17](../17-emerging-networking/README.md#175-neuromorphic--brain-computer-interfaces) | Short-range MAC → Neural interfaces |
+| Vehicular Networks (V2X) | [Module 16](../16-advanced-networking/README.md#11-time-sensitive-networking), [Module 12](../12-network-performance/README.md#126-data-center-network-performance) | TSN for V2X → Low-latency performance |
+
+---
+
+
+
 > **"Wireless is the only network where the medium is shared by default, the physics is unforgiving, and the users are mobile. Master it, and you master the hardest layer."**
 
 *Next: We explore Network Devices & Infrastructure — the switches, routers, firewalls, load balancers, and cables that physically realize the network.*

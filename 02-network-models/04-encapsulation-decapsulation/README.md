@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 04. Encapsulation & Decapsulation
+
+[← Previous Topic](../03-layer-responsibilities-mapping/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-data-units/README.md)
+
+---
+
 # 04. Encapsulation & Decapsulation
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Encapsulation & Decapsulation**  
@@ -268,22 +278,6 @@ HTTP/3 Frames (L7)
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Module 00: Introduction](../../README.md) | 00 | Preview of encapsulation concept |
-| [OSI Reference Model](../01-osi-reference-model/README.md) | 02 | OSI layer encapsulation theory |
-| [TCP/IP Model](../02-tcp-ip-model/README.md) | 02 | TCP/IP practical encapsulation |
-| [Data Units (PDU/SDU)](../05-data-units/README.md) | 02 | PDU naming at each layer |
-| [Protocol Data Units](../08-protocol-data-units/README.md) | 02 | Detailed PDU structures |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | **L1 encoding details** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **L2 framing, FCS, Ethernet/Wi-Fi headers** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **L3 fragmentation, IPv4/IPv6 headers** |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **L4 segment structure, TCP/UDP headers** |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -295,10 +289,15 @@ HTTP/3 Frames (L7)
 | RFC 2460 | [IPv6 Fragmentation](https://www.rfc-editor.org/rfc/rfc2460) |
 | RFC 9000 | [QUIC Transport](https://www.rfc-editor.org/rfc/rfc9000) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Framing | Frame structure |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ip Header | Packet structure |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tcp Header | Segment structure |
 
-| Previous | Next |
-|----------|------|
-| [03. Layer Responsibilities Mapping](../03-layer-responsibilities-mapping/README.md) | [05. Data Units (PDU/SDU)](../05-data-units/README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#04-encapsulation-decapsulation)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-layer-responsibilities-mapping/README.md)** | **[Next →](../05-data-units/README.md)**
+</div>

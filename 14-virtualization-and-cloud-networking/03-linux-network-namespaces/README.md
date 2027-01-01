@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 14](../README.md) > Linux Network Namespaces
+[Home](../../README.md)
+> [Module 14: Virtualization & Cloud Networking](../README.md)
+> Linux Network Namespaces
 
-# Linux Network Namespaces
-
-**Network namespaces** (`netns`) isolate network stack instances: interfaces, routing tables, firewall rules, sockets, and proc/sys entries. They are the foundation of container networking, VRF-lite, and network virtualization on Linux.
+[← Previous Topic](../02-vxlan-evpn/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-container-networking-cni/README.md)
 
 ---
 
@@ -274,17 +276,6 @@ echo "Namespace $NS ready. Test: ip netns exec $NS ping 8.8.8.8"
 
 ---
 
-## Related Topics
-
-- [Network Virtualization Concepts](01-network-virtualization-concepts/README.md) — Overlay foundations
-- [Module 05: IP Addressing & Routing](../05-network-layer/README.md) — IP fundamentals
-- [Module 07: Transport Layer](../07-transport-layer/README.md) — Socket isolation
-- [Module 11: veth & Bridge](../11-network-devices-and-infrastructure/README.md) — Device architecture
-- [Container Networking (CNI)](04-container-networking-cni/README.md) — CNI uses netns/veth/bridge
-- [Module 16: Linux Kernel Networking](../16-advanced-networking/06-linux-kernel-networking/README.md) — sk_buff, net_device, qdisc
-
----
-
 ## Key Commands Reference
 
 | Task | Command |
@@ -302,4 +293,14 @@ echo "Namespace $NS ready. Test: ip netns exec $NS ping 8.8.8.8"
 
 ---
 
-**Previous:** [VXLAN & EVPN](02-vxlan-evpn/README.md) | **Next:** [Container Networking (CNI)](04-container-networking-cni/README.md)
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Linux Kernel | Kernel networking |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ebpf | eBPF in namespaces |
+
+
+<div align="center">
+**[⬆ Back to Top](#linux-network-namespaces)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-vxlan-evpn/README.md)** | **[Next →](../04-container-networking-cni/README.md)**
+</div>

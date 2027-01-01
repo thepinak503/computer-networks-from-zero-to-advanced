@@ -1,8 +1,10 @@
-[Home](../../README.md) > [Module 05](../README.md) > IPsec
+[Home](../../README.md)
+> [Module 05: Network Layer & IP](../README.md)
+> IPsec (Internet Protocol Security)
 
-# IPsec (Internet Protocol Security)
-
-**IPsec** provides **authentication, integrity, confidentiality** at the network layer (L3). Operates **below transport**, securing all upper-layer protocols transparently.
+[← Previous Topic](../14-ipv6-transition-mechanisms/README.md)
+[Module Index](../README.md)
+[Next Topic →](../16-multicast/README.md)
 
 ---
 
@@ -260,15 +262,15 @@ NAT-T:           [IP] [UDP:4500] [ESP] [Data]
 
 ---
 
-## Related Topics
+## 🔗 Related Concepts
 
-- [IPv6 Header](10-ipv6-header-extension-headers/README.md) — AH/ESP as extension headers
-- [IPv6 Transition](14-ipv6-transition-mechanisms/README.md) — IPsec in translation
-- [NAT & PAT](13-nat-pat/README.md) — NAT-T, UDP encapsulation
-- [Module 09: Security](../09-network-security/README.md) — TLS (L4), MACsec (L2), WireGuard (L3 alternative)
-- [Module 14: Cloud](../14-virtualization-and-cloud-networking/README.md) — Cloud VPN (AWS Site-to-Site, Azure VPN, GCP Cloud VPN)
-- [Module 13: Troubleshooting](../13-network-management-and-troubleshooting/README.md) — `strongswan`, `libreswan`, `ip xfrm`, `tcpdump -n esp`
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Vpns | IPsec VPNs |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Tls | Transport vs network security |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Overlay | Overlay encryption |
 
----
 
-**Previous:** [IPv6 Transition Mechanisms](14-ipv6-transition-mechanisms/README.md) | **Next:** [Multicast](16-multicast/README.md)
+<div align="center">
+**[⬆ Back to Top](#ipsec-internet-protocol-security)** | **[📖 Module Index](../README.md)** | **[← Previous](../14-ipv6-transition-mechanisms/README.md)** | **[Next →](../16-multicast/README.md)**
+</div>

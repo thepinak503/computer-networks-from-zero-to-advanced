@@ -1,6 +1,10 @@
-[Home](../../README.md) > [Module 16](../README.md) > **Linux Kernel Networking**
+[Home](../../README.md)
+> [Module 16: Advanced Networking Concepts](../README.md)
+> Linux Kernel Networking Internals
 
-[<< Previous: DPDK High Performance](../05-dpdk-high-performance/README.md) | [Module 16 Index](../README.md) | [Next: Network Function Virtualization >>](../07-network-function-virtualization/README.md)
+[← Previous Topic](../05-dpdk-high-performance/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-network-function-virtualization/README.md)
 
 ---
 
@@ -358,3 +362,16 @@ strace -f -e trace=network ip link set eth0 up
 ---
 
 [<< Previous: DPDK High Performance](../05-dpdk-high-performance/README.md) | [Module 16 Index](../README.md) | [Next: Network Function Virtualization >>](../07-network-function-virtualization/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Forwarding | Kernel forwarding |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Linux router |
+| [Cloud Networking (Module 14)](../14-virtualization-and-cloud-networking/README.md) | Namespaces | Kernel namespaces |
+
+
+<div align="center">
+**[⬆ Back to Top](#linux-kernel-networking-internals)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-dpdk-high-performance/README.md)** | **[Next →](../07-network-function-virtualization/README.md)**
+</div>

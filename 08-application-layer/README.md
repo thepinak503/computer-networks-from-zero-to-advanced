@@ -448,6 +448,21 @@ Consider: Versioning, error format, rate limiting, caching headers
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| DNS | [Module 05](../05-network-layer/README.md#0534-ip-forwarding), [Module 09](../09-network-security/README.md#0914-compliance--standards), [Module 15](../15-modern-internet-architecture/README.md#152-dns-at-internet-scale) | IP routing for DNS → DNSSEC → Internet-scale DNS |
+| HTTP/1.1, HTTP/2, HTTP/3 | [Module 07](../07-transport-layer/README.md#0735-quic), [Module 09](../09-network-security/README.md#094-firewall-technologies), [Module 12](../12-network-performance/README.md#125-application-layer-performance) | TCP/QUIC transport → WAF/L7 inspection → HTTP performance |
+| TLS/SSL | [Module 07](../07-transport-layer/README.md#0735-quic), [Module 09](../09-network-security/README.md#092-cryptography-foundations), [Module 14](../14-virtualization-and-cloud-networking/README.md#145-service-mesh) | TLS over TCP/QUIC → Crypto foundations → Service mesh mTLS |
+| API Patterns (REST, GraphQL, gRPC) | [Module 07](../07-transport-layer/README.md#0734-sctp-overview), [Module 13](../13-network-management-and-troubleshooting/README.md#135-network-automation), [Module 14](../14-virtualization-and-cloud-networking/README.md#143-kubernetes-networking-cni) | Transport for APIs → Automation APIs → Kubernetes APIs |
+| Email Protocols (SMTP, IMAP, POP3) | [Module 09](../09-network-security/README.md#094-firewall-technologies), [Module 15](../15-modern-internet-architecture/README.md#157-modern-internet-challenges) | Email security → Spam/phishing challenges |
+| Observability (Logging, Tracing, Metrics) | [Module 12](../12-network-performance/README.md#127-measurement-methodologies), [Module 13](../13-network-management-and-troubleshooting/README.md#132-monitoring-stack-architecture) | Performance measurement → Full observability stack |
+
+---
+
+
+
 > **"The application layer is where the network becomes useful — or where it breaks the user's experience."**
 
 *Next: We explore Network Security — securing every layer from physical to application, with cryptography, authentication, and threat modeling.*

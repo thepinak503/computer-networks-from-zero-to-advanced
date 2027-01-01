@@ -1,6 +1,15 @@
-# 10.3 Wi-Fi Security: WEP → WPA → WPA2 → WPA3
+[Home](../../README.md)
+> [Module 10: Wireless & Mobile Networks](../README.md)
+> Wi-Fi Security: WEP → WPA → WPA2 → WPA3
 
-> **"WEP stands for 'Wired Equivalent Privacy' — which is exactly what it wasn't."**
+[← Previous Topic](../02-wifi-evolution/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-cellular-architecture/README.md)
+
+---
+
+# 10.3 Wi-Fi Security: WEP → WPA → WPA2 → WPA3
+**
 
 ---
 
@@ -327,16 +336,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Wi-Fi Evolution** | [10.2](../02-wifi-evolution/README.md) | 802.11i amendment, PMF in 802.11w |
-| **Cryptography Foundations** | [09.2](../09-network-security/02-cryptography-foundations/README.md) | AES, CCM, GCM, SHA, ECC, KDF |
-| **Network Access Control** | [09.3](../09-network-security/03-network-access-control/README.md) | 802.1X, EAP, RADIUS |
-| **Wireless Planning** | [10.11](../11-wireless-planning-optimization/README.md) | Security configuration best practices |
-| **Enterprise Wi-Fi** | [Module 11](../11-network-devices-and-infrastructure/README.md) | Controller-based WLAN, roaming, policies |
-
 ---
 
 ## 🧪 Hands-On: Capture & Analyze 4-Way Handshake
@@ -412,5 +411,18 @@ def analyze_handshake(pcap_file):
 | [Hashcat WPA/WPA2](https://hashcat.net/wiki/doku.php?id=example_hashes#wpa_wpa2) | Tool | Offline cracking reference |
 
 ---
+** — *Next: [Cellular Architecture](../04-cellular-architecture/README.md)*
 
-> **"WPA3 isn't just 'WPA2 with better crypto' — it's a fundamentally different trust model. SAE makes the password a *secret* again, not a *key*."** — *Next: [Cellular Architecture](../04-cellular-architecture/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Access Control | 802.1X/EAP |
+| [Network Security (Module 09)](../09-network-security/README.md) | Crypto | WPA3 crypto |
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Ethernet | Wired vs wireless |
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Modulation | QAM/OFDMA |
+
+
+<div align="center">
+**[⬆ Back to Top](#wi-fi-security-wep-wpa-wpa2-wpa3)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-wifi-evolution/README.md)** | **[Next →](../04-cellular-architecture/README.md)**
+</div>

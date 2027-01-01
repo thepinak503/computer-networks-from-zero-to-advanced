@@ -145,6 +145,21 @@ By the end of this module, you will be able to:
 
 ---
 
+## 🔗 Cross-References
+
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Ports, Sockets, Multiplexing | [Module 05](../05-network-layer/README.md#052-logical-addressing), [Module 08](../08-application-layer/README.md#082-http-evolution), [Module 13](../13-network-management-and-troubleshooting/README.md#138-packet-capture--analysis) | IP:Port tuples → HTTP connections → Flow analysis |
+| TCP 3-Way Handshake & State Machine | [Module 08](../08-application-layer/README.md#083-tls-transport-layer-security), [Module 09](../09-network-security/README.md#096-vpns), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | TCP → TLS handshake → VPN transports → eBPF socket tracing |
+| TCP Reliability & Retransmission | [Module 05](../05-network-layer/README.md#0520-ipv4-fragmentation), [Module 12](../12-network-performance/README.md#124-tcp-performance-optimization), [Module 13](../13-network-management-and-troubleshooting/README.md#137-systematic-troubleshooting-frameworks) | IP fragmentation → TCP tuning → Troubleshooting retransmits |
+| TCP Flow & Congestion Control | [Module 06](../06-routing/README.md#0631-convergence), [Module 12](../12-network-performance/README.md#123-bufferbloat--the-hidden-latency-killer), [Module 15](../15-modern-internet-architecture/README.md#155-internet-resilience--measurement) | Route convergence → Bufferbloat → Internet measurement |
+| TCP Congestion Algorithms (CUBIC, BBR) | [Module 12](../12-network-performance/README.md#124-tcp-performance-optimization), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | Algorithm comparison → eBPF congestion control |
+| UDP, QUIC, SCTP | [Module 08](../08-application-layer/README.md#082-http-evolution), [Module 09](../09-network-security/README.md#092-cryptography-foundations), [Module 16](../16-advanced-networking/README.md#04-ebpfxdp-networking) | HTTP/3 over QUIC → DTLS/QUIC security → XDP QUIC processing |
+
+---
+
+
+
 <div align="center">
 
 **[⬆ Back to Top](#module-07-transport-layer)** | **[📖 Previous Module](../06-routing/README.md)** | **[📖 Next Module →](../08-application-layer/README.md)** | **[🏠 Repository Root](../README.md)**

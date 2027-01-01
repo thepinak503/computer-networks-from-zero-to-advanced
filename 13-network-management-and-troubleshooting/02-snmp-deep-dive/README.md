@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 13](../README.md) > SNMP Deep Dive
+[Home](../../README.md)
+> [Module 13: Network Management & Troubleshooting](../README.md)
+> SNMP Deep Dive
+
+[← Previous Topic](../01-network-management-architectures/README.md)
+[Module Index](../README.md)
+[Next Topic →](../03-modern-management-netconf-restconf-gnmi/README.md)
 
 ---
 
@@ -448,22 +454,15 @@ show snmp engineID
 | **Use persistent engineID** | Prevents v3 re-sync after reboots |
 | **Enable SNMP throttling** | Protects agent CPU during bursts |
 
----
+## 🔗 Related Concepts
 
-## Related Topics
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Switch | Switch SNMP |
+| [Network Devices (Module 11)](../11-network-devices-and-infrastructure/README.md) | Router | Router SNMP |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Network Management | SNMP apps |
 
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Network Management Protocols](../08-network-management-protocols/02-snmp/README.md) | 08 | SNMP fundamentals and protocol details |
-| [Device MIBs](../11-network-operations/04-device-mibs/README.md) | 11 | Vendor-specific MIB deep dives |
-| [Monitoring & Observability](../05-monitoring-observability/README.md) | 13 | Using SNMP for metrics collection |
 
----
-
-## Navigation
-
-👈 **Previous:** [Network Management Architectures](../01-network-management-architectures/README.md)
-
-👉 **Next:** [Modern Management: NETCONF/RESTCONF/gNMI](../03-modern-management-netconf-restconf-gnmi/README.md)
-
-📚 **Module Index:** [Module 13: Network Management & Troubleshooting](../README.md)
+<div align="center">
+**[⬆ Back to Top](#snmp-deep-dive)** | **[📖 Module Index](../README.md)** | **[← Previous](../01-network-management-architectures/README.md)** | **[Next →](../03-modern-management-netconf-restconf-gnmi/README.md)**
+</div>

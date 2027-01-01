@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 02: Network Models (OSI, TCP/IP)](../README.md)
+> 05. Data Units: PDU, SDU, PCI
+
+[← Previous Topic](../04-encapsulation-decapsulation/README.md)
+[Module Index](../README.md)
+[Next Topic →](../06-addressing-at-each-layer/README.md)
+
+---
+
 # 05. Data Units: PDU, SDU, PCI
 
 > **Navigation:** [Home](../../../README.md) > [Module 02](../README.md) > **Data Units (PDU/SDU)**  
@@ -217,20 +227,6 @@ Application Data:     1,460 bytes (1 MSS)
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | 02 | How SDU/PCI/PDU work in practice |
-| [Protocol Data Units](../08-protocol-data-units/README.md) | 02 | Detailed header structures per protocol |
-| [Addressing at Each Layer](../06-addressing-at-each-layer/README.md) | 02 | Address fields in each PDU |
-| [Physical Layer](../../03-physical-layer/README.md) | 03 | **L1 symbols, encoding, line codes** |
-| [Data Link Layer](../../04-data-link-layer/README.md) | 04 | **L2 framing, frame formats, FCS** |
-| [Network Layer (IP)](../../05-network-layer/README.md) | 05 | **L3 packet structure, fragmentation** |
-| [Transport Layer (TCP/UDP)](../../07-transport-layer/README.md) | 07 | **L4 segment/datagram structure, MSS** |
-
----
-
 ## 📖 Key References
 
 | Reference | Relevance |
@@ -243,10 +239,6 @@ Application Data:     1,460 bytes (1 MSS)
 | IEEE 802.3 | Ethernet frame format |
 | ITU-T I.361 | ATM cell format |
 
----
-
-## 🧭 Navigation
-
-| Previous | Next |
-|----------|------|
-| [04. Encapsulation & Decapsulation](../04-encapsulation-decapsulation/README.md) | [06. Addressing at Each Layer](../06-addressing-at-each-layer/README.md) |
+<div align="center">
+**[⬆ Back to Top](#05-data-units-pdu-sdu-pci)** | **[📖 Module Index](../README.md)** | **[← Previous](../04-encapsulation-decapsulation/README.md)** | **[Next →](../06-addressing-at-each-layer/README.md)**
+</div>

@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 03: TCP Connection Management
+
+[← Previous Topic](../02-udp/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-tcp-segment-structure/README.md)
+
+---
+
 # Topic 03: TCP Connection Management
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 01: Transport Layer Services](01-transport-layer-services/README.md), [Topic 02: UDP](02-udp/README.md)
@@ -19,27 +29,6 @@ TCP is a connection-oriented protocol requiring explicit connection establishmen
 - [ ] Understand TIME_WAIT state purpose and duration
 - [ ] Explain SYN flood attacks and mitigations (SYN cookies)
 - [ ] Calculate Initial Sequence Number (ISN) generation
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [02: UDP](02-udp/README.md) | [Module 07](../README.md) | [04: TCP Segment Structure](04-tcp-segment-structure/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Connection Management
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [HTTP](../08-application-layer/08.3-http/README.md) | 08 | Uses TCP connections |
-| [SYN Floods](../09-network-security/09.8-ddos-mitigation/README.md) | 09 | Security attack on handshake |
-| [Firewalls](../09-network-security/09.4-firewall-technologies/README.md) | 09 | Connection tracking |
-| [NAT](../05-network-layer/05.13-nat-pat/README.md) | 05 | Connection state in middleboxes |
 
 ---
 
@@ -334,3 +323,15 @@ tcp.analysis.flags                          # Retransmissions, OOO, etc.
 ---
 
 > **Previous**: [02: UDP](02-udp/README.md) | **Next**: [04: TCP Segment Structure](04-tcp-segment-structure/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Firewall | Stateful inspection |
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Troubleshooting | Connection analysis |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-03-tcp-connection-management)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-udp/README.md)** | **[Next →](../04-tcp-segment-structure/README.md)**
+</div>

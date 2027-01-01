@@ -1,4 +1,10 @@
-[Home](../../README.md) > [Module 12: Network Performance & Congestion](../README.md) > **06. Quality of Service (QoS)**
+[Home](../../README.md)
+> [Module 12: Network Performance & Congestion](../README.md)
+> Quality Of Service
+
+[← Previous Topic](../05-explicit-congestion-notification/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-traffic-engineering-performance/README.md)
 
 ---
 
@@ -174,19 +180,6 @@ graph TD
 - SR-IOV bypasses vSwitch (hardware QoS)
 - Cloud provider limits (AWS: no QoS across AZs)
 
----
-
-## Related Topics
-
-- [Module 04: MAC Layer QoS (802.11e)](../../04-mac-layer/README.md) — Wireless prioritization
-- [Module 08: RTP/RTCP & Real-time Transport](../../08-rtp-rtcp/README.md) — Media QoS requirements
-- [Module 11: Network Device QoS Hardware](../../11-network-devices-architecture/README.md) — ASIC implementations
-- [Module 14: Cloud Networking & QoS](../../14-virtualization-and-cloud-networking/README.md) — Cloud provider QoS
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [05. Explicit Congestion Notification →](./05-explicit-congestion-notification/README.md) | [Module 12: Network Performance & Congestion](../README.md) | [07. Traffic Engineering & Performance →](./07-traffic-engineering-performance/README.md) |
+<div align="center">
+**[⬆ Back to Top](#quality-of-service)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-explicit-congestion-notification/README.md)** | **[Next →](../07-traffic-engineering-performance/README.md)**
+</div>

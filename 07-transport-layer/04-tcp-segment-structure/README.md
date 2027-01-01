@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 04: TCP Segment Structure
+
+[← Previous Topic](../03-tcp-connection-management/README.md)
+[Module Index](../README.md)
+[Next Topic →](../05-tcp-reliability/README.md)
+
+---
+
 # Topic 04: TCP Segment Structure
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 03: TCP Connection Management](03-tcp-connection-management/README.md)
@@ -18,27 +28,6 @@ The TCP segment consists of a **20-byte mandatory header** plus **optional field
 - [ ] Understand option negotiation during handshake
 - [ ] Calculate header length from Data Offset field
 - [ ] Identify options in packet captures
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [03: TCP Connection Management](03-tcp-connection-management/README.md) | [Module 07](../README.md) | [05: TCP Reliability](05-tcp-reliability/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Segment Structure
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Reliability](05-tcp-reliability/README.md) | 07 | Uses sequence/ack fields |
-| [TCP Flow Control](06-tcp-flow-control/README.md) | 07 | Uses Window field |
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | Uses ECN bits, timestamps |
-| [TCP Security](10-tcp-security/README.md) | 07 | Sequence prediction, options |
 
 ---
 
@@ -350,3 +339,15 @@ TCP Header (hex):
 ---
 
 > **Previous**: [03: TCP Connection Management](03-tcp-connection-management/README.md) | **Next**: [05: TCP Reliability](05-tcp-reliability/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ip Header | Packet structure |
+| [Network Security (Module 09)](../09-network-security/README.md) | Ids | TCP analysis |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-04-tcp-segment-structure)** | **[📖 Module Index](../README.md)** | **[← Previous](../03-tcp-connection-management/README.md)** | **[Next →](../05-tcp-reliability/README.md)**
+</div>

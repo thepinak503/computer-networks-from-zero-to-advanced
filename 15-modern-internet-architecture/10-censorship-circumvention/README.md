@@ -1,20 +1,16 @@
-# 10. Censorship & Circumvention
+[Home](../../README.md)
+> [Module 15: Modern Internet Architecture](../README.md)
+> 10. Censorship & Circumvention
 
-[Home](../../README.md) > [Module 15](../README.md) > Censorship & Circumvention
+[← Previous Topic](../09-privacy-on-internet/README.md)
+[Module Index](../README.md)
+[Next Topic →](../11-internet-resilience/README.md)
 
 ---
 
-## Navigation
+# 10. Censorship & Circumvention
 
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [09. Privacy on the Internet](../09-privacy-on-internet/README.md) | [Module 15: Modern Internet Architecture](../README.md) | [11. Internet Resilience](../11-internet-resilience/README.md) |
-
-## Related Topics
-
-- [Module 09: Network Security — VPN Protocols](../../09-network-security/06-vpn-protocols/README.md) — WireGuard, IPsec, OpenVPN
-- [Module 06: BGP & Interdomain Routing — Routing Security](../../06-bgp-interdomain-routing/04-bgp-security-bgpsec/README.md) — BGP hijacks as censorship
-- [Module 17: Future Internet Architectures — DTN, SCION](../../17-future-internet-architectures/README.md) — Censorship-resistant architectures
+[Home](../../README.md) > [Module 15](../README.md) > Censorship & Circumvention
 
 ---
 
@@ -315,3 +311,16 @@ Client → [Allowed Platform] → Blocked Content
 ---
 
 *Previous: [09. Privacy on the Internet](../09-privacy-on-internet/README.md) | Next: [11. Internet Resilience](../11-internet-resilience/README.md)*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Security (Module 09)](../09-network-security/README.md) | Vpns | VPN circumvention |
+| [Application Layer (Module 08)](../08-application-layer/README.md) | Emerging | Tor/Snowflake |
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ipsec | IPsec evasion |
+
+
+<div align="center">
+**[⬆ Back to Top](#10-censorship-circumvention)** | **[📖 Module Index](../README.md)** | **[← Previous](../09-privacy-on-internet/README.md)** | **[Next →](../11-internet-resilience/README.md)**
+</div>

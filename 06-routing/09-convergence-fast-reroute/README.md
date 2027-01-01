@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 06: Routing](../README.md)
+> Convergence & Fast Reroute
+
+[← Previous Topic](../08-route-redistribution-filtering/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-traffic-engineering/README.md)
+
+---
+
 # 06.9 Convergence & Fast Reroute
 
 > **Module**: [06 Routing](../README.md) | **Topic**: 09 of 14 | **Estimated Time**: 60-90 min
@@ -13,28 +23,6 @@ By the end of this topic, you will be able to:
 - [ ] Understand BGP PIC (Prefix Independent Convergence)
 - [ ] Configure FRR for OSPF/IS-IS/BGP
 - [ ] Compare convergence mechanisms across protocols
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [08 Route Redistribution & Filtering](../08-route-redistribution-filtering/README.md) | [Module 06: Routing](../README.md) | [10 Traffic Engineering](../10-traffic-engineering/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 06](../README.md) > **06.9 Convergence & Fast Reroute**
-
----
-
-## 📖 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Link State Protocols](../04-link-state-protocols/README.md) | 06.4 | OSPF/IS-IS SPF, LFA computation |
-| [Path Vector (BGP)](../05-path-vector-bgp/README.md) | 06.5 | BGP PIC, add-paths |
-| [Routing Metrics](../07-routing-metrics-path-selection/README.md) | 06.7 | ECMP, backup path selection |
-| [Segment Routing](../12-segment-routing/README.md) | 06.12 | TI-LFA, SR-TE FRR |
-| [Advanced Networking](../../16-advanced-networking/02-segment-routing/README.md) | 16.2 | TI-LFA deep dive, microloops |
 
 ---
 
@@ -369,8 +357,14 @@ EIGRP has native feasible successor (FS) = pre-computed loop-free backup. If FS 
 
 ---
 
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Performance (Module 12)](../12-network-performance/README.md) | Performance | Convergence impact |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Frr | Fast reroute |
+
+
 <div align="center">
-
-**[⬆ Top](#069-convergence--fast-reroute)** | **[⬅ Prev: Route Redistribution & Filtering](../08-route-redistribution-filtering/README.md)** | **[📖 Module Index](../README.md)** | **[➡ Next: Traffic Engineering →](../10-traffic-engineering/README.md)**
-
+**[⬆ Back to Top](#convergence-fast-reroute)** | **[📖 Module Index](../README.md)** | **[← Previous](../08-route-redistribution-filtering/README.md)** | **[Next →](../10-traffic-engineering/README.md)**
 </div>

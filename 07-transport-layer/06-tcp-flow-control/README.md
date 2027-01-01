@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 06: TCP Flow Control — Sliding Window, Window Scaling & Zero Window
+
+[← Previous Topic](../05-tcp-reliability/README.md)
+[Module Index](../README.md)
+[Next Topic →](../07-tcp-congestion-control/README.md)
+
+---
+
 # Topic 06: TCP Flow Control — Sliding Window, Window Scaling & Zero Window
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 04: TCP Segment Structure](04-tcp-segment-structure/README.md), [Topic 05: TCP Reliability](05-tcp-reliability/README.md)
@@ -18,26 +28,6 @@ TCP **flow control** prevents the sender from overwhelming the receiver's buffer
 - [ ] Analyze zero-window condition and persist timer behavior
 - [ ] Understand `SO_RCVBUF` auto-tuning and buffer sizing
 - [ ] Explain the relationship between flow control and congestion control
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [05: TCP Reliability](05-tcp-reliability/README.md) | [Module 07](../README.md) | [07: TCP Congestion Control](07-tcp-congestion-control/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Flow Control
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | Sender window = min(cwnd, rwnd) |
-| [TCP Optimization](09-tcp-optimization/README.md) | 07 | Buffer tuning, TSO/LRO |
-| [Network Performance](../12-network-performance/12.1-performance-metrics/README.md) | 12 | Throughput = Window / RTT |
 
 ---
 
@@ -293,3 +283,15 @@ ss -ti | grep -E 'rto|rwnd|rcvbuf'
 ---
 
 > **Previous**: [05: TCP Reliability](05-tcp-reliability/README.md) | **Next**: [07: TCP Congestion Control](07-tcp-congestion-control/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Flow Control | Sliding window |
+| [Performance (Module 12)](../12-network-performance/README.md) | Aqm | Buffer sizing |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-06-tcp-flow-control-sliding-window-window-scaling-zero-window)** | **[📖 Module Index](../README.md)** | **[← Previous](../05-tcp-reliability/README.md)** | **[Next →](../07-tcp-congestion-control/README.md)**
+</div>

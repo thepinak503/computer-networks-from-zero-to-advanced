@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 07: Transport Layer (TCP/UDP)](../README.md)
+> Topic 08: TCP Timers — RTO, Persist, Keepalive, TIME_WAIT
+
+[← Previous Topic](../07-tcp-congestion-control/README.md)
+[Module Index](../README.md)
+[Next Topic →](../09-tcp-optimization/README.md)
+
+---
+
 # Topic 08: TCP Timers — RTO, Persist, Keepalive, TIME_WAIT
 
 > **Module**: [07 - Transport Layer](../README.md) | **Status**: 📋 Planned | **Prerequisites**: [Topic 07: TCP Congestion Control](07-tcp-congestion-control/README.md)
@@ -18,27 +28,6 @@ TCP uses multiple timers to manage connection reliability, congestion control, a
 - [ ] Understand TIME_WAIT: 2×MSL, purpose, optimization (tcp_tw_reuse)
 - [ ] Analyze timer interactions with congestion control
 - [ ] Configure timers via sysctl for different environments
-
----
-
-## 🧭 Navigation
-
-| Previous | Module Index | Next |
-|----------|--------------|------|
-| [07: TCP Congestion Control](07-tcp-congestion-control/README.md) | [Module 07](../README.md) | [09: TCP Optimization](09-tcp-optimization/README.md) |
-
-**Breadcrumb**: [Home](../../README.md) > [Module 07](../README.md) > TCP Timers
-
----
-
-## 🔗 Related Topics
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [TCP Reliability](05-tcp-reliability/README.md) | 07 | Retransmission logic uses RTO |
-| [TCP Congestion Control](07-tcp-congestion-control/README.md) | 07 | RTO affects loss detection |
-| [TCP State Machine](28-tcp-state-machine/README.md) | 07 | TIME_WAIT is a state |
-| [Network Performance](../12-network-performance/README.md) | 12 | Timer tuning for performance |
 
 ---
 
@@ -412,3 +401,14 @@ netstat -an | grep TIME_WAIT
 ---
 
 > **Previous**: [07: TCP Congestion Control](07-tcp-congestion-control/README.md) | **Next**: [09: TCP Optimization](09-tcp-optimization/README.md)
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Troubleshooting | Timer analysis |
+
+
+<div align="center">
+**[⬆ Back to Top](#topic-08-tcp-timers-rto-persist-keepalive-time_wait)** | **[📖 Module Index](../README.md)** | **[← Previous](../07-tcp-congestion-control/README.md)** | **[Next →](../09-tcp-optimization/README.md)**
+</div>

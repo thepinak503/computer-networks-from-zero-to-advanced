@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 09: Network Security](../README.md)
+> 15. Emerging Threats
+
+[← Previous Topic](../14-compliance-standards/README.md)
+[Module Index](../README.md)
+[Next Topic →](../10-wireless-and-mobile-networks/README.md)
+
+---
+
 # 15. Emerging Threats
 
 > **Navigation:** [Home](../../../README.md) > [Module 09](../README.md) > **Emerging Threats**
@@ -257,20 +267,6 @@ graph LR
 
 ---
 
-## 🔗 Related Topics & Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| [Compliance & Standards](../14-compliance-standards/README.md) | 09 | **Previous topic** — PQC migration driven by regulation |
-| [Cryptography Foundations](../02-cryptography-foundations/README.md) | 09 | Classical algorithms being replaced |
-| [VPNs](../06-vpns/README.md) | 09 | WireGuard/IPsec PQC upgrades |
-| [Zero Trust](../07-zero-trust-architecture/README.md) | 09 | ZT as architectural response to emerging threats |
-| [Quantum Networking](../../17-emerging-networking/01-quantum-networking/README.md) | 17 | **Module 17** — Quantum comms, QKD |
-| [AI/ML for Networking](../../17-emerging-networking/08-ai-ml-for-networking/README.md) | 17 | Defensive AI deep dive |
-| [Modern Internet Architecture](../../15-modern-internet-architecture/README.md) | 15 | ECH, MASQUE, QUIC, SCION |
-
----
-
 ## 📖 Key References
 
 | Reference | Link |
@@ -284,10 +280,15 @@ graph LR
 | CISA Secure by Design | [cisa.gov/securebydesign](https://www.cisa.gov/securebydesign) |
 | ENISA Threat Landscape | [enisa.europa.eu/topics/threat-risk-management/threats-and-trends](https://www.enisa.europa.eu/topics/threat-risk-management/threats-and-trends) |
 
----
+## 🔗 Related Concepts
 
-## 🧭 Navigation
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Management (Module 13)](../13-network-management-and-troubleshooting/README.md) | Monitoring | SIEM integration |
+| [Advanced Networking (Module 16)](../16-advanced-networking/README.md) | Ai/Ml | AI for threat detection |
+| [Emerging Networking (Module 17)](../17-emerging-networking/README.md) | Quantum | Quantum threats |
 
-| Previous | Next |
-|----------|------|
-| [14. Compliance & Standards](../14-compliance-standards/README.md) | [Module 09 Complete](../README.md) |
+
+<div align="center">
+**[⬆ Back to Top](#15-emerging-threats)** | **[📖 Module Index](../README.md)** | **[← Previous](../14-compliance-standards/README.md)** | **[Next →](../10-wireless-and-mobile-networks/README.md)**
+</div>

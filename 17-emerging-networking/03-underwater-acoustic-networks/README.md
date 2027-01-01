@@ -1,27 +1,16 @@
+[Home](../../README.md)
+> [Module 17: Emerging & Specialized Networking](../README.md)
+> Underwater Acoustic Networks (UAN)
+
+[← Previous Topic](../02-interplanetary-networking/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-molecular-nanoscale-communication/README.md)
+
+---
+
 # Underwater Acoustic Networks (UAN)
 
 > **Module 17: Emerging & Specialized Networking** → **Topic 3 of 8**
-
----
-
-## Navigation
-
-| Previous | Module Index | Next |
-|:--------:|:------------:|:----:|
-| [02 Interplanetary Networking](../02-interplanetary-networking/README.md) | [Module 17 Overview](../README.md) | [04 Molecular & Nanoscale Communication](../04-molecular-nanoscale-communication/README.md) |
-
-**Breadcrumb:** [Home](../../README.md) > [Module 17](../README.md) > Underwater Acoustic Networks
-
----
-
-## Related Topics
-
-| Module | Topic | Connection |
-|--------|-------|------------|
-| [Module 03](../../03-physical-layer/README.md) | Physical Layer | Acoustic propagation, attenuation, noise, transducers |
-| [Module 10](../../10-wireless-and-mobile-networks/README.md) | Wireless Propagation | Underwater channel modeling, multipath, Doppler |
-| [Module 17](../02-interplanetary-networking/README.md) | Interplanetary | Shared DTN challenges: high delay, disruption, asymmetry |
-| [Module 17](../07-network-coding-information-centric/README.md) | Network Coding | Fountain codes, network coding for unreliable UAN links |
 
 ---
 
@@ -362,3 +351,18 @@ for f in [5, 15, 30, 50]:
 ---
 
 *Next: [Molecular & Nanoscale Communication](../04-molecular-nanoscale-communication/README.md) — Communication at the molecular level using chemical signals.*
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Physical Layer (Module 03)](../03-physical-layer/README.md) | Wireless Physical | Acoustic PHY |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Dccp | DTN transport |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Iot | Underwater IoT |
+| [Transport Layer (Module 07)](../07-transport-layer/README.md) | Quic | FEC in QUIC |
+| [Performance (Module 12)](../12-network-performance/README.md) | Congestion | Coding for congestion |
+
+
+<div align="center">
+**[⬆ Back to Top](#underwater-acoustic-networks-uan)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-interplanetary-networking/README.md)** | **[Next →](../04-molecular-nanoscale-communication/README.md)**
+</div>

@@ -1,6 +1,15 @@
-# 03.3 Encoding Schemes
+[Home](../../README.md)
+> [Module 03: Physical Layer](../README.md)
+> Encoding Schemes
 
-> **"Encoding is the art of mapping bits to symbols that survive the channel."**
+[← Previous Topic](../02-transmission-media/README.md)
+[Module Index](../README.md)
+[Next Topic →](../04-bandwidth-data-rate/README.md)
+
+---
+
+# 03.3 Encoding Schemes
+**
 
 ---
 
@@ -232,16 +241,6 @@ graph TD
 
 ---
 
-## 🔗 Cross-References
-
-| Topic | Module | Relationship |
-|-------|--------|--------------|
-| **Signals** | [03.1](../01-signals-analog-vs-digital/README.md) | Encoding maps bits to signal waveforms |
-| **Transmission Media** | [03.2](../02-transmission-media/README.md) | Media bandwidth constrains encoding choice |
-| **Ethernet Physical** | [03.10](../10-ethernet-physical-evolution/README.md) | Each Ethernet speed uses specific encoding |
-| **PCIe / USB / SATA** | [Module 11](../11-network-devices-and-infrastructure/README.md) | 8b/10b, 64b/66b, 128b/130b in interconnects |
-| **Wi-Fi OFDM** | [Module 10](../10-wireless-and-mobile-networks/README.md) | Subcarrier modulation (BPSK → 4096-QAM) |
-
 ---
 
 ## 🧪 Hands-On: Encoding Visualization
@@ -331,5 +330,16 @@ plt.show()
 | OIF-CEI-56G / CEI-112G | Standard | PAM4, FEC for high-speed SerDes |
 
 ---
+** — *Next: [Bandwidth & Data Rate](../04-bandwidth-data-rate/README.md)*
 
-> **"Good encoding makes the channel look better than it is. Bad encoding makes a good channel fail."** — *Next: [Bandwidth & Data Rate](../04-bandwidth-data-rate/README.md)*
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Data Link Layer (Module 04)](../04-data-link-layer/README.md) | Framing | Bit/byte stuffing |
+| [Wireless & Mobile (Module 10)](../10-wireless-and-mobile-networks/README.md) | Ofdm | OFDM modulation |
+
+
+<div align="center">
+**[⬆ Back to Top](#encoding-schemes)** | **[📖 Module Index](../README.md)** | **[← Previous](../02-transmission-media/README.md)** | **[Next →](../04-bandwidth-data-rate/README.md)**
+</div>

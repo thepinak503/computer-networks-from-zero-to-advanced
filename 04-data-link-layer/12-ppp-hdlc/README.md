@@ -1,3 +1,13 @@
+[Home](../../README.md)
+> [Module 04: Data Link Layer](../README.md)
+> 12. PPP & HDLC
+
+[← Previous Topic](../11-link-aggregation/README.md)
+[Module Index](../README.md)
+[Next Topic →](../13-wifi-data-link/README.md)
+
+---
+
 # 12. PPP & HDLC
 
 > **Point-to-Point links — Serial, DSL, VPN, and the foundation of modern WAN framing**
@@ -308,16 +318,6 @@ MLPPP Frame:
 
 ---
 
-## 📖 Further Reading
-
-| Resource | Type |
-|----------|------|
-| [RFC 1661 - PPP](https://www.rfc-editor.org/rfc/rfc1661) | Core PPP |
-| [RFC 1662 - PPP in HDLC Framing](https://www.rfc-editor.org/rfc/rfc1662) | Framing |
-| [RFC 1994 - CHAP](https://www.rfc-editor.org/rfc/rfc1994) | Authentication |
-| [RFC 2516 - PPPoE](https://www.rfc-editor.org/rfc/rfc2516) | PPPoE |
-| [RFC 1990 - MLPPP](https://www.rfc-editor.org/rfc/rfc1990) | Multilink |
-
 ---
 
 ## ✅ Self-Check
@@ -334,3 +334,15 @@ MLPPP Frame:
 | Previous | Module Index | Next |
 |----------|--------------|------|
 | [11. Link Aggregation](../11-link-aggregation/README.md) | [Module 04: Data Link Layer](../README.md) | [13. Wi-Fi Data Link](../13-wifi-data-link/README.md) |
+
+## 🔗 Related Concepts
+
+| Module | Topic | Connection |
+|--------|-------|------------|
+| [Network Layer (Module 05)](../05-network-layer/README.md) | Ip | Point-to-point IP |
+| [Network Security (Module 09)](../09-network-security/README.md) | Vpns | VPN tunnels |
+
+
+<div align="center">
+**[⬆ Back to Top](#12-ppp-hdlc)** | **[📖 Module Index](../README.md)** | **[← Previous](../11-link-aggregation/README.md)** | **[Next →](../13-wifi-data-link/README.md)**
+</div>

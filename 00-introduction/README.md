@@ -2,7 +2,15 @@
 
 > **Prerequisites**: None — This is the starting point  
 > **Estimated Time**: 3-5 hours  
-> **Next Module**: [01-network-types-and-architectures](../01-network-types-and-architectures/README.md)
+> **Previous Module**: *None (Starting Module)*  
+> **Next Module**: [01-network-types-and-architectures](../01-network-types-and-architectures/README.md)  
+> **Home**: [🏠 Repository Root](../README.md)
+
+---
+
+## 📖 Module Introduction
+
+Welcome to the Computer Networks learning journey! This module establishes the foundational vocabulary and mental models you'll use throughout the entire curriculum. We start from absolute zero — no prior networking knowledge required — and build up the concepts that make the rest of the course meaningful.
 
 ---
 
@@ -120,9 +128,28 @@ By the end of this module, you will be able to:
 - [ ] Peer review completed
 
 ---
-
+ 
+## 🔗 Cross-References
+ 
+| Topic | Related Modules | Connection |
+|-------|----------------|------------|
+| Network Fundamentals | [Module 01](../01-network-types-and-architectures/README.md), [Module 02](../02-network-models/README.md) | Foundation for network types, architectures, and models |
+| Packet Switching | [Module 01](../01-network-types-and-architectures/README.md#014-circuit-vs-packet-switching), [Module 05](../05-network-layer/README.md) | Historical context → modern IP forwarding |
+| Performance Metrics | [Module 03](../03-physical-layer/README.md), [Module 12](../12-network-performance/README.md) | Physical layer bandwidth/latency → performance engineering |
+| Network Components | [Module 04](../04-data-link-layer/README.md), [Module 11](../11-network-devices-and-infrastructure/README.md) | Basic components → detailed device architecture |
+ 
+---
+ 
+## 🧭 Navigation
+ 
+| Previous | Module Index | Next |
+|----------|--------------|------|
+| *Start Here* | [Module 00 Index](./README.md) | [00.2 What is Data Communication? →](what-is-data-communication/README.md) |
+ 
+---
+ 
 <div align="center">
-
+ 
 **[⬆ Back to Top](#module-00-introduction-to-computer-networks)** | **[📖 Next Module →](../01-network-types-and-architectures/README.md)** | **[🏠 Repository Root](../README.md)**
-
+ 
 </div>
